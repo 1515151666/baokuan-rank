@@ -36,6 +36,23 @@ jobs:
           MAX_ITEMS: "50"
         run: python scripts/refresh_cloud.py
 
+      - name: publish-cdn
+        continue-on-error: true
+        env:
+          CDN_PROVIDER: ${{ secrets.CDN_PROVIDER }}
+          CDN_BASE: ${{ secrets.CDN_BASE }}
+          COS_SECRET_ID: ${{ secrets.COS_SECRET_ID }}
+          COS_SECRET_KEY: ${{ secrets.COS_SECRET_KEY }}
+          COS_BUCKET: ${{ secrets.COS_BUCKET }}
+          COS_REGION: ${{ secrets.COS_REGION }}
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+          OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
+          OSS_ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
+        run: |
+          pip install --quiet cos-python-sdk-v5 oss2
+          python scripts/publish_cdn.py
+
       - name: commit
         run: |
           git config user.name  "rank-bot"
