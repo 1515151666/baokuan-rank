@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-11-28 20:24:18",
+ "fetched_at": "2026-11-28 20:26:21",
  "video_rank_info": [
   {
    "rank": 1,
@@ -1490,7 +1490,7 @@
     "collect_count": 0,
     "share_count": 0
    },
-   "first_rank_time": 0,
+   "first_rank_time": 1795868781,
    "rank_hours": 0
   },
   {
