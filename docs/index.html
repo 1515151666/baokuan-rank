@@ -56,14 +56,14 @@ function render(p,d){
   rows.forEach(function(it){
     var st=it.statistics||{}, cov=it.cover||it.task_icon||'';
     h+='<div class="card">'
-      +'<div class="cover">'+(cov?'<img src="'+esc(cov)+'" style="width:100%;height:100%;object-fit:cover">':'')
+      +'<div class="cover">'+(cov?'<img src="'+esc(cov)+'" onerror="this.style.display=\'none\'" style="width:100%;height:100%;object-fit:cover">':'')
       +'<div class="no">'+(it.rank<=3?'TOP'+it.rank:'No.'+it.rank)+'</div></div>'
       +'<div class="main">'
       +'<div class="title">'+esc(it.video_title||it.task_name||'')+'</div>'
       +'<div class="sub"><span>'+esc(it.author_name||'')+'</span><span>·</span><span>播放 '+fmt(it.play)+'</span>'
       +(it.duration?'<span>·</span><span>'+it.duration+'s</span>':'')+'</div>'
       +'<div class="sub"><span class="idx"><em>视频指数</em>'+(Number(it.comprehensive_index)||0).toFixed(2)+'</span></div>'
-      +'<div class="line2"><span>首次上榜 <b>'+(it.first_rank_time?esc(String(it.first_rank_time).slice(5,16)):'-')+'</b></span>'
+      +'<div class="line2"><span>首次上榜 <b>'+(it.first_rank_time?esc(String(it.first_rank_time).slice(5,16).replace('T',' ')):'-')+'</b></span>'
       +'<span>上榜 <b>'+hours(it)+'</b></span></div>'
       +'<div class="stats">'
       +'<span><s>♡</s>'+fmt(st.digg_count)+'</span>'
