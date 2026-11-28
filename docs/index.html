@@ -3,98 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>爆款榜单</title>
+<title>爆款素材</title>
 <style>
-  :root{--bg:#f5f6f8;--card:#fff;--red:#e23b3b;--grey:#8a8f99;--line:#eceef2}
+  :root{--red:#e23b3b;--grey:#9096a1;--line:#eef0f4;--bg:#f6f7f9}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  body{margin:0;background:var(--bg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1c1f26;padding-bottom:24px}
-  header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:12px 16px 0}
-  h1{margin:0 0 10px;font-size:19px;font-weight:700;letter-spacing:.5px}
-  .tabs{display:flex;gap:10px}
-  .tab{flex:1;text-align:center;padding:9px 0;font-size:14px;color:#666;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
-  .tab.on{color:var(--red);font-weight:600;background:#fff;border-color:var(--line);position:relative;top:1px}
-  .meta{padding:8px 16px;color:var(--grey);font-size:12px}
-  .list{padding:0 12px}
-  .card{background:var(--card);border-radius:14px;padding:12px 14px;margin:10px 0;box-shadow:0 1px 3px rgba(20,25,40,.05)}
-  .row1{display:flex;gap:8px;align-items:flex-start}
-  .rank{flex:0 0 auto;font-weight:800;font-size:15px;color:var(--red);min-width:44px}
-  .rank.top{color:#fff;background:var(--red);border-radius:8px;text-align:center;padding:2px 6px}
-  .title{flex:1;font-size:15px;font-weight:600;line-height:1.35;word-break:break-all}
-  .sub{margin:6px 0 0 44px;color:var(--grey);font-size:12.5px}
-  .stats{margin:8px 0 0 44px;display:flex;gap:16px;font-size:13px;color:#4a5060}
-  .stats b{font-weight:600;color:#1c1f26}
-  .stats span{white-space:nowrap}
-  a.open{display:inline-block;margin:8px 0 0 44px;font-size:12.5px;color:var(--red);text-decoration:none}
-  .empty{padding:60px 20px;text-align:center;color:var(--grey)}
-  .loading{padding:40px;text-align:center;color:var(--grey);font-size:13px}
+  body{margin:0;background:var(--bg);font:14px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1b1e24;padding-bottom:20px}
+  .top{position:sticky;top:0;background:#fff;z-index:9;border-bottom:1px solid var(--line)}
+  .top .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 6px}
+  .top .bar b{font-size:17px}
+  .top .bar span{color:var(--red);font-size:12.5px}
+  .tabs{display:flex;padding:0 14px 10px;gap:10px}
+  .tab{flex:1;text-align:center;padding:8px 0;border:1px solid #f0c9c9;border-radius:8px;color:#b06a6a;font-size:13.5px}
+  .tab.on{background:#fff;border-color:var(--red);color:var(--red);font-weight:600}
+  .meta{padding:8px 14px;color:var(--grey);font-size:11.5px}
+  .card{background:#fff;margin:8px 10px;border-radius:10px;padding:10px;display:flex;gap:10px}
+  .cover{width:76px;height:100px;border-radius:6px;object-fit:cover;background:#eee;flex:0 0 auto;position:relative;overflow:hidden}
+  .cover .no{position:absolute;left:0;top:0;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:1px 5px;border-bottom-right-radius:6px}
+  .main{flex:1;min-width:0}
+  .title{font-size:14.5px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .sub{color:var(--grey);font-size:11.5px;margin-top:4px;display:flex;gap:8px;align-items:center}
+  .idx{color:var(--red);font-size:15px;font-weight:700}
+  .idx em{font-style:normal;font-size:11px;color:var(--grey);font-weight:400;margin-right:2px}
+  .line2{display:flex;justify-content:space-between;color:var(--grey);font-size:11.5px;margin-top:4px}
+  .line2 b{color:#333;font-weight:600}
+  .stats{display:flex;gap:14px;margin-top:6px;color:#5a6170;font-size:12.5px}
+  .stats s{text-decoration:none;margin-right:3px;color:#98a0ac}
+  .task{margin-top:7px;padding-top:7px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:6px;font-size:11.5px;color:#6b7280}
+  .task .name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .btn{flex:0 0 auto;background:linear-gradient(90deg,#ff5a4d,#e23b3b);color:#fff;border-radius:12px;padding:3px 10px;font-size:11.5px;text-decoration:none}
+  .empty{padding:50px;text-align:center;color:var(--grey)}
 </style>
 </head>
 <body>
-<header>
-  <h1>爆款素材榜</h1>
+<div class="top">
+  <div class="bar"><b>爆款素材</b><span>高级筛选</span></div>
   <div class="tabs">
-    <div class="tab on" data-p="day">日榜</div>
     <div class="tab" data-p="hour">小时榜</div>
+    <div class="tab on" data-p="day">日榜</div>
   </div>
-</header>
+</div>
 <div class="meta" id="meta">加载中…</div>
-<div class="list" id="list"><div class="loading">正在拉取榜单…</div></div>
+<div id="list"></div>
 
 <script>
-var cur = (location.hash || '#day').slice(1);
-function fmt(n){
-  n = Number(n)||0;
-  if (n >= 100000000) return (n/100000000).toFixed(1).replace('.0','') + '亿';
-  if (n >= 10000) return (n/10000).toFixed(1).replace('.0','') + '万';
-  return String(n);
-}
-function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
-
-function render(period, data){
-  var rows = (data && data.video_rank_info) || [];
-  document.getElementById('meta').textContent = '更新于 ' + (data.fetched_at || '-') + ' · 共 ' + rows.length + ' 条';
-  var box = document.getElementById('list');
-  if (!rows.length){ box.innerHTML = '<div class="empty">暂无数据，稍后再试</div>'; return; }
-  var html = '';
+function fmt(n){n=Number(n)||0;if(n>=1e8)return (n/1e8).toFixed(1).replace('.0','')+'亿';if(n>=1e4)return (n/1e4).toFixed(1).replace('.0','')+'万';return String(n)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function hours(it){var h=Number(it.rank_hours)||0;return h<1?Math.max(0,Math.round(h*60))+'分钟':(h>=24?(h/24).toFixed(1).replace('.0','')+'天':Math.round(h)+'小时')}
+function render(p,d){
+  var rows=(d&&d.video_rank_info)||[];
+  document.getElementById('meta').textContent='更新于 '+(d.fetched_at||'-')+' · 共 '+rows.length+' 条';
+  var h='';
   rows.forEach(function(it){
-    var st = it.statistics || {};
-    var r = it.rank || 0;
-    var cls = r <= 3 ? 'rank top' : 'rank';
-    html += '<div class="card">'
-      + '<div class="row1"><div class="' + cls + '">' + (r <= 3 ? 'TOP' + r : 'No.' + r) + '</div>'
-      + '<div class="title">' + esc(it.video_title || it.task_name || '') + '</div></div>'
-      + '<div class="sub">' + esc(it.author_name || '') + ' · 指数 ' + (Number(it.comprehensive_index)||0).toFixed(2)
-      + ' · 播放 ' + fmt(it.play) + (it.duration ? ' · 时长 ' + it.duration + 's' : '') + '</div>'
-      + '<div class="stats">'
-      + '<span>赞 <b>' + fmt(st.digg_count) + '</b></span>'
-      + '<span>评 <b>' + fmt(st.comment_count) + '</b></span>'
-      + '<span>藏 <b>' + fmt(st.collect_count) + '</b></span>'
-      + '<span>转 <b>' + fmt(st.share_count) + '</b></span>'
-      + '</div>'
-      + (it.item_id ? '<a class="open" href="https://www.douyin.com/video/' + encodeURIComponent(it.item_id) + '" target="_blank">去抖音看 →</a>' : '')
-      + '</div>';
+    var st=it.statistics||{}, cov=it.cover||it.task_icon||'';
+    h+='<div class="card">'
+      +'<div class="cover">'+(cov?'<img src="'+esc(cov)+'" style="width:100%;height:100%;object-fit:cover">':'')
+      +'<div class="no">'+(it.rank<=3?'TOP'+it.rank:'No.'+it.rank)+'</div></div>'
+      +'<div class="main">'
+      +'<div class="title">'+esc(it.video_title||it.task_name||'')+'</div>'
+      +'<div class="sub"><span>'+esc(it.author_name||'')+'</span><span>·</span><span>播放 '+fmt(it.play)+'</span>'
+      +(it.duration?'<span>·</span><span>'+it.duration+'s</span>':'')+'</div>'
+      +'<div class="sub"><span class="idx"><em>视频指数</em>'+(Number(it.comprehensive_index)||0).toFixed(2)+'</span></div>'
+      +'<div class="line2"><span>首次上榜 <b>'+(it.first_rank_time?esc(String(it.first_rank_time).slice(5,16)):'-')+'</b></span>'
+      +'<span>上榜 <b>'+hours(it)+'</b></span></div>'
+      +'<div class="stats">'
+      +'<span><s>♡</s>'+fmt(st.digg_count)+'</span>'
+      +'<span><s>💬</s>'+fmt(st.comment_count)+'</span>'
+      +'<span><s>☆</s>'+fmt(st.collect_count)+'</span>'
+      +'<span><s>↗</s>'+fmt(st.share_count)+'</span>'
+      +'</div>'
+      +'<div class="task"><span>任务：</span><span class="name">'+esc(it.task_name||'')+'</span>'
+      +(it.item_id?'<a class="btn" href="https://www.douyin.com/video/'+encodeURIComponent(it.item_id)+'" target="_blank">二创</a>':'')
+      +'</div>'
+      +'</div></div>';
   });
-  box.innerHTML = html;
+  document.getElementById('list').innerHTML=h||'<div class="empty">暂无数据</div>';
 }
-
-function load(period){
-  cur = period;
-  location.hash = period;
-  document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on', t.dataset.p === period); });
-  document.getElementById('list').innerHTML = '<div class="loading">正在拉取榜单…</div>';
-  fetch(period + '.json?t=' + Date.now(), {cache:'no-store'})
-    .then(function(r){ return r.json(); })
-    .then(function(d){ render(period, d); })
-    .catch(function(e){
-      document.getElementById('meta').textContent = '加载失败';
-      document.getElementById('list').innerHTML = '<div class="empty">拉取失败：' + esc(e.message) + '</div>';
-    });
+function load(p){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.p===p)});
+  document.getElementById('list').innerHTML='<div class="empty">加载中…</div>';
+  fetch(p+'.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()})
+    .then(function(d){render(p,d)})
+    .catch(function(e){document.getElementById('list').innerHTML='<div class="empty">加载失败：'+esc(e.message)+'</div>'});
 }
-
-document.querySelectorAll('.tab').forEach(function(t){
-  t.addEventListener('click', function(){ load(t.dataset.p); });
-});
-load(cur === 'hour' ? 'hour' : 'day');
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){load(t.dataset.p)})});
+load((location.hash||'#day').slice(1)==='hour'?'hour':'day');
 </script>
 </body>
 </html>
