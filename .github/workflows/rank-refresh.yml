@@ -36,7 +36,7 @@ jobs:
           MAX_ITEMS: "50"
         run: python scripts/refresh_cloud.py
 
-      - name: publish-cdn
+      - name: publish-oss
         continue-on-error: true
         env:
           CDN_PROVIDER: ${{ secrets.CDN_PROVIDER }}
@@ -53,20 +53,8 @@ jobs:
           pip install --quiet cos-python-sdk-v5 oss2
           python scripts/publish_cdn.py
 
-      - name: publish-ssh
-        continue-on-error: true
-        env:
-          SSH_HOST: ${{ secrets.SSH_HOST }}
-          SSH_PORT: ${{ secrets.SSH_PORT }}
-          SSH_USER: ${{ secrets.SSH_USER }}
-          SSH_KEY: ${{ secrets.SSH_KEY }}
-          SSH_PATH: ${{ secrets.SSH_PATH }}
-          CDN_BASE: ${{ secrets.CDN_BASE }}
+      - name: commit
         run: |
-          pip install --quiet paramiko
-          python scripts/publish_ssh.py
-
-      - name: commit        run: |
           git config user.name  "rank-bot"
           git config user.email "rank-bot@users.noreply.github.com"
           git add docs state
