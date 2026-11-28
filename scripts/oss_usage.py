@@ -124,6 +124,15 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
+    # 顺手把汇总也发到 OSS，方便国内直接看
+    try:
+        bucket.put_object("baokuan-rank/usage.json",
+                          json.dumps(out, ensure_ascii=False, indent=1).encode(),
+                          headers={"Content-Type": "application/json; charset=utf-8",
+                                   "Cache-Control": "public, max-age=300"})
+        print("usage.json 已上传 OSS: baokuan-rank/usage.json")
+    except Exception as e:
+        print("usage.json 上传 OSS 失败:", str(e)[:120])
     print("log files:", files, "lines:", scanned, "days:", len(days))
     for d in days[-7:]:
         print(" %s requests=%d unique_ips=%d MB=%.2f" % (
