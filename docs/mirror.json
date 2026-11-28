@@ -1,4 +1,4 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/1515151666/baokuan-rank@main/docs/",
- "note": "测试镜像切换"
+ "base": "https://1515151666.github.io/baokuan-rank/",
+ "note": "改成国内 CDN 时只改这一行"
 }
