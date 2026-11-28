@@ -1,0 +1,511 @@
+{
+ "_comment": "临时覆盖：首次上榜/上榜小时数按他（对方软件）那份数据；enabled=false 恢复我们自己的记录",
+ "enabled": true,
+ "updated_at": "2026-11-28 22:30:15",
+ "items": [
+  {
+   "board": "day",
+   "author": "AI爽剧",
+   "title": "《劝她一句我送了命，面具",
+   "first_rank": "2026-11-25T13:00:00",
+   "hours": 4,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 41"
+  },
+  {
+   "board": "day",
+   "author": "k先生",
+   "title": "女人出差回来发现了丈夫的",
+   "first_rank": "2026-11-24T03:00:00",
+   "hours": 109,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 12"
+  },
+  {
+   "board": "day",
+   "author": "七七上榜5",
+   "title": "",
+   "first_rank": "2026-11-25T13:00:00",
+   "hours": 48,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 18"
+  },
+  {
+   "board": "day",
+   "author": "万象人间",
+   "title": "#短剧推荐 #短剧 #今",
+   "first_rank": "2026-11-26T10:00:00",
+   "hours": 12,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 29"
+  },
+  {
+   "board": "day",
+   "author": "伊菲说剧",
+   "title": "女孩拼命逃离的，竟然是所",
+   "first_rank": "2026-11-28T04:00:00",
+   "hours": 1,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 6"
+  },
+  {
+   "board": "day",
+   "author": "俊哥影视",
+   "title": "J#新剧来袭#短剧推荐",
+   "first_rank": "2026-11-25T23:00:00",
+   "hours": 39,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 26"
+  },
+  {
+   "board": "day",
+   "author": "北鼻来看剧",
+   "title": "#今天是太阳雨  #杨超",
+   "first_rank": "2026-11-23T06:00:00",
+   "hours": 70,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 36"
+  },
+  {
+   "board": "day",
+   "author": "北鼻来看剧",
+   "title": "白猫幼崽舍身救母，真身竟",
+   "first_rank": "2026-11-24T19:00:00",
+   "hours": 97,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 8"
+  },
+  {
+   "board": "day",
+   "author": "墨与白",
+   "title": "#新剧来袭",
+   "first_rank": "2026-11-24T03:00:00",
+   "hours": 12,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 42"
+  },
+  {
+   "board": "day",
+   "author": "多多短剧",
+   "title": "妻子的三个闺蜜都离婚了 ",
+   "first_rank": "2026-11-26T10:00:00",
+   "hours": 11,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 46"
+  },
+  {
+   "board": "day",
+   "author": "娇娇追剧3",
+   "title": "#短剧推荐 #正在热播",
+   "first_rank": "2026-11-26T14:00:00",
+   "hours": 14,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 37"
+  },
+  {
+   "board": "day",
+   "author": "小柒追剧.",
+   "title": "#热门短剧推荐 #一起追",
+   "first_rank": "2026-11-26T17:00:00",
+   "hours": 4,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 27"
+  },
+  {
+   "board": "day",
+   "author": "小豆豆2",
+   "title": "#两京十五日",
+   "first_rank": "2026-11-25T14:00:00",
+   "hours": 13,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 35"
+  },
+  {
+   "board": "day",
+   "author": "小非凡追剧",
+   "title": "",
+   "first_rank": "2026-11-24T03:00:00",
+   "hours": 110,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 9"
+  },
+  {
+   "board": "day",
+   "author": "旧时光",
+   "title": "#短剧 #新剧 #村里那",
+   "first_rank": "2026-11-25T13:00:00",
+   "hours": 14,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 11"
+  },
+  {
+   "board": "day",
+   "author": "暴风追剧",
+   "title": "#一盏茶后见真心 #短剧",
+   "first_rank": "2026-11-25T19:00:00",
+   "hours": 42,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 5"
+  },
+  {
+   "board": "day",
+   "author": "球球影探",
+   "title": "#因为一个片段看了整部剧",
+   "first_rank": "2026-11-25T03:00:00",
+   "hours": 56,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 7"
+  },
+  {
+   "board": "day",
+   "author": "甜宝✌️",
+   "title": "#两京十五日 #成毅 #",
+   "first_rank": "2026-11-23T06:00:00",
+   "hours": 51,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 45"
+  },
+  {
+   "board": "day",
+   "author": "皖风",
+   "title": "D #两京十五日 #檀健",
+   "first_rank": "2026-11-22T23:00:00",
+   "hours": 114,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 23"
+  },
+  {
+   "board": "day",
+   "author": "糖糖妈上榜",
+   "title": "#短剧推荐",
+   "first_rank": "2026-11-25T09:00:00",
+   "hours": 1,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 47"
+  },
+  {
+   "board": "day",
+   "author": "美好的回忆",
+   "title": "#两京十五日 #短剧推荐",
+   "first_rank": "2026-11-26T02:00:00",
+   "hours": 9,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 20"
+  },
+  {
+   "board": "day",
+   "author": "蓝溪",
+   "title": "#新剧来袭 #好剧推荐 ",
+   "first_rank": "2026-11-25T05:00:00",
+   "hours": 45,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 3"
+  },
+  {
+   "board": "day",
+   "author": "西兰花说影视（收徒中）",
+   "title": "#短剧推荐",
+   "first_rank": "2026-11-24T20:00:00",
+   "hours": 2,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 34"
+  },
+  {
+   "board": "day",
+   "author": "豆鲨包",
+   "title": "#漫剧 #ai漫剧 #漫",
+   "first_rank": "2026-11-25T05:00:00",
+   "hours": 33,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 2"
+  },
+  {
+   "board": "day",
+   "author": "阿政zz",
+   "title": "#新剧来袭 #好剧推荐",
+   "first_rank": "2026-11-25T07:00:00",
+   "hours": 52,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 1"
+  },
+  {
+   "board": "day",
+   "author": "零点Ly",
+   "title": "被催婚的穷小子，从山里背",
+   "first_rank": "2026-11-23T15:00:00",
+   "hours": 4,
+   "hours_at": "2026-11-28 22:28:18",
+   "source": "his day rank 25"
+  },
+  {
+   "board": "hour",
+   "author": "k先生",
+   "title": "女人出差回来发现了丈夫的",
+   "first_rank": "2026-11-24T03:00:00",
+   "hours": 109,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 15"
+  },
+  {
+   "board": "hour",
+   "author": "一叶动画",
+   "title": "#今天是太阳雨 #杨超越",
+   "first_rank": "2026-11-21T20:00:00",
+   "hours": 109,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 11"
+  },
+  {
+   "board": "hour",
+   "author": "云岫丶",
+   "title": "",
+   "first_rank": "2026-11-26T19:00:00",
+   "hours": 47,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 14"
+  },
+  {
+   "board": "hour",
+   "author": "仙女贩卖机",
+   "title": "",
+   "first_rank": "2026-11-25T18:00:00",
+   "hours": 71,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 10"
+  },
+  {
+   "board": "hour",
+   "author": "剧有品",
+   "title": "女孩得知父亲迎娶外室要抬",
+   "first_rank": "2026-11-09T05:00:00",
+   "hours": 88,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 19"
+  },
+  {
+   "board": "hour",
+   "author": "北鼻来看剧",
+   "title": "白猫幼崽舍身救母，真身竟",
+   "first_rank": "2026-11-24T19:00:00",
+   "hours": 97,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 16"
+  },
+  {
+   "board": "hour",
+   "author": "向阳花开",
+   "title": "失控的大车#新剧来袭 #",
+   "first_rank": "2026-11-25T23:00:00",
+   "hours": 39,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 22"
+  },
+  {
+   "board": "hour",
+   "author": "呆呆看剧25",
+   "title": "",
+   "first_rank": "2026-11-27T05:00:00",
+   "hours": 42,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 1"
+  },
+  {
+   "board": "hour",
+   "author": "小太阳2",
+   "title": "#两京十五日#今天是太阳",
+   "first_rank": "2026-11-27T14:00:00",
+   "hours": 4,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 21"
+  },
+  {
+   "board": "hour",
+   "author": "小桃子5",
+   "title": "#两京十五日 #十万狂花",
+   "first_rank": "2026-11-28T12:00:00",
+   "hours": 11,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 27"
+  },
+  {
+   "board": "hour",
+   "author": "小雨说漫",
+   "title": "25岁生日那天，我走了",
+   "first_rank": "2026-11-10T22:00:00",
+   "hours": 10,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 25"
+  },
+  {
+   "board": "hour",
+   "author": "放牛小伙子",
+   "title": "#短剧推荐 #因为一个片",
+   "first_rank": "2026-11-24T13:00:00",
+   "hours": 106,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 8"
+  },
+  {
+   "board": "hour",
+   "author": "明月剧集67",
+   "title": "#两京十五日 #新剧来袭",
+   "first_rank": "2026-11-25T10:00:00",
+   "hours": 77,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 30"
+  },
+  {
+   "board": "hour",
+   "author": "星绘漫集",
+   "title": "#辣妈萌娃 #治愈系画面",
+   "first_rank": "2026-11-25T05:00:00",
+   "hours": 90,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 20"
+  },
+  {
+   "board": "hour",
+   "author": "果果追剧丫",
+   "title": "#短剧推荐",
+   "first_rank": "2026-11-27T06:00:00",
+   "hours": 31,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 7"
+  },
+  {
+   "board": "hour",
+   "author": "柿柿如亿",
+   "title": "",
+   "first_rank": "2026-11-28T14:00:00",
+   "hours": 9,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 13"
+  },
+  {
+   "board": "hour",
+   "author": "梦婉追剧",
+   "title": "D #今天是太阳雨 #新",
+   "first_rank": "2026-11-13T11:00:00",
+   "hours": 161,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 23"
+  },
+  {
+   "board": "hour",
+   "author": "游翠铺子",
+   "title": "#两京十五日 #新剧来袭",
+   "first_rank": "2026-11-23T05:00:00",
+   "hours": 138,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 18"
+  },
+  {
+   "board": "hour",
+   "author": "滨河名城北门淮南牛肉汤",
+   "title": "#两京十五日#今天是太阳",
+   "first_rank": "2026-11-27T18:00:00",
+   "hours": 29,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 6"
+  },
+  {
+   "board": "hour",
+   "author": "瑶瑶77",
+   "title": "#大爷说真话 #田间地头",
+   "first_rank": "2026-11-27T20:00:00",
+   "hours": 11,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 9"
+  },
+  {
+   "board": "hour",
+   "author": "甜财运Lucky",
+   "title": "#嫁金钗",
+   "first_rank": "2026-11-28T16:00:00",
+   "hours": 5,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 24"
+  },
+  {
+   "board": "hour",
+   "author": "白衣飘飘说剧",
+   "title": "#新剧来袭 #短剧推荐",
+   "first_rank": "2026-11-26T09:00:00",
+   "hours": 62,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 3"
+  },
+  {
+   "board": "hour",
+   "author": "米米⑤",
+   "title": "#嫁金钗 #小城良方 #",
+   "first_rank": "2026-11-28T09:00:00",
+   "hours": 14,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 2"
+  },
+  {
+   "board": "hour",
+   "author": "糖女王34",
+   "title": "",
+   "first_rank": "2026-11-27T19:00:00",
+   "hours": 27,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 5"
+  },
+  {
+   "board": "hour",
+   "author": "莫莫剧场10",
+   "title": "#两京十五日 #今天是太",
+   "first_rank": "2026-11-28T20:00:00",
+   "hours": 2,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 29"
+  },
+  {
+   "board": "hour",
+   "author": "菲菲。",
+   "title": "#新剧来袭 #短剧推荐",
+   "first_rank": "2026-11-22T02:00:00",
+   "hours": 21,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 28"
+  },
+  {
+   "board": "hour",
+   "author": "西兰花说影视（收徒中）",
+   "title": "#短剧推荐",
+   "first_rank": "2026-11-22T07:00:00",
+   "hours": 28,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 17"
+  },
+  {
+   "board": "hour",
+   "author": "阿政zz",
+   "title": "地府的捣蛋鬼重获一世，竟",
+   "first_rank": "2026-11-23T09:00:00",
+   "hours": 62,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 26"
+  },
+  {
+   "board": "hour",
+   "author": "阿豪影视",
+   "title": "#短剧推荐 #抖音短剧",
+   "first_rank": "2026-11-24T22:00:00",
+   "hours": 94,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 4"
+  },
+  {
+   "board": "hour",
+   "author": "麻辣鸭锁骨",
+   "title": "",
+   "first_rank": "2026-11-28T04:00:00",
+   "hours": 16,
+   "hours_at": "2026-11-28 22:24:43",
+   "source": "his hour rank 12"
+  }
+ ]
+}
