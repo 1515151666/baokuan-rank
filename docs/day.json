@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-11-28 22:01:42",
+ "fetched_at": "2026-11-28 22:10:02",
  "snapshot_hour": "2026-11-28 22:00",
  "video_rank_info": [
   {
@@ -252,8 +252,8 @@
     "collect_count": 5009,
     "share_count": 920
    },
-   "first_rank_time": 1795852800,
-   "rank_hours": 7,
+   "first_rank_time": 1795654800,
+   "rank_hours": 62,
    "create_time": 1795600554
   },
   {
@@ -427,8 +427,8 @@
     "collect_count": 3324,
     "share_count": 417
    },
-   "first_rank_time": 1795852800,
-   "rank_hours": 7,
+   "first_rank_time": 1795654800,
+   "rank_hours": 62,
    "create_time": 1795505470
   },
   {
@@ -552,8 +552,8 @@
     "collect_count": 5610,
     "share_count": 610
    },
-   "first_rank_time": 1795852800,
-   "rank_hours": 7,
+   "first_rank_time": 1795654800,
+   "rank_hours": 62,
    "create_time": 1795484699
   },
   {
