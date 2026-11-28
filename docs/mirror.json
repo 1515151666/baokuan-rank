@@ -1,4 +1,4 @@
 {
- "base": "https://1515151666.github.io/baokuan-rank/",
- "note": "改成国内 CDN 时只改这一行"
+ "base": "https://baodan88888-rank.oss-cn-hangzhou.aliyuncs.com/baokuan-rank/",
+ "note": "国内 OSS 默认域名"
 }
