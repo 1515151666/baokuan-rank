@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-11-29 10:06:07",
+ "fetched_at": "2026-11-29 10:07:46",
  "snapshot_hour": "2026-11-29 10:00",
  "video_rank_info": [
   {
@@ -147,10 +147,10 @@
    "duration": 161.008,
    "playlet_name": "逃亡查旧案",
    "statistics": {
-    "digg_count": 11350,
-    "comment_count": 10978,
-    "collect_count": 2602,
-    "share_count": 308
+    "digg_count": 11366,
+    "comment_count": 10990,
+    "collect_count": 2605,
+    "share_count": 309
    },
    "first_rank_time": 1795809600,
    "rank_hours": 13,
@@ -172,10 +172,10 @@
    "duration": 165.443,
    "playlet_name": "我靠狩猎图鉴发家娶妻",
    "statistics": {
-    "digg_count": 20629,
-    "comment_count": 5637,
-    "collect_count": 6762,
-    "share_count": 744
+    "digg_count": 20656,
+    "comment_count": 5645,
+    "collect_count": 6771,
+    "share_count": 745
    },
    "first_rank_time": 1795546800,
    "rank_hours": 68,
@@ -197,10 +197,10 @@
    "duration": 152.835,
    "playlet_name": "被当妖猫养，其实我是护国神兽",
    "statistics": {
-    "digg_count": 14332,
-    "comment_count": 8473,
-    "collect_count": 4914,
-    "share_count": 590
+    "digg_count": 14520,
+    "comment_count": 8557,
+    "collect_count": 4984,
+    "share_count": 603
    },
    "first_rank_time": 1795518000,
    "rank_hours": 109,
@@ -222,9 +222,9 @@
    "duration": 170.482,
    "playlet_name": "前女友归来，我的苦日子到头了",
    "statistics": {
-    "digg_count": 26463,
-    "comment_count": 187,
-    "collect_count": 5748,
+    "digg_count": 26532,
+    "comment_count": 191,
+    "collect_count": 5759,
     "share_count": 788
    },
    "first_rank_time": 1795460400,
@@ -272,10 +272,10 @@
    "duration": 179.909,
    "playlet_name": "两枝花",
    "statistics": {
-    "digg_count": 4586,
+    "digg_count": 4590,
     "comment_count": 62,
-    "collect_count": 1070,
-    "share_count": 339
+    "collect_count": 1072,
+    "share_count": 340
    },
    "first_rank_time": 1795582800,
    "rank_hours": 26,
@@ -297,10 +297,10 @@
    "duration": 123.604,
    "playlet_name": "凌晨两点，我请全家看喜事",
    "statistics": {
-    "digg_count": 16558,
-    "comment_count": 10257,
-    "collect_count": 3922,
-    "share_count": 723
+    "digg_count": 16773,
+    "comment_count": 10329,
+    "collect_count": 3957,
+    "share_count": 726
    },
    "first_rank_time": 1795460400,
    "rank_hours": 121,
@@ -322,10 +322,10 @@
    "duration": 47.716,
    "playlet_name": "那晚，猪叫了三天三夜",
    "statistics": {
-    "digg_count": 3725,
-    "comment_count": 28,
-    "collect_count": 1491,
-    "share_count": 163
+    "digg_count": 3801,
+    "comment_count": 29,
+    "collect_count": 1523,
+    "share_count": 167
    },
    "first_rank_time": 1795852800,
    "rank_hours": 19,
@@ -347,10 +347,10 @@
    "duration": 126.108,
    "playlet_name": "一犬守老宅",
    "statistics": {
-    "digg_count": 6457,
+    "digg_count": 6485,
     "comment_count": 51,
-    "collect_count": 1922,
-    "share_count": 251
+    "collect_count": 1928,
+    "share_count": 252
    },
    "first_rank_time": 1795852800,
    "rank_hours": 19,
@@ -372,10 +372,10 @@
    "duration": 121.718,
    "playlet_name": "尘颜散尽遇东宫",
    "statistics": {
-    "digg_count": 9744,
-    "comment_count": 7386,
-    "collect_count": 6950,
-    "share_count": 771
+    "digg_count": 10145,
+    "comment_count": 7628,
+    "collect_count": 7258,
+    "share_count": 791
    },
    "first_rank_time": 1795521600,
    "rank_hours": 14,
@@ -397,9 +397,9 @@
    "duration": 86.24,
    "playlet_name": "“椒”头烂额",
    "statistics": {
-    "digg_count": 5650,
+    "digg_count": 5675,
     "comment_count": 28,
-    "collect_count": 1804,
+    "collect_count": 1810,
     "share_count": 96
    },
    "first_rank_time": 1795852800,
