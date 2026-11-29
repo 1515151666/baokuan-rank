@@ -30,7 +30,7 @@ jobs:
         env:
           TIKHUB_KEY: ${{ secrets.TIKHUB_KEY }}
           STATS_MAX: "30"
-          STATS_AGE_H: "3"
+          STATS_AGE_H: "0"
           STATS_BUDGET: "0.30"
           ENRICH_MAX: "30"
           MAX_ITEMS: "50"
