@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-11-29 12:07:20",
- "snapshot_hour": "2026-11-29 12:00",
+ "fetched_at": "2026-11-29 13:08:07",
+ "snapshot_hour": "2026-11-29 13:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -22,13 +22,13 @@
    "duration": 161.356,
    "playlet_name": "少帅，夫人跑路后惊艳上海滩",
    "statistics": {
-    "digg_count": 12768,
-    "comment_count": 50,
-    "collect_count": 5619,
-    "share_count": 1041
+    "digg_count": 13621,
+    "comment_count": 57,
+    "collect_count": 6089,
+    "share_count": 1101
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795600554
   },
   {
@@ -47,13 +47,13 @@
    "duration": 117.587,
    "playlet_name": "凌晨两点，我请全家看喜事",
    "statistics": {
-    "digg_count": 26360,
-    "comment_count": 4810,
-    "collect_count": 7832,
-    "share_count": 1283
+    "digg_count": 26375,
+    "comment_count": 4813,
+    "collect_count": 7830,
+    "share_count": 1286
    },
    "first_rank_time": 1795561200,
-   "rank_hours": 66,
+   "rank_hours": 67,
    "create_time": 1795540008
   },
   {
@@ -78,7 +78,7 @@
     "share_count": 603
    },
    "first_rank_time": 1795518000,
-   "rank_hours": 111,
+   "rank_hours": 112,
    "create_time": 1795497307
   },
   {
@@ -103,7 +103,7 @@
     "share_count": 788
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 124,
+   "rank_hours": 125,
    "create_time": 1795425904
   },
   {
@@ -128,7 +128,7 @@
     "share_count": 726
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 123,
+   "rank_hours": 124,
    "create_time": 1795437878
   },
   {
@@ -147,13 +147,13 @@
    "duration": 175.822,
    "playlet_name": "逃亡查旧案",
    "statistics": {
-    "digg_count": 167780,
-    "comment_count": 68298,
-    "collect_count": 47468,
-    "share_count": 1647
+    "digg_count": 168368,
+    "comment_count": 68536,
+    "collect_count": 47625,
+    "share_count": 1663
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 59,
+   "rank_hours": 60,
    "create_time": 1795539944
   },
   {
@@ -178,7 +178,7 @@
     "share_count": 433
    },
    "first_rank_time": 1795604400,
-   "rank_hours": 56,
+   "rank_hours": 57,
    "create_time": 1795574726
   },
   {
@@ -197,13 +197,13 @@
    "duration": 78.275,
    "playlet_name": "凌晨两点，我请全家看喜事",
    "statistics": {
-    "digg_count": 6167,
-    "comment_count": 49,
-    "collect_count": 1931,
-    "share_count": 250
+    "digg_count": 6271,
+    "comment_count": 50,
+    "collect_count": 1964,
+    "share_count": 254
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795514437
   },
   {
@@ -222,13 +222,13 @@
    "duration": 165.141,
    "playlet_name": "明月昭昭，当我户扉",
    "statistics": {
-    "digg_count": 14580,
-    "comment_count": 5155,
-    "collect_count": 4167,
-    "share_count": 558
+    "digg_count": 14771,
+    "comment_count": 5206,
+    "collect_count": 4225,
+    "share_count": 565
    },
    "first_rank_time": 1795359600,
-   "rank_hours": 128,
+   "rank_hours": 129,
    "create_time": 1795317679
   },
   {
@@ -247,13 +247,13 @@
    "duration": 130.009,
    "playlet_name": "送我回村吃苦，我是全村掌中宝",
    "statistics": {
-    "digg_count": 10541,
-    "comment_count": 73,
-    "collect_count": 5691,
-    "share_count": 618
+    "digg_count": 10676,
+    "comment_count": 75,
+    "collect_count": 5776,
+    "share_count": 631
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795484699
   },
   {
@@ -272,13 +272,13 @@
    "duration": 137.567,
    "playlet_name": "云端倒计时：热气球下的阴谋",
    "statistics": {
-    "digg_count": 4182,
-    "comment_count": 6923,
-    "collect_count": 1103,
+    "digg_count": 4219,
+    "comment_count": 6962,
+    "collect_count": 1108,
     "share_count": 253
    },
    "first_rank_time": 1795618800,
-   "rank_hours": 53,
+   "rank_hours": 54,
    "create_time": 1795572005
   },
   {
@@ -303,7 +303,7 @@
     "share_count": 309
    },
    "first_rank_time": 1795809600,
-   "rank_hours": 15,
+   "rank_hours": 16,
    "create_time": 1795580515
   },
   {
@@ -322,13 +322,13 @@
    "duration": 130.659,
    "playlet_name": "前女友归来，我的苦日子到头了",
    "statistics": {
-    "digg_count": 15671,
-    "comment_count": 4276,
-    "collect_count": 4225,
-    "share_count": 213
+    "digg_count": 15848,
+    "comment_count": 4334,
+    "collect_count": 4295,
+    "share_count": 222
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795523542
   },
   {
@@ -353,7 +353,7 @@
     "share_count": 252
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795535702
   },
   {
@@ -372,13 +372,13 @@
    "duration": 170.945,
    "playlet_name": "木妻",
    "statistics": {
-    "digg_count": 190070,
-    "comment_count": 235681,
-    "collect_count": 31861,
-    "share_count": 1297
+    "digg_count": 190242,
+    "comment_count": 235936,
+    "collect_count": 31884,
+    "share_count": 1298
    },
    "first_rank_time": 1795417200,
-   "rank_hours": 18,
+   "rank_hours": 19,
    "create_time": 1795377123
   },
   {
@@ -397,13 +397,13 @@
    "duration": 141.48,
    "playlet_name": "重生选妃宴，我借胎记坐凤位",
    "statistics": {
-    "digg_count": 2543,
-    "comment_count": 21,
-    "collect_count": 985,
-    "share_count": 168
+    "digg_count": 2583,
+    "comment_count": 22,
+    "collect_count": 1007,
+    "share_count": 171
    },
    "first_rank_time": 1795683600,
-   "rank_hours": 18,
+   "rank_hours": 19,
    "create_time": 1795520800
   },
   {
@@ -422,13 +422,13 @@
    "duration": 174.243,
    "playlet_name": "收租大佬：别拿保洁当软柿子",
    "statistics": {
-    "digg_count": 5204,
-    "comment_count": 1563,
-    "collect_count": 1469,
-    "share_count": 214
+    "digg_count": 5243,
+    "comment_count": 1582,
+    "collect_count": 1485,
+    "share_count": 215
    },
    "first_rank_time": 1795658400,
-   "rank_hours": 26,
+   "rank_hours": 27,
    "create_time": 1795427492
   },
   {
@@ -447,13 +447,13 @@
    "duration": 179.734,
    "playlet_name": "绑定系统后我成了校草",
    "statistics": {
-    "digg_count": 4140,
-    "comment_count": 27,
-    "collect_count": 880,
-    "share_count": 269
+    "digg_count": 4287,
+    "comment_count": 28,
+    "collect_count": 906,
+    "share_count": 273
    },
    "first_rank_time": 1795582800,
-   "rank_hours": 62,
+   "rank_hours": 63,
    "create_time": 1795515985
   },
   {
@@ -472,13 +472,13 @@
    "duration": 88.283,
    "playlet_name": "实习生拔了我的充电枪",
    "statistics": {
-    "digg_count": 6235,
+    "digg_count": 6287,
     "comment_count": 51,
-    "collect_count": 2154,
-    "share_count": 212
+    "collect_count": 2172,
+    "share_count": 216
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795572009
   },
   {
@@ -497,13 +497,13 @@
    "duration": 159.011,
    "playlet_name": "不为谁折取，格桑向月开",
    "statistics": {
-    "digg_count": 8014,
+    "digg_count": 8087,
     "comment_count": 48,
-    "collect_count": 3377,
-    "share_count": 423
+    "collect_count": 3408,
+    "share_count": 424
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795505470
   },
   {
@@ -528,7 +528,7 @@
     "share_count": 608
    },
    "first_rank_time": 1795867200,
-   "rank_hours": 17,
+   "rank_hours": 18,
    "create_time": 1795662377
   },
   {
@@ -547,13 +547,13 @@
    "duration": 245,
    "playlet_name": "惹她夫人的马甲层出不穷",
    "statistics": {
-    "digg_count": 6817,
+    "digg_count": 6973,
     "comment_count": 11,
-    "collect_count": 547,
-    "share_count": 234
+    "collect_count": 563,
+    "share_count": 235
    },
    "first_rank_time": 1795672800,
-   "rank_hours": 28,
+   "rank_hours": 29,
    "create_time": 1795561043
   },
   {
@@ -578,7 +578,7 @@
     "share_count": 541
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 122,
+   "rank_hours": 123,
    "create_time": 1793625092
   },
   {
@@ -603,7 +603,7 @@
     "share_count": 791
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 16,
+   "rank_hours": 17,
    "create_time": 1795572673
   },
   {
@@ -628,7 +628,7 @@
     "share_count": 288
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795566491
   },
   {
@@ -653,7 +653,7 @@
     "share_count": 625
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 122,
+   "rank_hours": 123,
    "create_time": 1794208155
   },
   {
@@ -672,13 +672,13 @@
    "duration": 139.32,
    "playlet_name": "凌晨两点，我请全家看喜事",
    "statistics": {
-    "digg_count": 2268,
-    "comment_count": 1178,
-    "collect_count": 569,
-    "share_count": 49
+    "digg_count": 2358,
+    "comment_count": 1213,
+    "collect_count": 592,
+    "share_count": 51
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795511508
   },
   {
@@ -697,13 +697,13 @@
    "duration": 130.921,
    "playlet_name": "一碗泡面看清人心",
    "statistics": {
-    "digg_count": 1772,
+    "digg_count": 1781,
     "comment_count": 44,
-    "collect_count": 664,
-    "share_count": 91
+    "collect_count": 668,
+    "share_count": 93
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795514399
   },
   {
@@ -728,7 +728,7 @@
     "share_count": 211
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795254110
   },
   {
@@ -747,13 +747,13 @@
    "duration": 164.721,
    "playlet_name": "渔港风吹又一年",
    "statistics": {
-    "digg_count": 4340,
-    "comment_count": 18,
-    "collect_count": 1358,
-    "share_count": 148
+    "digg_count": 4419,
+    "comment_count": 19,
+    "collect_count": 1385,
+    "share_count": 153
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795575625
   },
   {
@@ -778,7 +778,7 @@
     "share_count": 2163
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 122,
+   "rank_hours": 123,
    "create_time": 1793348802
   },
   {
@@ -797,13 +797,13 @@
    "duration": 153.903,
    "playlet_name": "锋芒自昭来",
    "statistics": {
-    "digg_count": 13013,
-    "comment_count": 6159,
-    "collect_count": 4590,
+    "digg_count": 13042,
+    "comment_count": 6192,
+    "collect_count": 4597,
     "share_count": 657
    },
    "first_rank_time": 1795384800,
-   "rank_hours": 84,
+   "rank_hours": 85,
    "create_time": 1795357678
   },
   {
@@ -828,7 +828,7 @@
     "share_count": 399
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795448955
   },
   {
@@ -847,13 +847,13 @@
    "duration": 579.99,
    "playlet_name": "重生高三，请停止你的魅力输出",
    "statistics": {
-    "digg_count": 44126,
-    "comment_count": 475,
-    "collect_count": 10096,
-    "share_count": 2053
+    "digg_count": 44283,
+    "comment_count": 478,
+    "collect_count": 10114,
+    "share_count": 2069
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 47,
+   "rank_hours": 48,
    "create_time": 1795531400
   },
   {
@@ -878,7 +878,7 @@
     "share_count": 526
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 16,
+   "rank_hours": 17,
    "create_time": 1795237276
   },
   {
@@ -897,13 +897,13 @@
    "duration": 179.05,
    "playlet_name": "数到一万开箱，精神小伙成了我爸",
    "statistics": {
-    "digg_count": 2735,
+    "digg_count": 2805,
     "comment_count": 29,
-    "collect_count": 998,
-    "share_count": 168
+    "collect_count": 1032,
+    "share_count": 173
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795574202
   },
   {
@@ -928,7 +928,7 @@
     "share_count": 149
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795579620
   },
   {
@@ -953,7 +953,7 @@
     "share_count": 162
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 2,
+   "rank_hours": 3,
    "create_time": 1795303746
   },
   {
@@ -978,7 +978,7 @@
     "share_count": 326
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 26,
+   "rank_hours": 27,
    "create_time": 1795433709
   },
   {
@@ -1003,7 +1003,7 @@
     "share_count": 118
    },
    "first_rank_time": 1795568400,
-   "rank_hours": 15,
+   "rank_hours": 16,
    "create_time": 1795262799
   },
   {
@@ -1028,7 +1028,7 @@
     "share_count": 269
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 2,
+   "rank_hours": 3,
    "create_time": 1795669199
   },
   {
@@ -1053,7 +1053,7 @@
     "share_count": 783
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1794446174
   },
   {
@@ -1072,13 +1072,13 @@
    "duration": 164.143,
    "playlet_name": "玉掌识归人",
    "statistics": {
-    "digg_count": 4478,
-    "comment_count": 28,
-    "collect_count": 2123,
-    "share_count": 262
+    "digg_count": 4607,
+    "comment_count": 29,
+    "collect_count": 2191,
+    "share_count": 269
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 16,
+   "rank_hours": 17,
    "create_time": 1795490229
   },
   {
@@ -1103,7 +1103,7 @@
     "share_count": 18
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795567279
   },
   {
@@ -1128,7 +1128,7 @@
     "share_count": 125
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795343111
   },
   {
@@ -1153,7 +1153,7 @@
     "share_count": 280
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 122,
+   "rank_hours": 123,
    "create_time": 1795261667
   },
   {
@@ -1178,7 +1178,7 @@
     "share_count": 40
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795522470
   },
   {
@@ -1203,7 +1203,7 @@
     "share_count": 261
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 2,
+   "rank_hours": 3,
    "create_time": 1795515094
   },
   {
@@ -1228,7 +1228,7 @@
     "share_count": 810
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 59,
+   "rank_hours": 60,
    "create_time": 1795345287
   },
   {
@@ -1253,7 +1253,7 @@
     "share_count": 100
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 21,
+   "rank_hours": 22,
    "create_time": 1795527410
   }
  ]
