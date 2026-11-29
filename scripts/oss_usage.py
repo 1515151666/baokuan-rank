@@ -31,40 +31,24 @@ RE_IP = re.compile(r"^\d{1,3}(\.\d{1,3}){3}$")
 RE_OP = re.compile(r"^[A-Z][A-Za-z]{2,}$")
 
 
+RE_LINE = re.compile(
+    r'^(?P<ip>\S+) \S+ \S+ \[(?P<time>[^\]]+)\] "(?P<method>\S+) (?P<url>[^" ]*)[^"]*" '
+    r'(?P<status>\d{3}) (?P<sent>\d+)')
+
+
 def parse(line):
-    """返回 (date, hour, ip, path, status, bytes) 或 None。"""
-    toks = line.split()
-    if len(toks) < 10:
-        return None
-    tm = None
-    ti = -1
-    for i, t in enumerate(toks[:5]):
-        m = RE_TIME.search(t)
-        if m:
-            tm, ti = m.group(1), i
-            break
-    if not tm:
+    """OSS 访问日志（Apache combined 风格）→ (date, hour, ip, path, status, sent)。"""
+    m = RE_LINE.match(line)
+    if not m:
         return None
     try:
-        if tm.startswith("["):
-            dt = datetime.strptime(tm[1:], "%d/%b/%Y:%H:%M:%S")
-        else:
-            dt = datetime.fromisoformat(tm.replace(" ", "T")[:19])
+        dt = datetime.strptime(m.group("time")[:20], "%d/%b/%Y:%H:%M:%S")
     except Exception:
         return None
-    ip = toks[ti + 1] if ti + 1 < len(toks) and RE_IP.match(toks[ti + 1]) else ""
-    path = ""
-    status = 0
-    sent = 0
-    for t in toks[ti + 1:]:
-        if not path and t.endswith(".json"):
-            path = t.rsplit("/", 1)[-1]
-        if not status and re.match(r"^[1-5]\d{2}$", t):
-            status = int(t)
-        elif status and not sent and re.match(r"^\d+$", t):
-            sent = int(t)
-            break
-    return (dt.strftime("%Y-%m-%d"), dt.hour, ip, path, status, sent)
+    url = m.group("url")
+    path = url.split("?", 1)[0].rsplit("/", 1)[-1]
+    return (dt.strftime("%Y-%m-%d"), dt.hour, m.group("ip"), path,
+            int(m.group("status")), int(m.group("sent")))
 
 
 def main():
@@ -78,11 +62,15 @@ def main():
     files = 0
     scanned = 0
     for obj in oss2.ObjectIterator(bucket, prefix=PREFIX):
-        if not obj.key.endswith(".gz"):
+        key = obj.key
+        if key.endswith("/") or obj.size == 0:
             continue
         try:
-            raw = bucket.get_object(obj.key).read()
-            text = gzip.decompress(raw).decode("utf-8", "replace")
+            raw = bucket.get_object(key).read()
+            if raw[:2] == b"\x1f\x8b":
+                text = gzip.decompress(raw).decode("utf-8", "replace")
+            else:
+                text = raw.decode("utf-8", "replace")
         except Exception:
             continue
         files += 1
