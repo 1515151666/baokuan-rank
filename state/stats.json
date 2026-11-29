@@ -2377,12 +2377,13 @@
  },
  "7712018140422925733": {
   "ok": true,
-  "like": 3479,
-  "comment": 42,
-  "collect": 406,
-  "share": 163,
+  "like": 4383,
+  "comment": 91,
+  "collect": 497,
+  "share": 170,
   "create_time": 1795594702,
-  "ts": 1795918036.7741416,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/3a4dab18d7926149e616a1471b1a8dd0/6b0c16bb/video/tos/cn/tos-cn-ve-15c000-ce/oAQQoIhRwARGEbmw9FfKprDB8wBe0EAjoBUsgQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=601&bt=601&cs=0&ds=4&ft=tQiBtKJqRv.sgGC~pWHghwy35fnobLh-oJWU_4VBrIkJNv7TGW&mime_type=video_mp4&qs=0&rc=PDM1OzU2ZWY0OGVlaTVnOkBpM3I8c205cnU8ZjMzbGkzNUAyYDZfXmBgXjMxNDMuLjEvYSNhMDYzMmQ0NTBhLS1kLTVzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1795943236&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261129170716315782B209EFBB5D503E",
+  "ts": 1795943237.3280046,
   "rank": 27,
   "author": "甜财运Lucky",
   "source": "tikhub"
