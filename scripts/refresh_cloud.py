@@ -125,12 +125,26 @@ def tikhub_fetch(key, aid):
                 detail = ((r.json().get("data") or {}).get("aweme_detail")) or {}
                 st = detail.get("statistics") or {}
                 if st:
+                    play = ""
+                    try:
+                        video = detail.get("video") or {}
+                        urls = ((video.get("play_addr") or {}).get("url_list") or [])
+                        if urls:
+                            play = str(urls[0])
+                        elif video.get("bit_rate"):
+                            rates = sorted(video["bit_rate"], key=lambda x: -(x.get("bit_rate") or 0))
+                            urls = ((rates[0].get("play_addr") or {}).get("url_list") or [])
+                            if urls:
+                                play = str(urls[0])
+                    except Exception:
+                        play = ""
                     return ({"ok": True,
                              "like": int(st.get("digg_count") or 0),
                              "comment": int(st.get("comment_count") or 0),
                              "collect": int(st.get("collect_count") or 0),
                              "share": int(st.get("share_count") or 0),
-                             "create_time": int(detail.get("create_time") or 0)}, "")
+                             "create_time": int(detail.get("create_time") or 0),
+                             "play_url": play}, "")
                 return (None, "no statistics")
             if r.status_code in (401, 402, 403, 429):
                 return (None, "HTTP %s %s" % (r.status_code, (r.text or "")[:80]))
@@ -256,6 +270,7 @@ def build_doc(period, items, stats, hist, usage, overrides):
             "comprehensive_index": it.get("comprehensive_index") or 0,
             "play": it.get("play") or 0, "cost": it.get("cost") or 0,
             "duration": it.get("duration") or 0, "playlet_name": it.get("playlet_name") or "",
+            "play_url": st.get("play_url") or "",
             "statistics": {"digg_count": st.get("like", 0), "comment_count": st.get("comment", 0),
                            "collect_count": st.get("collect", 0), "share_count": st.get("share", 0)},
             "first_rank_time": first_ts,
