@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-11-29 14:08:01",
- "snapshot_hour": "2026-11-29 14:00",
+ "fetched_at": "2026-11-29 15:07:41",
+ "snapshot_hour": "2026-11-29 15:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -28,7 +28,7 @@
     "share_count": 1101
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795600554
   },
   {
@@ -53,7 +53,7 @@
     "share_count": 1286
    },
    "first_rank_time": 1795561200,
-   "rank_hours": 68,
+   "rank_hours": 69,
    "create_time": 1795540008
   },
   {
@@ -78,7 +78,7 @@
     "share_count": 619
    },
    "first_rank_time": 1795518000,
-   "rank_hours": 113,
+   "rank_hours": 114,
    "create_time": 1795497307
   },
   {
@@ -103,7 +103,7 @@
     "share_count": 791
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 126,
+   "rank_hours": 127,
    "create_time": 1795425904
   },
   {
@@ -128,7 +128,7 @@
     "share_count": 736
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 125,
+   "rank_hours": 126,
    "create_time": 1795437878
   },
   {
@@ -153,7 +153,7 @@
     "share_count": 1663
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 61,
+   "rank_hours": 62,
    "create_time": 1795539944
   },
   {
@@ -178,7 +178,7 @@
     "share_count": 433
    },
    "first_rank_time": 1795604400,
-   "rank_hours": 58,
+   "rank_hours": 59,
    "create_time": 1795574726
   },
   {
@@ -203,7 +203,7 @@
     "share_count": 254
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795514437
   },
   {
@@ -228,7 +228,7 @@
     "share_count": 565
    },
    "first_rank_time": 1795359600,
-   "rank_hours": 130,
+   "rank_hours": 131,
    "create_time": 1795317679
   },
   {
@@ -253,7 +253,7 @@
     "share_count": 631
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795484699
   },
   {
@@ -278,7 +278,7 @@
     "share_count": 253
    },
    "first_rank_time": 1795618800,
-   "rank_hours": 55,
+   "rank_hours": 56,
    "create_time": 1795572005
   },
   {
@@ -297,13 +297,13 @@
    "duration": 161.008,
    "playlet_name": "逃亡查旧案",
    "statistics": {
-    "digg_count": 11366,
-    "comment_count": 10990,
-    "collect_count": 2605,
-    "share_count": 309
+    "digg_count": 11400,
+    "comment_count": 11009,
+    "collect_count": 2603,
+    "share_count": 316
    },
    "first_rank_time": 1795809600,
-   "rank_hours": 17,
+   "rank_hours": 18,
    "create_time": 1795580515
   },
   {
@@ -328,7 +328,7 @@
     "share_count": 222
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795523542
   },
   {
@@ -347,13 +347,13 @@
    "duration": 126.108,
    "playlet_name": "一犬守老宅",
    "statistics": {
-    "digg_count": 6485,
+    "digg_count": 6527,
     "comment_count": 51,
-    "collect_count": 1928,
-    "share_count": 252
+    "collect_count": 1937,
+    "share_count": 255
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795535702
   },
   {
@@ -378,7 +378,7 @@
     "share_count": 1298
    },
    "first_rank_time": 1795417200,
-   "rank_hours": 20,
+   "rank_hours": 21,
    "create_time": 1795377123
   },
   {
@@ -403,7 +403,7 @@
     "share_count": 171
    },
    "first_rank_time": 1795683600,
-   "rank_hours": 20,
+   "rank_hours": 21,
    "create_time": 1795520800
   },
   {
@@ -428,7 +428,7 @@
     "share_count": 215
    },
    "first_rank_time": 1795658400,
-   "rank_hours": 28,
+   "rank_hours": 29,
    "create_time": 1795427492
   },
   {
@@ -453,7 +453,7 @@
     "share_count": 273
    },
    "first_rank_time": 1795582800,
-   "rank_hours": 64,
+   "rank_hours": 65,
    "create_time": 1795515985
   },
   {
@@ -478,7 +478,7 @@
     "share_count": 216
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795572009
   },
   {
@@ -503,7 +503,7 @@
     "share_count": 424
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795505470
   },
   {
@@ -528,7 +528,7 @@
     "share_count": 649
    },
    "first_rank_time": 1795867200,
-   "rank_hours": 19,
+   "rank_hours": 20,
    "create_time": 1795662377
   },
   {
@@ -553,7 +553,7 @@
     "share_count": 235
    },
    "first_rank_time": 1795672800,
-   "rank_hours": 30,
+   "rank_hours": 31,
    "create_time": 1795561043
   },
   {
@@ -578,7 +578,7 @@
     "share_count": 548
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 124,
+   "rank_hours": 125,
    "create_time": 1793625092
   },
   {
@@ -597,13 +597,13 @@
    "duration": 121.718,
    "playlet_name": "尘颜散尽遇东宫",
    "statistics": {
-    "digg_count": 10145,
-    "comment_count": 7628,
-    "collect_count": 7258,
-    "share_count": 791
+    "digg_count": 10925,
+    "comment_count": 7834,
+    "collect_count": 7920,
+    "share_count": 843
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 18,
+   "rank_hours": 19,
    "create_time": 1795572673
   },
   {
@@ -622,13 +622,13 @@
    "duration": 386.52,
    "playlet_name": "闺蜜白吃我五年，我开酒楼她慌了",
    "statistics": {
-    "digg_count": 5954,
-    "comment_count": 115,
-    "collect_count": 1025,
-    "share_count": 288
+    "digg_count": 6470,
+    "comment_count": 118,
+    "collect_count": 1077,
+    "share_count": 292
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795566491
   },
   {
@@ -647,13 +647,13 @@
    "duration": 123.438,
    "playlet_name": "盛宴散尽，我已长眠",
    "statistics": {
-    "digg_count": 12869,
-    "comment_count": 7711,
-    "collect_count": 4627,
-    "share_count": 625
+    "digg_count": 13120,
+    "comment_count": 7819,
+    "collect_count": 4697,
+    "share_count": 631
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 124,
+   "rank_hours": 125,
    "create_time": 1794208155
   },
   {
@@ -678,7 +678,7 @@
     "share_count": 51
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795511508
   },
   {
@@ -703,7 +703,7 @@
     "share_count": 93
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795514399
   },
   {
@@ -728,7 +728,7 @@
     "share_count": 212
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795254110
   },
   {
@@ -753,7 +753,7 @@
     "share_count": 153
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795575625
   },
   {
@@ -772,13 +772,13 @@
    "duration": 251.267,
    "playlet_name": "顾总你认错人了",
    "statistics": {
-    "digg_count": 107407,
-    "comment_count": 465,
-    "collect_count": 14255,
-    "share_count": 2163
+    "digg_count": 107872,
+    "comment_count": 469,
+    "collect_count": 14300,
+    "share_count": 2171
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 124,
+   "rank_hours": 125,
    "create_time": 1793348802
   },
   {
@@ -803,7 +803,7 @@
     "share_count": 657
    },
    "first_rank_time": 1795384800,
-   "rank_hours": 86,
+   "rank_hours": 87,
    "create_time": 1795357678
   },
   {
@@ -822,13 +822,13 @@
    "duration": 111.108,
    "playlet_name": "一口破缸藏灵泉，我把荒山变金山",
    "statistics": {
-    "digg_count": 8109,
+    "digg_count": 8173,
     "comment_count": 138,
-    "collect_count": 2696,
-    "share_count": 399
+    "collect_count": 2719,
+    "share_count": 403
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795448955
   },
   {
@@ -853,7 +853,7 @@
     "share_count": 2069
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 49,
+   "rank_hours": 50,
    "create_time": 1795531400
   },
   {
@@ -878,7 +878,7 @@
     "share_count": 567
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 18,
+   "rank_hours": 19,
    "create_time": 1795237276
   },
   {
@@ -903,7 +903,7 @@
     "share_count": 173
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795574202
   },
   {
@@ -928,7 +928,7 @@
     "share_count": 152
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795579620
   },
   {
@@ -947,13 +947,13 @@
    "duration": 340.1,
    "playlet_name": "秋来茶马恰逢君",
    "statistics": {
-    "digg_count": 796,
+    "digg_count": 822,
     "comment_count": 8,
     "collect_count": 163,
-    "share_count": 162
+    "share_count": 164
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 4,
+   "rank_hours": 5,
    "create_time": 1795303746
   },
   {
@@ -978,7 +978,7 @@
     "share_count": 329
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 28,
+   "rank_hours": 29,
    "create_time": 1795433709
   },
   {
@@ -1003,7 +1003,7 @@
     "share_count": 121
    },
    "first_rank_time": 1795568400,
-   "rank_hours": 17,
+   "rank_hours": 18,
    "create_time": 1795262799
   },
   {
@@ -1022,13 +1022,13 @@
    "duration": 419.1,
    "playlet_name": "女儿出嫁，全村大佬来撑腰",
    "statistics": {
-    "digg_count": 650,
+    "digg_count": 685,
     "comment_count": 15,
-    "collect_count": 128,
-    "share_count": 269
+    "collect_count": 133,
+    "share_count": 271
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 4,
+   "rank_hours": 5,
    "create_time": 1795669199
   },
   {
@@ -1053,7 +1053,7 @@
     "share_count": 800
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1794446174
   },
   {
@@ -1078,7 +1078,7 @@
     "share_count": 269
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 18,
+   "rank_hours": 19,
    "create_time": 1795490229
   },
   {
@@ -1097,13 +1097,13 @@
    "duration": 192.982,
    "playlet_name": "送我回村吃苦，我是全村掌中宝",
    "statistics": {
-    "digg_count": 1009,
-    "comment_count": 982,
-    "collect_count": 267,
+    "digg_count": 1024,
+    "comment_count": 991,
+    "collect_count": 277,
     "share_count": 18
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795567279
   },
   {
@@ -1128,7 +1128,7 @@
     "share_count": 125
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795343111
   },
   {
@@ -1147,13 +1147,13 @@
    "duration": 79.204,
    "playlet_name": "凶手进门那刻，全家以为我疯了",
    "statistics": {
-    "digg_count": 16795,
-    "comment_count": 133,
-    "collect_count": 3643,
-    "share_count": 280
+    "digg_count": 16874,
+    "comment_count": 135,
+    "collect_count": 3659,
+    "share_count": 282
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 124,
+   "rank_hours": 125,
    "create_time": 1795261667
   },
   {
@@ -1172,13 +1172,13 @@
    "duration": 93.376,
    "playlet_name": "凌晨两点，我请全家看喜事",
    "statistics": {
-    "digg_count": 2145,
-    "comment_count": 1570,
-    "collect_count": 593,
+    "digg_count": 2174,
+    "comment_count": 1581,
+    "collect_count": 598,
     "share_count": 40
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795522470
   },
   {
@@ -1197,13 +1197,13 @@
    "duration": 119.537,
    "playlet_name": "蟹塘改养鳄鱼，邻居看傻了",
    "statistics": {
-    "digg_count": 14630,
-    "comment_count": 20142,
-    "collect_count": 2761,
-    "share_count": 261
+    "digg_count": 15059,
+    "comment_count": 20557,
+    "collect_count": 2838,
+    "share_count": 265
    },
    "first_rank_time": 1795921200,
-   "rank_hours": 4,
+   "rank_hours": 5,
    "create_time": 1795515094
   },
   {
@@ -1222,13 +1222,13 @@
    "duration": 186.434,
    "playlet_name": "一院竹笋，三代账",
    "statistics": {
-    "digg_count": 51526,
-    "comment_count": 21388,
-    "collect_count": 11453,
-    "share_count": 810
+    "digg_count": 51620,
+    "comment_count": 21434,
+    "collect_count": 11479,
+    "share_count": 813
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 61,
+   "rank_hours": 62,
    "create_time": 1795345287
   },
   {
@@ -1247,13 +1247,13 @@
    "duration": 224.934,
    "playlet_name": "冰锋遇恒光",
    "statistics": {
-    "digg_count": 9332,
-    "comment_count": 85,
-    "collect_count": 594,
-    "share_count": 100
+    "digg_count": 9810,
+    "comment_count": 86,
+    "collect_count": 617,
+    "share_count": 103
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 23,
+   "rank_hours": 24,
    "create_time": 1795527410
   }
  ]
