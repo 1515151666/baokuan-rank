@@ -29,9 +29,9 @@ jobs:
       - name: refresh
         env:
           TIKHUB_KEY: ${{ secrets.TIKHUB_KEY }}
-          STATS_MAX: "30"
-          STATS_AGE_H: "3"
-          STATS_BUDGET: "0.30"
+          STATS_MAX: "40"
+          STATS_AGE_H: "2"
+          STATS_BUDGET: "0.90"
           ENRICH_MAX: "30"
           MAX_ITEMS: "50"
         run: python scripts/refresh_cloud.py
