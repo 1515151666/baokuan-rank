@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-03 08:07:30",
+ "fetched_at": "2026-12-03 08:12:17",
  "snapshot_hour": "2026-12-03 08:00",
  "video_rank_info": [
   {
@@ -749,11 +749,11 @@
    "cost": 221972.0,
    "duration": 295.5,
    "playlet_name": "我的婚宴你蹭不起",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/7c7ba8ad95007909b3a738ebbac40864/6b1089cd/video/tos/cn/tos-cn-ve-15/oYasIvFwyeaFUloEBQDAEfCk72WANCsBhDE7fv/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=936&bt=936&cs=0&ds=4&ft=c2YTctGHQPRUFAfuu.6.AYWSYQp-3aDtGUqPd_Rq8_45a&mime_type=video_mp4&qs=0&rc=NjU5NTxnZTQ3Zjg6Ojo2ZkBpajhocWw5cms0ZjMzNGkzM0BhMzAuYGMvNl4xYjIwLzQwYSNrbWthMmRjcy9hLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1796234870&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261203020750FF122F14F3CBA4CADB11",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a75e61ffd430c8c7aebfcab42be27b09/6b10df33/video/tos/cn/tos-cn-ve-15/oYasIvFwyeaFUloEBQDAEfCk72WANCsBhDE7fv/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=936&bt=936&cs=0&ds=4&ft=ANlhAGb69Dfxfnus~oJChufZlcbQkI32bL1yUPUiZmkaY3&mime_type=video_mp4&qs=0&rc=NjU5NTxnZTQ3Zjg6Ojo2ZkBpajhocWw5cms0ZjMzNGkzM0BhMzAuYGMvNl4xYjIwLzQwYSNrbWthMmRjcy9hLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1796256732&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261203081212F0DD941A30D813E139BE",
    "statistics": {
-    "digg_count": 10818,
+    "digg_count": 10873,
     "comment_count": 243,
-    "collect_count": 1748,
+    "collect_count": 1752,
     "share_count": 409
    },
    "first_rank_time": 1795460400,
@@ -827,10 +827,10 @@
    "cost": 299305.0,
    "duration": 192.034,
    "playlet_name": "半盒白菜，断了十年师徒情",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/875a0fd34be658323d4087b5ae88855f/6b108967/video/tos/cn/tos-cn-ve-15c000-ce/o8AlyqtUBiEhItuFdaB7MaPAGP8wQL1gAivIw/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=877&bt=877&cs=0&ds=4&ft=c2YTctGHQPRUz~fuu.6.AYWSY7p-3aDtGjnaDWAq8_45a&mime_type=video_mp4&qs=0&rc=ZTU3ZjZmMzk4OzNkN2llZEBpM2k2aHY5cndmZjMzbGkzNUA1Yy81YTUuNmAxNmIyM2A1YSNpX3JrMmQ0LS5hLS1kLTVzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796234871&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261203020751F82207FA68167F2EBC71",
+   "play_url": "https://v5-hl-mly-ov.zjcdn.com/a46a4c443f05920ead8d86b54666c8ab/6b10dece/video/tos/cn/tos-cn-ve-15c000-ce/o8AlyqtUBiEhItuFdaB7MaPAGP8wQL1gAivIw/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=877&bt=877&cs=0&ds=4&ft=rx4qWzd8dX6~ejrYlEonsMYa8.6QHCD-_4ZYyoZCnzma0NMgxRyqFZ&mime_type=video_mp4&qs=0&rc=ZTU3ZjZmMzk4OzNkN2llZEBpM2k2aHY5cndmZjMzbGkzNUA1Yy81YTUuNmAxNmIyM2A1YSNpX3JrMmQ0LS5hLS1kLTVzcw%3D%3D&btag=c0000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1796256734&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120308121461487F6090463BF6132C",
    "statistics": {
-    "digg_count": 4612,
-    "comment_count": 405,
+    "digg_count": 4610,
+    "comment_count": 404,
     "collect_count": 505,
     "share_count": 162
    },
@@ -957,11 +957,11 @@
    "cost": 281155.0,
    "duration": 170.482,
    "playlet_name": "前女友归来，我的苦日子到头了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1c88c8f0922ee649f3a366629c68a28c/6b10894f/video/tos/cn/tos-cn-ve-15/oE9EMrbcitWAAiukgQDINgAEsfYBBQB8AE9f9r/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1163&bt=1163&cs=0&ds=4&ft=3Saj37T9p~btT-Lrk2Nq1lQ8JioRInGhjv2c6B3J507fWCVvDDQkkzciUdS8ousZ.&mime_type=video_mp4&qs=0&rc=NGc1NGU4O2g3Ozg5NzRmOkBpM2VwOXY5cmkzZjMzNGkzM0AuYzM2X15fNjAxLzEuNi5gYSM1LnNiMmRzMy9hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1796234869&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261203020749AAC724123942FC4714D3",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/49505d7af7e4850ebf3b0c3351d79dae/6b10deb4/video/tos/cn/tos-cn-ve-15/oE9EMrbcitWAAiukgQDINgAEsfYBBQB8AE9f9r/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1163&bt=1163&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYnj_3aDtG31k7G0q8_45a&mime_type=video_mp4&qs=0&rc=NGc1NGU4O2g3Ozg5NzRmOkBpM2VwOXY5cmkzZjMzNGkzM0AuYzM2X15fNjAxLzEuNi5gYSM1LnNiMmRzMy9hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796256730&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261203081210077545475971A1670886",
    "statistics": {
-    "digg_count": 28870,
+    "digg_count": 28918,
     "comment_count": 215,
-    "collect_count": 6056,
+    "collect_count": 6061,
     "share_count": 828
    },
    "first_rank_time": 1795460400,
