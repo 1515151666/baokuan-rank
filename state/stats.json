@@ -7065,14 +7065,14 @@
  },
  "7714930499260550443": {
   "ok": true,
-  "like": 1729,
-  "comment": 15,
-  "collect": 154,
-  "share": 26,
+  "like": 3354,
+  "comment": 75,
+  "collect": 333,
+  "share": 105,
   "create_time": 1796273517,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ddeb4b9c4a6d4532af7f6469a4de442e/6b11bf79/video/tos/cn/tos-cn-ve-15/oYAQZuNngiEy8m5RzaBlIQvvlP8xQDDYAi6IB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=803&bt=803&cs=0&ds=4&ft=CZdgCYlIDyjNHvVQ9wRRHGXhd.WP6ErR3-ApQX&mime_type=video_mp4&qs=0&rc=NmZkNjY0ZTczNzY2NThoaUBpM3Q3c3Y5cm1oZjMzNGkzM0AvMi02NF8yNi8xNGNeMi0yYSNrNDVwMmRrczVhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1796314041&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261204000721491479C6E08EA4D37B4F",
-  "ts": 1796314042.6453934,
-  "rank": 26,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/72edac45c6daf654eeddeb423608792c/6b124c18/video/tos/cn/tos-cn-ve-15/oYAQZuNngiEy8m5RzaBlIQvvlP8xQDDYAi6IB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=803&bt=803&cs=0&ds=4&ft=tQiBtKJqRv.s.hC~pWHghwy35fnobLeV36WU_45cm~bJNv7TGW&mime_type=video_mp4&qs=0&rc=NmZkNjY0ZTczNzY2NThoaUBpM3Q3c3Y5cm1oZjMzNGkzM0AvMi02NF8yNi8xNGNeMi0yYSNrNDVwMmRrczVhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1796350040&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261204100720A90E5EC1208D5D577AEE",
+  "ts": 1796350041.1759033,
+  "rank": 28,
   "author": "丑小鸭1",
   "source": "tikhub"
  },
@@ -7308,6 +7308,19 @@
   "ts": 1796346449.0404065,
   "rank": 30,
   "author": "辛巴追剧",
+  "source": "tikhub"
+ },
+ "7715080607512557049": {
+  "ok": true,
+  "like": 3521,
+  "comment": 6,
+  "collect": 294,
+  "share": 80,
+  "create_time": 1796308304,
+  "play_url": "https://v26-webf.douyinvod.com/b1b7015f787a5e58c47b742c17bdb3c5/6b124b7f/video/tos/cn/tos-cn-ve-15c000-ce/oAQej2FsxRjOhLeHtqwGlAhD4jTeAfWXAII2Id/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1184&bt=1184&cs=0&ds=4&ft=W-ZeBHqIRv.snpC~pWHghwy35fnobL5V36WU_4fsqtlJNv7TGW&mime_type=video_mp4&qs=0&rc=M2doZGc0ZDU5Ojc1ZGllOUBpamszdXU5cjpxZjMzbGkzNEAwXy5eLy9gNl8xNjEvYi9gYSNucmBeMmRzYDVhLS1kLWJzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1796350037&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261204100716B5EEC8369D4B4D489F66",
+  "ts": 1796350038.4735057,
+  "rank": 16,
+  "author": "好运橙子1",
   "source": "tikhub"
  }
 }
