@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-05 00:08:44",
- "snapshot_hour": "2026-12-05 00:00",
+ "fetched_at": "2026-12-05 01:07:25",
+ "snapshot_hour": "2026-12-05 01:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -29,7 +29,7 @@
     "share_count": 826
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 255,
+   "rank_hours": 256,
    "create_time": 1795437878
   },
   {
@@ -55,7 +55,7 @@
     "share_count": 835
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 256,
+   "rank_hours": 257,
    "create_time": 1795425904
   },
   {
@@ -81,7 +81,7 @@
     "share_count": 680
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795483764
   },
   {
@@ -107,7 +107,7 @@
     "share_count": 482
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795505470
   },
   {
@@ -133,7 +133,7 @@
     "share_count": 724
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795484699
   },
   {
@@ -159,7 +159,7 @@
     "share_count": 286
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795506805
   },
   {
@@ -185,7 +185,7 @@
     "share_count": 752
    },
    "first_rank_time": 1795359600,
-   "rank_hours": 260,
+   "rank_hours": 261,
    "create_time": 1795317679
   },
   {
@@ -211,7 +211,7 @@
     "share_count": 449
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 158,
+   "rank_hours": 159,
    "create_time": 1795433709
   },
   {
@@ -237,7 +237,7 @@
     "share_count": 483
    },
    "first_rank_time": 1795384800,
-   "rank_hours": 197,
+   "rank_hours": 198,
    "create_time": 1795360058
   },
   {
@@ -263,7 +263,7 @@
     "share_count": 621
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795526248
   },
   {
@@ -289,7 +289,7 @@
     "share_count": 354
    },
    "first_rank_time": 1795582800,
-   "rank_hours": 160,
+   "rank_hours": 161,
    "create_time": 1795516353
   },
   {
@@ -315,7 +315,7 @@
     "share_count": 345
    },
    "first_rank_time": 1795582800,
-   "rank_hours": 194,
+   "rank_hours": 195,
    "create_time": 1795515985
   },
   {
@@ -341,7 +341,7 @@
     "share_count": 379
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 148,
+   "rank_hours": 149,
    "create_time": 1795490229
   },
   {
@@ -367,7 +367,7 @@
     "share_count": 580
    },
    "first_rank_time": 1795485600,
-   "rank_hours": 255,
+   "rank_hours": 256,
    "create_time": 1795409377
   },
   {
@@ -393,7 +393,7 @@
     "share_count": 305
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 254,
+   "rank_hours": 255,
    "create_time": 1795429420
   },
   {
@@ -419,7 +419,7 @@
     "share_count": 251
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795517199
   },
   {
@@ -445,7 +445,7 @@
     "share_count": 230
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795480186
   },
   {
@@ -471,7 +471,7 @@
     "share_count": 342
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795485602
   },
   {
@@ -497,7 +497,7 @@
     "share_count": 162
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795343111
   },
   {
@@ -523,7 +523,7 @@
     "share_count": 1182
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1793525211
   },
   {
@@ -549,7 +549,7 @@
     "share_count": 216
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795509004
   },
   {
@@ -575,7 +575,7 @@
     "share_count": 294
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795466132
   },
   {
@@ -601,7 +601,7 @@
     "share_count": 145
    },
    "first_rank_time": 1795568400,
-   "rank_hours": 147,
+   "rank_hours": 148,
    "create_time": 1795262799
   },
   {
@@ -627,7 +627,7 @@
     "share_count": 386
    },
    "first_rank_time": 1795582800,
-   "rank_hours": 150,
+   "rank_hours": 151,
    "create_time": 1795496584
   },
   {
@@ -653,7 +653,7 @@
     "share_count": 234
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795504524
   },
   {
@@ -679,7 +679,7 @@
     "share_count": 202
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795485396
   },
   {
@@ -705,7 +705,7 @@
     "share_count": 140
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795526726
   },
   {
@@ -731,7 +731,7 @@
     "share_count": 475
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795250942
   },
   {
@@ -757,7 +757,7 @@
     "share_count": 165
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795520256
   },
   {
@@ -783,7 +783,7 @@
     "share_count": 47
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795485603
   },
   {
@@ -809,7 +809,7 @@
     "share_count": 349
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795468608
   },
   {
@@ -835,7 +835,7 @@
     "share_count": 106
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795488394
   },
   {
@@ -861,7 +861,7 @@
     "share_count": 419
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 254,
+   "rank_hours": 255,
    "create_time": 1795261667
   },
   {
@@ -879,15 +879,15 @@
    "cost": 407654.0,
    "duration": 47.716,
    "playlet_name": "那晚，猪叫了三天三夜",
-   "play_url": "https://v3-dy-o.zjcdn.com/38221ccee1ec51be1fbbb477dd0e5ad5/6b12bb49/video/tos/cn/tos-cn-ve-15c000-ce/ooFSwgBQgE1Fiwqm7nfBeu7sOyr8krAbAiEqJI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=946&bt=946&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY0Vr3aDtGo0LSHAq8_45a&mime_type=video_mp4&qs=0&rc=aDxnZTw8N2Y8aTY3aWlnNUBpM2VoN2w5cndxZjMzbGkzNUAzNC1hM2I2NS4xY2AtMDUxYSNpaWdrMmRzMy9hLS1kLTRzcw%3D%3D&btag=c0000e00020000&cc=1f&cquery=100B_100x_100z_100o_100w&dy_q=1796378858&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261204180738390C0D07AC082A43F263&req_cdn_type=",
+   "play_url": "https://v3-web.douyinvod.com/5f6ccc91b415cfefd98d89cd5c242a92/6b131da7/video/tos/cn/tos-cn-ve-15c000-ce/ooFSwgBQgE1Fiwqm7nfBeu7sOyr8krAbAiEqJI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=946&bt=946&cs=0&ds=4&ft=WZwg0qD1fjCdzi~ORcgpdQ9-fgqdzrK05YM6RkarWNq5ljVhWL6&mime_type=video_mp4&qs=0&rc=aDxnZTw8N2Y8aTY3aWlnNUBpM2VoN2w5cndxZjMzbGkzNUAzNC1hM2I2NS4xY2AtMDUxYSNpaWdrMmRzMy9hLS1kLTRzcw%3D%3D&btag=c0000e00020000&cquery=100z_100o_100w_100B_100x&dy_q=1796404040&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120501072087EC9AA83A3540333B9C",
    "statistics": {
-    "digg_count": 6512,
-    "comment_count": 62,
-    "collect_count": 2574,
-    "share_count": 357
+    "digg_count": 6600,
+    "comment_count": 63,
+    "collect_count": 2587,
+    "share_count": 362
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795520181
   },
   {
@@ -913,7 +913,7 @@
     "share_count": 291
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795535702
   },
   {
@@ -939,7 +939,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 0
   },
   {
@@ -965,7 +965,7 @@
     "share_count": 223
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795533653
   },
   {
@@ -991,7 +991,7 @@
     "share_count": 295
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795254110
   },
   {
@@ -1017,7 +1017,7 @@
     "share_count": 424
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795490478
   },
   {
@@ -1043,7 +1043,7 @@
     "share_count": 158
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1795483745
   },
   {
@@ -1069,7 +1069,7 @@
     "share_count": 255
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795523542
   },
   {
@@ -1095,7 +1095,7 @@
     "share_count": 769
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 254,
+   "rank_hours": 255,
    "create_time": 1794208155
   },
   {
@@ -1121,7 +1121,7 @@
     "share_count": 189
    },
    "first_rank_time": 1795683600,
-   "rank_hours": 150,
+   "rank_hours": 151,
    "create_time": 1795520800
   },
   {
@@ -1147,7 +1147,7 @@
     "share_count": 366
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795366370
   },
   {
@@ -1173,7 +1173,7 @@
     "share_count": 201
    },
    "first_rank_time": 1796104800,
-   "rank_hours": 83,
+   "rank_hours": 84,
    "create_time": 1795398455
   },
   {
@@ -1199,7 +1199,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796400000,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 0
   },
   {
@@ -1225,7 +1225,7 @@
     "share_count": 76
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 153,
+   "rank_hours": 154,
    "create_time": 1795511508
   },
   {
@@ -1251,7 +1251,7 @@
     "share_count": 445
    },
    "first_rank_time": 1795485600,
-   "rank_hours": 255,
+   "rank_hours": 256,
    "create_time": 1795331958
   },
   {
@@ -1277,7 +1277,7 @@
     "share_count": 629
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 254,
+   "rank_hours": 255,
    "create_time": 1793625092
   },
   {
@@ -1295,15 +1295,15 @@
    "cost": 248458.0,
    "duration": 175.776,
    "playlet_name": "白月光刚嘚瑟，我一个闪身步飞升",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/7141a1d33879824dee2137fc89ab6ba3/6b12bbce/video/tos/cn/tos-cn-ve-15/okAg8FCvpfCnDDvn7faCYOB1AEEfBXnI4VdAQq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=923&bt=923&cs=0&ds=4&ft=c2YTctGHQPRUZXfuu.6.AYWSYwVr3aDtGd8jmBAq8_45a&mime_type=video_mp4&qs=0&rc=OWlmNWdmZWRlNzQ7ZGVkNUBpanYzbXQ5cnVyZTMzNGkzM0BfYy8wNTItX2MxYmIyNDBhYSNeLzVkMmRzaHJhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796378863&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261204180743848FA7E03A76249EAAB7",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c874c220c2532aaf1a5266139dedd07c/6b131e29/video/tos/cn/tos-cn-ve-15/okAg8FCvpfCnDDvn7faCYOB1AEEfBXnI4VdAQq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=923&bt=923&cs=0&ds=4&ft=4CF14-IvYsiAPRXtoWjKV0TBF_MAim8.Ina27qXWM.AmyyQZBZruf3Ry~VQWw&mime_type=video_mp4&qs=0&rc=OWlmNWdmZWRlNzQ7ZGVkNUBpanYzbXQ5cnVyZTMzNGkzM0BfYy8wNTItX2MxYmIyNDBhYSNeLzVkMmRzaHJhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796404042&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120501072160CD6863F33C4871D346",
    "statistics": {
-    "digg_count": 12416,
-    "comment_count": 195,
-    "collect_count": 3118,
-    "share_count": 725
+    "digg_count": 12461,
+    "comment_count": 196,
+    "collect_count": 3124,
+    "share_count": 731
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 254,
+   "rank_hours": 255,
    "create_time": 1795001803
   }
  ]
