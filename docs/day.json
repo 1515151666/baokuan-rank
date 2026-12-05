@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-05 21:07:46",
+ "fetched_at": "2026-12-05 21:09:21",
  "snapshot_hour": "2026-12-05 21:00",
  "video_rank_info": [
   {
@@ -515,12 +515,12 @@
    "cost": 575511.0,
    "duration": 164.721,
    "playlet_name": "渔港风吹又一年",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/0a996695b71238b807a1a972eabf5dce/6b13e2fc/video/tos/cn/tos-cn-ve-15c000-ce/ocAEQZCGdRrEfBydf4DkRItTnBY9EjFwYW7AGD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1461&bt=1461&cs=0&ds=4&ft=tQiBtKJqRv.sYUC~pWHghwy35fnobLR816WU_4I3DNDJNv7TGW&mime_type=video_mp4&qs=0&rc=O2c7NWg6N2c6PGhpMzpoZ0BpMzVnank5cnU3ZjMzbGkzNUA2MzVhYDReNl4xMDIzNi9hYSMwL3M1MmRjZTBhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796454440&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120515072041B988F610B9CBEE52ED",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f1b5a97918a8eb3c8088ec1619efe458/6b1437d4/video/tos/cn/tos-cn-ve-15c000-ce/ocAEQZCGdRrEfBydf4DkRItTnBY9EjFwYW7AGD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1461&bt=1461&cs=0&ds=4&ft=ANlhAGb69Dfxbpus~oJChufZlcLVKz32bLUG-8luZmkaY3&mime_type=video_mp4&qs=0&rc=O2c7NWg6N2c6PGhpMzpoZ0BpMzVnank5cnU3ZjMzbGkzNUA2MzVhYDReNl4xMDIzNi9hYSMwL3M1MmRjZTBhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796476160&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261205210920FE9635AA27E59F5115A6",
    "statistics": {
-    "digg_count": 11206,
-    "comment_count": 79,
-    "collect_count": 3500,
-    "share_count": 429
+    "digg_count": 11685,
+    "comment_count": 85,
+    "collect_count": 3641,
+    "share_count": 445
    },
    "first_rank_time": 1795852800,
    "rank_hours": 174,
