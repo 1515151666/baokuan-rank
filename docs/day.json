@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-05 11:08:21",
+ "fetched_at": "2026-12-05 11:29:56",
  "snapshot_hour": "2026-12-05 11:00",
  "video_rank_info": [
   {
@@ -229,12 +229,12 @@
    "cost": 947011.0,
    "duration": 164.003,
    "playlet_name": "风过桂院，我自盛开",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d42d2ab82c692555fc879dfce6a85422/6b135677/video/tos/cn/tos-cn-ve-15/okqWg9DgrIqsFHq44NfB9hIm3nv1bQAwAEAYeQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1115&bt=1115&cs=0&ds=4&ft=l1S7lXtWV0xwlCRfjCEd~XO59Coa40iX2kDJXmMyeF~4&mime_type=video_mp4&qs=0&rc=ZTZnPGU6OzNmOzw8ZzpkN0BpM3E0ZG05cjVqZTMzNGkzM0BfYzMzLTQ1Xy0xMF4yLzIuYSNqXm9sMmQ0cG5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796418467&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261205050747D2CE7CA3B1952F74C89A",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/48840d1f834e3c9a07baa53b9eca7e9f/6b13b007/video/tos/cn/tos-cn-ve-15/okqWg9DgrIqsFHq44NfB9hIm3nv1bQAwAEAYeQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1115&bt=1115&cs=0&ds=4&ft=c2YTctGHQPRUZXfu2rU-Z5jSYHdn3aDtG6s_6nAq8_45a&mime_type=video_mp4&qs=0&rc=ZTZnPGU6OzNmOzw8ZzpkN0BpM3E0ZG05cjVqZTMzNGkzM0BfYzMzLTQ1Xy0xMF4yLzIuYSNqXm9sMmQ0cG5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796441395&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612051129553F127332153F078E75D4",
    "statistics": {
-    "digg_count": 26331,
-    "comment_count": 17410,
-    "collect_count": 7176,
-    "share_count": 1070
+    "digg_count": 26638,
+    "comment_count": 17561,
+    "collect_count": 7265,
+    "share_count": 1078
    },
    "first_rank_time": 1795852800,
    "rank_hours": 164,
@@ -281,12 +281,12 @@
    "cost": 1886324.0,
    "duration": 509,
    "playlet_name": "五十岁宠夫，反骨仔排队喊我妈",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c45d86d0aaea70650589adc74bb245d3/6b1357ce/video/tos/cn/tos-cn-ve-15c000-ce/o0wHQgtRGPEK8DengIe7AAEB0LRm8WJB3EI7Df/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1271&bt=1271&cs=0&ds=4&ft=tQiBtKJqRv.sJGC~pWHghwy35fnobL1tw6WU_4ABR2bJNv7TGW&mime_type=video_mp4&qs=0&rc=NGU4aTk1ZjQ6ZGZoNTM4OUBpMzxpOWs5cm94ZjMzbGkzNUBgLjUvMy42XjUxYGMwLTNfYSNtbmAvMmRrLzRhLS1kLTVzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1796418465&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261205050745B93CA8412C63DE930F33",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/cf873749eb33f0f37821f6c0ed6cf0ea/6b13b15d/video/tos/cn/tos-cn-ve-15c000-ce/o0wHQgtRGPEK8DengIe7AAEB0LRm8WJB3EI7Df/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1271&bt=1271&cs=0&ds=4&ft=CZdgCYlIDyjNNEVQ9wD2rGXhd.oVzvI03-ApQX&mime_type=video_mp4&qs=0&rc=NGU4aTk1ZjQ6ZGZoNTM4OUBpMzxpOWs5cm94ZjMzbGkzNUBgLjUvMy42XjUxYGMwLTNfYSNtbmAvMmRrLzRhLS1kLTVzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1796441392&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261205112952698AC05AAE1C31EB5AC6",
    "statistics": {
-    "digg_count": 2657,
+    "digg_count": 2705,
     "comment_count": 112,
-    "collect_count": 1151,
-    "share_count": 308
+    "collect_count": 1170,
+    "share_count": 310
    },
    "first_rank_time": 1796245200,
    "rank_hours": 55,
@@ -671,12 +671,12 @@
    "cost": 1212496.0,
    "duration": 142.339,
    "playlet_name": "抱歉！我妈懒得争宠直接跑路",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/377d2e98f6aa72cdc672fdbf221d51a7/6b13564b/video/tos/cn/tos-cn-ve-15/oQvI9eWDgBAilnFIQEg2zVAmpMKga1mlBAeHiM/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1257&bt=1257&cs=0&ds=4&ft=CZdgCYlIDyjNHyVQ9w8VTGXhd.h8XkDR3-ApQX&mime_type=video_mp4&qs=0&rc=ZDs1aTo5NDg8aDozOTo8NkBpajxwPG05cnByZjMzNGkzM0AxMzA0NWItNS8xYF9eYjUwYSMvLmAzMmRraDBhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796418445&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612050507255F52D1F49DAB9BA6FDEC",
+   "play_url": "https://v3-web.douyinvod.com/8ec1ad271863484f2c594eb301a010c4/6b13afed/video/tos/cn/tos-cn-ve-15/oQvI9eWDgBAilnFIQEg2zVAmpMKga1mlBAeHiM/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1257&bt=1257&cs=0&ds=4&ft=I6NeyW8ZQPRUzqfu2rU-Z5jSYwdn3aDtG80JEZAq8_45a&mime_type=video_mp4&qs=0&rc=ZDs1aTo5NDg8aDozOTo8NkBpajxwPG05cnByZjMzNGkzM0AxMzA0NWItNS8xYF9eYjUwYSMvLmAzMmRraDBhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796441391&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612051129518E2A59848BE37A5568D2",
    "statistics": {
-    "digg_count": 2117,
-    "comment_count": 2986,
-    "collect_count": 737,
-    "share_count": 137
+    "digg_count": 2335,
+    "comment_count": 3236,
+    "collect_count": 833,
+    "share_count": 146
    },
    "first_rank_time": 1796263200,
    "rank_hours": 50,
