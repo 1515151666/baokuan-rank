@@ -9792,14 +9792,14 @@
  },
  "7715862688194219274": {
   "ok": true,
-  "like": 15535,
-  "comment": 79,
-  "collect": 1859,
-  "share": 411,
+  "like": 16800,
+  "comment": 89,
+  "collect": 1973,
+  "share": 428,
   "create_time": 1796490464,
-  "play_url": "https://v26-webf.douyinvod.com/b77c2ab03957d395311f07abe7adc3e9/6b16beef/video/tos/cn/tos-cn-ve-15/oICM77QVIEWkJLnADcrAUDEBFEzsCcxfgAfFU9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=971&bt=971&cs=0&ds=6&ft=n4BLTzHkQPRURjfuu.6.AYWSYuwrIaDtGAkJ49Aq8_45a&mime_type=video_mp4&qs=0&rc=NTM1NzhpaWg6OTRoM2k1NUBpanBrdXc5cm02ZjMzNGkzM0BgMzBiNjEwXl8xNDVgNjVeYSNebDFzMmQ0cV5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796641648&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612071907287CCE593BA929E12E6931",
-  "ts": 1796641648.9840474,
-  "rank": 26,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a39d1860926dca0a74ed19132c80e8ce/6b173d77/video/tos/cn/tos-cn-ve-15/ogDrBUZ2EM5Fc8WATglIFVfw97skDAQ7AfJEWC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1338&bt=1338&cs=0&ds=4&ft=tQiBtKJqRv.sNlC~pWHghwy35fnobLBviMWU_4zx~cbJNv7TGW&mime_type=video_mp4&qs=0&rc=Ozg5NGk1ZGlmaGY5NWg1PEBpanBrdXc5cm02ZjMzNGkzM0BjXmBhNl4tXzUxNmM2LTItYSNebDFzMmQ0cV5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796674040&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261208040720BDCAA9727E6592789DBE",
+  "ts": 1796674040.9214041,
+  "rank": 27,
   "author": "点点",
   "source": "tikhub"
  },
@@ -11049,6 +11049,32 @@
   "ts": 1796670439.3949437,
   "rank": 29,
   "author": "富得流油37",
+  "source": "tikhub"
+ },
+ "7715369464560490923": {
+  "ok": true,
+  "like": 11,
+  "comment": 0,
+  "collect": 6,
+  "share": 0,
+  "create_time": 1796375788,
+  "play_url": "https://v26-webf.douyinvod.com/3e741f52311179a29784bfb57a905d27/6b173dc3/video/tos/cn/tos-cn-ve-15/o4he9YEIQBAWHsJfQgFaS0IJkDemCBAaDCP7h4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=966&bt=966&cs=0&ds=3&ft=n4BLTzHkQPRUCAfu2rU-Z5jSYN8CIaDtGd9E-NAq8_45a&mime_type=video_mp4&qs=0&rc=NTg5PDU2PDlmZDZkZ2Q7M0BpM3hmbHY5cjQ6ZjMzNGkzM0AzMDFeMl9hNTQxMGAuM2BhYSNtNi8zMmRzczZhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1796674036&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026120804071680037B38EFA8AA11269F",
+  "ts": 1796674036.9716525,
+  "rank": 14,
+  "author": "敷衍",
+  "source": "tikhub"
+ },
+ "7690240287917999973": {
+  "ok": true,
+  "like": 3,
+  "comment": 0,
+  "collect": 0,
+  "share": 2,
+  "create_time": 1790524107,
+  "play_url": "https://v26-webf.douyinvod.com/e558ca168934ebf8efbe6e3c834b33bd/6b173c6b/video/tos/cn/tos-cn-ve-15c000-ce/ogriIxMBMvQ54irxNEOOkAGAaLP57O42ZiZW1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1308&bt=1308&cs=0&ds=3&ft=n4BLTzHkQPRUz_fuu.6.AYWSYV8CIaDtGO9asHAq8_45a&mime_type=video_mp4&qs=0&rc=aTg0OTVpZDZnaDVnOWkzNEBpM2treHU5cjVtZDMzbGkzNUA2MS1hNWJfNTAxNDAvLWBhYSMwYS5uMmRrZXBhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796674037&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612080407177CE8C01A699716D0514A",
+  "ts": 1796674038.3445008,
+  "rank": 25,
+  "author": "牛奶糖",
   "source": "tikhub"
  }
 }
