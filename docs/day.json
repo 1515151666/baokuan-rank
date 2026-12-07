@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-07 20:07:31",
+ "fetched_at": "2026-12-07 20:58:42",
  "snapshot_hour": "2026-12-07 20:00",
  "video_rank_info": [
   {
@@ -489,11 +489,11 @@
    "cost": 298932.0,
    "duration": 237.911,
    "playlet_name": "金枝错：重生后我抢先成了真公主",
-   "play_url": "https://v3-web.douyinvod.com/bb1ca207858b45bec27743c00581d5ef/6b167835/video/tos/cn/tos-cn-ve-15/ooFra8pQzAfwh9GEgQFMEYCDPfXRhGVEAABYRI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1996&bt=1996&cs=0&ds=4&ft=h89aoyPDRv.s.hC~pWHghwy35fnobLeuqMWU_4UDYtr2Nv7TGW&mime_type=video_mp4&qs=0&rc=Zjc2ZmRkaGdkODtmNmZlNEBpMzs0ZHI5cm1vZjMzNGkzM0AuX2FiMmI1NjQxLjU0XjA2YSNnLnEuMmRzaDVhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796623640&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207140720F3B33ACDC115BBC80E67",
+   "play_url": "https://v3-web.douyinvod.com/d0f0a30deef49f708c4bd570182cde67/6b16d899/video/tos/cn/tos-cn-ve-15/oQArq1KBCQ0iARieooEQb1ACoqgfmn4RgAiISB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1463&bt=1463&cs=0&ds=6&ft=_nmGT-WHDyjNNRVQ9wTqhLXhd.jQd7Q03-ApQX&mime_type=video_mp4&qs=0&rc=O2hkNmhnaWQ8ODRkMzQ7OUBpMzs0ZHI5cm1vZjMzNGkzM0BiMDJeYDNeX2ExYC02Y2NgYSNnLnEuMmRzaDVhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796648316&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261207205836F3F4D0144CF8B7A6723D",
    "statistics": {
-    "digg_count": 8864,
+    "digg_count": 9030,
     "comment_count": 35,
-    "collect_count": 2077,
+    "collect_count": 2113,
     "share_count": 283
    },
    "first_rank_time": 1796526000,
@@ -723,12 +723,12 @@
    "cost": 617773.0,
    "duration": 152.835,
    "playlet_name": "被当妖猫养，其实我是护国神兽",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2ca9769846f994c87a4b92ef2e0f45f6/6b1677df/video/tos/cn/tos-cn-ve-15/o0ILF1CAaBoZNgev6qEAMiiAzKB3lgQAtfLOFC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1349&bt=1349&cs=0&ds=4&ft=CZdgCYlIDyjNj_VQ9wOBKLXhd.UUDYr73-ApQX&mime_type=video_mp4&qs=0&rc=N2U0NTMzODVkPDNmNjtmZ0Bpajg7dXQ5cjprZjMzNGkzM0BhMzRfL182NjUxYy8uMzBfYSMyMnFqMmRjZy9hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796623639&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612071407199667DD927D7F3BED92FC",
+   "play_url": "https://v3-web.douyinvod.com/04476756ab36cc405104693ad7276b7b/6b16d842/video/tos/cn/tos-cn-ve-15/oYAqVOIgCBAiLioH8Ael6gfvrzB4ABTECQ91tF/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1055&bt=1055&cs=0&ds=6&ft=HmU3P812uV~.2JO5fA3lL0kI.qKZK~JE95uZMug3StD-v_Q9H6KM&mime_type=video_mp4&qs=0&rc=ZDM4OWhpZmU5ZjVmaDYzNEBpajg7dXQ5cjprZjMzNGkzM0A2XjJgNTA2XjYxXzVeYV4tYSMyMnFqMmRjZy9hLS1kLS9zcw%3D%3D&btag=80000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796648314&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261207205834D5AB13E7057673BD1B0F",
    "statistics": {
-    "digg_count": 24179,
-    "comment_count": 13610,
-    "collect_count": 8090,
-    "share_count": 991
+    "digg_count": 24632,
+    "comment_count": 13849,
+    "collect_count": 8246,
+    "share_count": 1007
    },
    "first_rank_time": 1795518000,
    "rank_hours": 311,
@@ -749,12 +749,12 @@
    "cost": 366820.0,
    "duration": 527.745,
    "playlet_name": "东北婆婆，硬核为川渝儿媳撑腰",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/9ad336bd75b597b9d884d232866a04a5/6b16795b/video/tos/cn/tos-cn-ve-15/ogA7nFIAKfCUekGKBQs9c1AgGeAcLBEyNC3WQR/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1240&bt=1240&cs=0&ds=4&ft=c2YTctGHQPRUGAfuu.6.AYWSYtvzIaDtG1C7JWAq8_45a&mime_type=video_mp4&qs=0&rc=NzZkMzhnNzRpNzY2ZmRoZUBpM3ZkPHM5cjo7ZjMzNGkzM0BgNC9iY2MyXi8xNTFiM182YSNkMy1sMmRrXzJhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796623644&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207140724D5E30BF9F6BB52AE4ADA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/9ba63be1a1c68b57943def4f8639413c/6b16d9be/video/tos/cn/tos-cn-ve-15/o84BsPDDFB5eFdkeI75AACGBhzFQIGifAWQIPE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1002&bt=1002&cs=0&ds=6&ft=bwtybEeZuV~.2JO5fA3lL0kI.qKZK~JEq5uZMug3x-JrHAQ9H6KM&mime_type=video_mp4&qs=0&rc=OGZkOTUzNTY5OzNlPGlkZ0BpM3ZkPHM5cjo7ZjMzNGkzM0A1MzUuMl8vXzIxY19iM2M0YSNkMy1sMmRrXzJhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796648319&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612072058390307AC3AF613A01103F4",
    "statistics": {
-    "digg_count": 5225,
-    "comment_count": 108,
-    "collect_count": 3107,
-    "share_count": 314
+    "digg_count": 5411,
+    "comment_count": 112,
+    "collect_count": 3201,
+    "share_count": 323
    },
    "first_rank_time": 1795554000,
    "rank_hours": 247,
@@ -1087,12 +1087,12 @@
    "cost": 165419.0,
    "duration": 149.559,
    "playlet_name": "穿成八零辣妻赚麻了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1df5a854de8e8a43d84591472a559a1d/6b1677e2/video/tos/cn/tos-cn-ve-15c000-ce/oAmPngoDrBowkcHFEeDI9AQkAEgQfEVwj9Iw8t/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1646&bt=1646&cs=0&ds=4&ft=CZdgCYlIDyjNHSVQ9wQBKLXhd.Z4agNR3-ApQX&mime_type=video_mp4&qs=0&rc=ODw0aWdmODk2PGc8Ozk4Z0BpamwzN3I5cnU7ZjMzbGkzNUAtMjBfXi9iXy0xLS00X18vYSM2NGI2MmRjNDVhLS1kLTVzcw%3D%3D&btag=80000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1796623645&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207140725F8FD766ECCF020D9B4D4",
+   "play_url": "https://v3-dy-o.zjcdn.com/d9ad8b818426e5d5bdec4821e4578b2a/6b16d846/video/tos/cn/tos-cn-ve-15c000-ce/okEjsrIBkHPEAQF92kIggKAoglwfmtwQfoEQID/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1232&bt=1232&cs=0&ds=6&ft=CZdgCYlIDyjNQvVQ9wI8hLXhd.0W6KA73-ApQX&mime_type=video_mp4&qs=0&rc=OmU2OjxoZjtlZjY1Z2dmOkBpamwzN3I5cnU7ZjMzbGkzNUAvMTJgMWAvNWExMy4tX2FiYSM2NGI2MmRjNDVhLS1kLTVzcw%3D%3D&btag=c0000e00028000&cc=1f&cquery=100z_100o_100w_100B_100x&dy_q=1796648321&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612072058411A5435D59CDBFF99BC81&req_cdn_type=",
    "statistics": {
-    "digg_count": 12720,
-    "comment_count": 107,
-    "collect_count": 2031,
-    "share_count": 503
+    "digg_count": 12748,
+    "comment_count": 113,
+    "collect_count": 2034,
+    "share_count": 514
    },
    "first_rank_time": 1796263200,
    "rank_hours": 107,
@@ -1269,12 +1269,12 @@
    "cost": 275260.0,
    "duration": 169.576,
    "playlet_name": "被扔在乡下的真千金回来全家傻眼了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/cb45be6247646b9ce23a4ffc236a1583/6b1677f3/video/tos/cn/tos-cn-ve-15/ocvbXCeESn7YgIVQfCFWAQwDAkaRaBcofHEBq8/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=635&bt=635&cs=0&ds=4&ft=ANlhAGb69DfxgYus~oJChufZlc7VTz32bLhRkbUiZmkaY3&mime_type=video_mp4&qs=0&rc=Njw0ZjM6OTU3NzQ4OGhnZEBpM3Frbng5cjg2ZjMzNGkzM0BhYDJeXl4yX2IxMjAuNl4wYSNtXnEtMmRzczFhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796623642&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207140722B347C29E763FB3E0EBDB",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ffd64896f62e12db4b915a08cf30f39c/6b16d857/video/tos/cn/tos-cn-ve-15/ocvbXCeESn7YgIVQfCFWAQwDAkaRaBcofHEBq8/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=635&bt=635&cs=0&ds=4&ft=c2YTctGHQPRUaSfuu.6.AYWSYTQDIaDtGKOqPWAq8_45a&mime_type=video_mp4&qs=0&rc=Njw0ZjM6OTU3NzQ4OGhnZEBpM3Frbng5cjg2ZjMzNGkzM0BhYDJeXl4yX2IxMjAuNl4wYSNtXnEtMmRzczFhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796648318&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120720583886EB154EB4C527F93833",
    "statistics": {
-    "digg_count": 1357,
+    "digg_count": 1468,
     "comment_count": 19,
-    "collect_count": 343,
-    "share_count": 38
+    "collect_count": 361,
+    "share_count": 43
    },
    "first_rank_time": 1796526000,
    "rank_hours": 34,
