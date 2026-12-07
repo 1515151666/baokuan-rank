@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-07 15:07:38",
- "snapshot_hour": "2026-12-07 15:00",
+ "fetched_at": "2026-12-07 16:07:31",
+ "snapshot_hour": "2026-12-07 16:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -29,7 +29,7 @@
     "share_count": 216
    },
    "first_rank_time": 1796410800,
-   "rank_hours": 61,
+   "rank_hours": 62,
    "create_time": 1796369756
   },
   {
@@ -55,11 +55,37 @@
     "share_count": 521
    },
    "first_rank_time": 1796414400,
-   "rank_hours": 60,
+   "rank_hours": 61,
    "create_time": 1796395136
   },
   {
    "rank": 3,
+   "item_id": "7715435371693100298",
+   "task_id": "7714908831025332287",
+   "task_name": "碧海端原生AI真人《丈夫的白月光偷穿我的高定赴宴》JG",
+   "video_title": "#短剧推荐 #AI漫剧",
+   "author_name": "迟到的幸福",
+   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_a7164fe4340f436db26198315c862495.jpeg?from=3782654143",
+   "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtf3fb088762ab34ea4a373999343feef2~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2111627271&x-signature=SXgsc6XkJfvTlOmC0meZKgucOug%3D",
+   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oM52ECaGWCupeBhLI7JWJAIeBB5SeJsAh7IrId~tplv-noop.image?dy_q=1796414876&l=20261205040756E50424E7559282B2A726&x-expires=1796418804&x-signature=mZhYVmB7jFlPikTZPY88zi7ssGU%3D",
+   "comprehensive_index": 93.68567545161764,
+   "play": 5026.0,
+   "cost": 3944009.0,
+   "duration": 328.842,
+   "playlet_name": "丈夫的白月光偷穿我的高定赴宴",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/40606f1388c5a8826ae0c29a1b2e2a2f/6b164e8b/video/tos/cn/tos-cn-ve-15/o89lde2IFh75hIfQ0CLWA0YGAyaRqBPseWJBhp/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1321&bt=1321&cs=0&ds=4&ft=ANlhAGb69DfxfnusneBOMzJ4lcyPEz32bLo.ierDZmkaY3&mime_type=video_mp4&qs=0&rc=OmRmZzNlNWZnOTU2ZTpkO0BpanhtbnQ5cm1lZjMzNGkzM0A0NC1gXjYzXjUxLzFiYC5gYSNwLjRjMmRrYTZhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1796612883&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120711080315550BCFED32DC104CE2",
+   "statistics": {
+    "digg_count": 12173,
+    "comment_count": 193,
+    "collect_count": 2396,
+    "share_count": 595
+   },
+   "first_rank_time": 1796414400,
+   "rank_hours": 61,
+   "create_time": 1796391840
+  },
+  {
+   "rank": 4,
    "item_id": "7715029201123976027",
    "task_id": "7713042429594779658",
    "task_name": "碧海端原生AI真人《老伴百天我得了四千万》JG",
@@ -81,11 +107,11 @@
     "share_count": 675
    },
    "first_rank_time": 1796360400,
-   "rank_hours": 75,
+   "rank_hours": 76,
    "create_time": 1796296336
   },
   {
-   "rank": 4,
+   "rank": 5,
    "item_id": "7714991471841053962",
    "task_id": "7682242253404094491",
    "task_name": "【端原生】首发AI真人剧《这太子妃送你了》",
@@ -107,11 +133,11 @@
     "share_count": 387
    },
    "first_rank_time": 1796317200,
-   "rank_hours": 87,
+   "rank_hours": 88,
    "create_time": 1796287738
   },
   {
-   "rank": 5,
+   "rank": 6,
    "item_id": "7715322180958965032",
    "task_id": "7714908320707985427",
    "task_name": "碧海端原生AI真人《深渊归来的傻丈夫》JG",
@@ -133,11 +159,11 @@
     "share_count": 442
    },
    "first_rank_time": 1796382000,
-   "rank_hours": 69,
+   "rank_hours": 70,
    "create_time": 1796364930
   },
   {
-   "rank": 6,
+   "rank": 7,
    "item_id": "7714967418539445530",
    "task_id": "7709386997437317171",
    "task_name": "碧海端原生AI真人《十八卖猪被全村笑了三个月》",
@@ -159,11 +185,11 @@
     "share_count": 533
    },
    "first_rank_time": 1796439600,
-   "rank_hours": 53,
+   "rank_hours": 54,
    "create_time": 1796282308
   },
   {
-   "rank": 7,
+   "rank": 8,
    "item_id": "7715143647699766566",
    "task_id": "7715023427769696282",
    "task_name": "【点众快看】端原生漫剧《风马旗吹散了我们许下的诺言》女频JG",
@@ -185,11 +211,11 @@
     "share_count": 277
    },
    "first_rank_time": 1796346000,
-   "rank_hours": 79,
+   "rank_hours": 80,
    "create_time": 1796323524
   },
   {
-   "rank": 8,
+   "rank": 9,
    "item_id": "7715389607051444466",
    "task_id": "7714919762626789427",
    "task_name": "【端原生漫剧】容量《十二点后的新身份》女频-机构",
@@ -211,11 +237,11 @@
     "share_count": 852
    },
    "first_rank_time": 1796414400,
-   "rank_hours": 60,
+   "rank_hours": 61,
    "create_time": 1796380829
   },
   {
-   "rank": 9,
+   "rank": 10,
    "item_id": "7715423882718629129",
    "task_id": "7714909761125335090",
    "task_name": "碧海端原生AI真人《夫君假死两年，回京后我瘦嫁良人》JG",
@@ -237,11 +263,11 @@
     "share_count": 564
    },
    "first_rank_time": 1796436000,
-   "rank_hours": 54,
+   "rank_hours": 55,
    "create_time": 1796388346
   },
   {
-   "rank": 10,
+   "rank": 11,
    "item_id": "7715256930037419290",
    "task_id": "7714981490233016330",
    "task_name": "碧海端原生AI真人《冰湖之约终相守》",
@@ -263,11 +289,11 @@
     "share_count": 303
    },
    "first_rank_time": 1796389200,
-   "rank_hours": 67,
+   "rank_hours": 68,
    "create_time": 1796349606
   },
   {
-   "rank": 11,
+   "rank": 12,
    "item_id": "7714978251931700514",
    "task_id": "7714533683562741786",
    "task_name": "【端原生】首发AI真人剧《荒原之上无神明》",
@@ -289,11 +315,11 @@
     "share_count": 187
    },
    "first_rank_time": 1796313600,
-   "rank_hours": 88,
+   "rank_hours": 89,
    "create_time": 1796284493
   },
   {
-   "rank": 12,
+   "rank": 13,
    "item_id": "7714087322970891110",
    "task_id": "7681135729407541275",
    "task_name": "碧海端原生AI真人《宴席终散人归远》JG",
@@ -315,11 +341,11 @@
     "share_count": 558
    },
    "first_rank_time": 1796126400,
-   "rank_hours": 140,
+   "rank_hours": 141,
    "create_time": 1796077331
   },
   {
-   "rank": 13,
+   "rank": 14,
    "item_id": "7714529109116240314",
    "task_id": "7712016945415094299",
    "task_name": "【点众快看】端原生漫剧《消失之前，请保持安静》女频JG",
@@ -341,11 +367,11 @@
     "share_count": 339
    },
    "first_rank_time": 1796234400,
-   "rank_hours": 110,
+   "rank_hours": 111,
    "create_time": 1796179929
   },
   {
-   "rank": 14,
+   "rank": 15,
    "item_id": "7711936248743450795",
    "task_id": "7711301026292711433",
    "task_name": "快创端原生AI真人《渔港风吹又一年》",
@@ -367,11 +393,11 @@
     "share_count": 490
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 216,
+   "rank_hours": 217,
    "create_time": 1795575625
   },
   {
-   "rank": 15,
+   "rank": 16,
    "item_id": "7715430354026954304",
    "task_id": "7715358786894626858",
    "task_name": "快创端原生AI真人《和离生效，首辅大人封城捉妻》",
@@ -393,11 +419,11 @@
     "share_count": 168
    },
    "first_rank_time": 1796428800,
-   "rank_hours": 56,
+   "rank_hours": 57,
    "create_time": 1796389769
   },
   {
-   "rank": 16,
+   "rank": 17,
    "item_id": "7715452613252205834",
    "task_id": "7715277935523774490",
    "task_name": "碧海端原生AI真人《南北亲家，烟火炕头》JG",
@@ -419,11 +445,11 @@
     "share_count": 212
    },
    "first_rank_time": 1796457600,
-   "rank_hours": 48,
+   "rank_hours": 49,
    "create_time": 1796395030
   },
   {
-   "rank": 17,
+   "rank": 18,
    "item_id": "7715365694132587786",
    "task_id": "7714955090197119018",
    "task_name": "【点众快看】端原生漫剧《转身之后,青春不将就》女频JG",
@@ -445,11 +471,11 @@
     "share_count": 209
    },
    "first_rank_time": 1796432400,
-   "rank_hours": 55,
+   "rank_hours": 56,
    "create_time": 1796374816
   },
   {
-   "rank": 18,
+   "rank": 19,
    "item_id": "7715047076598381914",
    "task_id": "7715034405831737371",
    "task_name": "快创漫剧端原生《金枝错：重生后我抢先成了真公主》",
@@ -471,11 +497,11 @@
     "share_count": 283
    },
    "first_rank_time": 1796526000,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796300598
   },
   {
-   "rank": 19,
+   "rank": 20,
    "item_id": "7715240182639158714",
    "task_id": "7714219340861669418",
    "task_name": "碧海端原生AI真人《顶层权限》JG",
@@ -497,11 +523,11 @@
     "share_count": 250
    },
    "first_rank_time": 1796389200,
-   "rank_hours": 67,
+   "rank_hours": 68,
    "create_time": 1796345492
   },
   {
-   "rank": 20,
+   "rank": 21,
    "item_id": "7715059536213622969",
    "task_id": "7713493141055815718",
    "task_name": "碧海端原生AI真人《散场亦是开场》JG",
@@ -523,11 +549,11 @@
     "share_count": 315
    },
    "first_rank_time": 1796385600,
-   "rank_hours": 68,
+   "rank_hours": 69,
    "create_time": 1796303465
   },
   {
-   "rank": 21,
+   "rank": 22,
    "item_id": "7715308775741066511",
    "task_id": "7715023427769696282",
    "task_name": "【点众快看】端原生漫剧《风马旗吹散了我们许下的诺言》女频JG",
@@ -549,11 +575,11 @@
     "share_count": 120
    },
    "first_rank_time": 1796392800,
-   "rank_hours": 66,
+   "rank_hours": 67,
    "create_time": 1796361429
   },
   {
-   "rank": 22,
+   "rank": 23,
    "item_id": "7712285298683661631",
    "task_id": "7711951280055156779",
    "task_name": "【点众】原生任务《抱歉！我妈懒得争宠直接跑路》女频TF",
@@ -575,11 +601,11 @@
     "share_count": 180
    },
    "first_rank_time": 1796263200,
-   "rank_hours": 102,
+   "rank_hours": 103,
    "create_time": 1795657500
   },
   {
-   "rank": 23,
+   "rank": 24,
    "item_id": "7707084269318868224",
    "task_id": "7706414707397558323",
    "task_name": "【端原生】首发AI真人剧《风过桂院，我自盛开》",
@@ -601,11 +627,11 @@
     "share_count": 1140
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 216,
+   "rank_hours": 217,
    "create_time": 1794446174
   },
   {
-   "rank": 24,
+   "rank": 25,
    "item_id": "7715287277074066033",
    "task_id": "7714981066335043634",
    "task_name": "碧海端原生AI真人《真闺闺她藏不住了》JG",
@@ -627,11 +653,11 @@
     "share_count": 72
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796356491
   },
   {
-   "rank": 25,
+   "rank": 26,
    "item_id": "7715072702856697465",
    "task_id": "7714219749160632362",
    "task_name": "碧海端原生AI真人《一天两块钱，我成了黑心司机》JG",
@@ -645,19 +671,19 @@
    "cost": 1119416.0,
    "duration": 193.734,
    "playlet_name": "一天两块钱，我成了黑心司机",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/cb2dba397ba881bddf28151ea1a25279/6b1631c0/video/tos/cn/tos-cn-ve-15c000-ce/ooRxnviPIciThxSArHwdgEiXBvQM4FAAEEaCE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1442&bt=1442&cs=0&ds=4&ft=c2YTctGHQPRUZdfu2rU-Z5jSYveTIaDtG~bOmZAq8_45a&mime_type=video_mp4&qs=0&rc=OTtnZjVoZjw8NjZmZWc7N0BpM3JocWs5cmlxZjMzbGkzNEAuLl5hMDEvXzAxYC9iLzVeYSMvYzI2MmRrLjVhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796605647&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207090727DCFBA18D9C4B79C812D0",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6e9932a7cc4f1ad5a2a463065f4cdaee/6b16942f/video/tos/cn/tos-cn-ve-15c000-ce/ooRxnviPIciThxSArHwdgEiXBvQM4FAAEEaCE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1442&bt=1442&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYTnNIaDtGcyyTHAq8_45a&mime_type=video_mp4&qs=0&rc=OTtnZjVoZjw8NjZmZWc7N0BpM3JocWs5cmlxZjMzbGkzNEAuLl5hMDEvXzAxYC9iLzVeYSMvYzI2MmRrLjVhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796630846&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207160726D18A0D9CF526DFBD56A5",
    "statistics": {
-    "digg_count": 6858,
-    "comment_count": 95,
-    "collect_count": 974,
-    "share_count": 318
+    "digg_count": 9184,
+    "comment_count": 111,
+    "collect_count": 1153,
+    "share_count": 336
    },
    "first_rank_time": 1796457600,
-   "rank_hours": 48,
+   "rank_hours": 49,
    "create_time": 1796306464
   },
   {
-   "rank": 26,
+   "rank": 27,
    "item_id": "7715327411658689818",
    "task_id": "7714890279421624356",
    "task_name": "【端原生】首发AI真人剧《无声处有回响》",
@@ -679,11 +705,11 @@
     "share_count": 140
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796365865
   },
   {
-   "rank": 27,
+   "rank": 28,
    "item_id": "7711599472060484899",
    "task_id": "7710927333586223154",
    "task_name": "快创端原生AI真人《被当妖猫养，其实我是护国神兽》",
@@ -705,11 +731,11 @@
     "share_count": 991
    },
    "first_rank_time": 1795518000,
-   "rank_hours": 306,
+   "rank_hours": 307,
    "create_time": 1795497307
   },
   {
-   "rank": 28,
+   "rank": 29,
    "item_id": "7713124600778919177",
    "task_id": "7712679894752821267",
    "task_name": "【点众】原生任务《东北婆婆，硬核为川渝儿媳撑腰》女频TF",
@@ -731,11 +757,11 @@
     "share_count": 314
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 242,
+   "rank_hours": 243,
    "create_time": 1795852557
   },
   {
-   "rank": 29,
+   "rank": 30,
    "item_id": "7715399012546907407",
    "task_id": "7711949327014494249",
    "task_name": "【蜜糖】端原生AI真人《少帅，夫人跑路后惊艳上海滩》",
@@ -757,11 +783,11 @@
     "share_count": 91
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796382415
   },
   {
-   "rank": 30,
+   "rank": 31,
    "item_id": "7715280394257501476",
    "task_id": "7715023427769696282",
    "task_name": "【点众快看】端原生漫剧《风马旗吹散了我们许下的诺言》女频JG",
@@ -783,11 +809,11 @@
     "share_count": 58
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796354896
   },
   {
-   "rank": 31,
+   "rank": 32,
    "item_id": "7715000214976843035",
    "task_id": "7711325576154202139",
    "task_name": "【点众】原生任务《竹马画地为牢，我断红线闪身步飞升》男频TF",
@@ -809,11 +835,11 @@
     "share_count": 77
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796289715
   },
   {
-   "rank": 32,
+   "rank": 33,
    "item_id": "7712414309980196131",
    "task_id": "7711928067744759851",
    "task_name": "【端原生】首发AI真人剧《知秋浮沉录》",
@@ -835,11 +861,11 @@
     "share_count": 509
    },
    "first_rank_time": 1796216400,
-   "rank_hours": 115,
+   "rank_hours": 116,
    "create_time": 1795687030
   },
   {
-   "rank": 33,
+   "rank": 34,
    "item_id": "7713759251298500431",
    "task_id": "7713408519223525430",
    "task_name": "【端原生】首发AI真人剧《她的糖，我的局》",
@@ -861,11 +887,11 @@
     "share_count": 291
    },
    "first_rank_time": 1795618800,
-   "rank_hours": 248,
+   "rank_hours": 249,
    "create_time": 1796004009
   },
   {
-   "rank": 34,
+   "rank": 35,
    "item_id": "7710587339071900962",
    "task_id": "7710467658772512795",
    "task_name": "顶好端原生AI真人《凶手进门那刻，全家以为我疯了》推广",
@@ -887,11 +913,11 @@
     "share_count": 464
    },
    "first_rank_time": 1795489200,
-   "rank_hours": 317,
+   "rank_hours": 318,
    "create_time": 1795261667
   },
   {
-   "rank": 35,
+   "rank": 36,
    "item_id": "7715290848908315940",
    "task_id": "7708597272866947082",
    "task_name": "顶好端原生AI真人《浮世不渡薄情人》短剧推广",
@@ -913,11 +939,11 @@
     "share_count": 72
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796357322
   },
   {
-   "rank": 36,
+   "rank": 37,
    "item_id": "7715269443428879625",
    "task_id": "7714897368184881193",
    "task_name": "【端原生】首发AI真人剧《被当养女十八年，我独立门户》",
@@ -939,11 +965,11 @@
     "share_count": 22
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796353262
   },
   {
-   "rank": 37,
+   "rank": 38,
    "item_id": "7715243774973157366",
    "task_id": "7710500882110185498",
    "task_name": "碧海端原生AI真人《黄金神瞳：从百元废石到翡翠之王》JG",
@@ -965,11 +991,11 @@
     "share_count": 23
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796346570
   },
   {
-   "rank": 38,
+   "rank": 39,
    "item_id": "7715470470468334715",
    "task_id": "7714231185899241523",
    "task_name": "快创端原生AI真人《离婚快乐，前妻请自重》",
@@ -991,11 +1017,11 @@
     "share_count": 51
    },
    "first_rank_time": 1796428800,
-   "rank_hours": 56,
+   "rank_hours": 57,
    "create_time": 1796399143
   },
   {
-   "rank": 39,
+   "rank": 40,
    "item_id": "7715243477029735715",
    "task_id": "7714914257191731242",
    "task_name": "碧海端原生漫剧《七零囤满空间：重生后掀桌不干了》JG",
@@ -1017,11 +1043,11 @@
     "share_count": 66
    },
    "first_rank_time": 1796500800,
-   "rank_hours": 36,
+   "rank_hours": 37,
    "create_time": 1796346891
   },
   {
-   "rank": 40,
+   "rank": 41,
    "item_id": "7715380725494713615",
    "task_id": "7713106135129686066",
    "task_name": "碧海端原生AI真人《七载顺路，一纸归程》JG",
@@ -1043,11 +1069,11 @@
     "share_count": 264
    },
    "first_rank_time": 1796490000,
-   "rank_hours": 39,
+   "rank_hours": 40,
    "create_time": 1796378227
   },
   {
-   "rank": 41,
+   "rank": 42,
    "item_id": "7714812597124661179",
    "task_id": "7714163595923226665",
    "task_name": "碧海端原生AI真人《穿成八零辣妻赚麻了》JG",
@@ -1069,11 +1095,11 @@
     "share_count": 503
    },
    "first_rank_time": 1796263200,
-   "rank_hours": 102,
+   "rank_hours": 103,
    "create_time": 1796245934
   },
   {
-   "rank": 42,
+   "rank": 43,
    "item_id": "7715287048773710435",
    "task_id": "7711198423776559131",
    "task_name": "碧海端原生AI真人《为爱千里奔赴：戈壁上的婚约》JG",
@@ -1095,11 +1121,11 @@
     "share_count": 87
    },
    "first_rank_time": 1796414400,
-   "rank_hours": 60,
+   "rank_hours": 61,
    "create_time": 1796356566
   },
   {
-   "rank": 43,
+   "rank": 44,
    "item_id": "7715378931054189307",
    "task_id": "7714922579404685339",
    "task_name": "【端原生漫剧】容量《余额不足那天，我当场拨打110》男频-机构",
@@ -1121,11 +1147,11 @@
     "share_count": 25
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796377876
   },
   {
-   "rank": 44,
+   "rank": 45,
    "item_id": "7714528502855722944",
    "task_id": "7713128686057062436",
    "task_name": "【点众快看】端原生漫剧《婆婆撑腰，我横着走》女频JG",
@@ -1147,11 +1173,11 @@
     "share_count": 264
    },
    "first_rank_time": 1796227200,
-   "rank_hours": 112,
+   "rank_hours": 113,
    "create_time": 1796180246
   },
   {
-   "rank": 45,
+   "rank": 46,
    "item_id": "7715469754451090658",
    "task_id": "7713493895463780388",
    "task_name": "碧海端原生AI真人《余额不足那天，我当场拨打110》JG",
@@ -1173,11 +1199,11 @@
     "share_count": 161
    },
    "first_rank_time": 1796436000,
-   "rank_hours": 54,
+   "rank_hours": 55,
    "create_time": 1796398888
   },
   {
-   "rank": 46,
+   "rank": 47,
    "item_id": "7715355136993835449",
    "task_id": "7713493531969208371",
    "task_name": "碧海端原生AI真人《面馆春暖，善意终有回响》JG",
@@ -1199,11 +1225,11 @@
     "share_count": 194
    },
    "first_rank_time": 1796479200,
-   "rank_hours": 42,
+   "rank_hours": 43,
    "create_time": 1796372196
   },
   {
-   "rank": 47,
+   "rank": 48,
    "item_id": "7711326285603065122",
    "task_id": "7711247682555461695",
    "task_name": "【蜜糖】端原生AI真人《我的婚宴你蹭不起》",
@@ -1225,11 +1251,11 @@
     "share_count": 514
    },
    "first_rank_time": 1795460400,
-   "rank_hours": 221,
+   "rank_hours": 222,
    "create_time": 1795433709
   },
   {
-   "rank": 48,
+   "rank": 49,
    "item_id": "7712484479898179435",
    "task_id": "7712391586639626283",
    "task_name": "MCN山海端原生3D动态漫《被扔在乡下的真千金回来全家傻眼了》",
@@ -1251,11 +1277,11 @@
     "share_count": 38
    },
    "first_rank_time": 1796526000,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1795703298
   },
   {
-   "rank": 49,
+   "rank": 50,
    "item_id": "7714884823013966187",
    "task_id": "7713106138837090330",
    "task_name": "碧海端原生AI真人《当年靠哥才进城，如今嫌贫不知天》JG",
@@ -1277,34 +1303,8 @@
     "share_count": 11
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 5,
+   "rank_hours": 6,
    "create_time": 1796262267
-  },
-  {
-   "rank": 50,
-   "item_id": "7711280029976678811",
-   "task_id": "7705338944103268362",
-   "task_name": "顶好端原生AI真人《昭阳有宝：五公主岁岁安》短剧推广",
-   "video_title": "小女孩明明是尊贵的公主，可却偷溜出宫在街上讨食！#热播短剧 #古装热门短剧推荐 #古装虐心片段 #萌娃",
-   "author_name": "小土豆说剧",
-   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oEEAlFoWXEAnEvD3IfqZAeAwEgc8eJwtRAGA9a.jpeg?from=3782654143",
-   "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/0249f2db716840c095230f79bb90068e~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2109399069&x-signature=fYpUXl88u67%2BhFUfTvqs3yh7Y1c%3D",
-   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocFH2smhDAJEDeqYTAQDb8ffJbRAaFIDCcgGGe~tplv-noop.image?dy_q=1795975674&dy_va_biz_cert=&l=2026113002075450C5BD269078A6858F03&x-expires=1795979434&x-signature=lT59XUohjj7on4C%2FWCbFyOkPAfQ%3D",
-   "comprehensive_index": 90.24742535221823,
-   "play": 60795.0,
-   "cost": 210297.0,
-   "duration": 160.234,
-   "playlet_name": "昭阳有宝：五公主岁岁安",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ac5d17beeebb71889cfadca481b22f3b/6b1669ed/video/tos/cn/tos-cn-ve-15c000-ce/oIWQNTfEUADosJjgQEGf2uAoakI3FtDpDeIeUE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1362&bt=1362&cs=0&ds=4&ft=tQiBtKJqRv.sD5C~pWHghwy35fnobLGUSMWU_4HJYcbJNv7TGW&mime_type=video_mp4&qs=0&rc=ZGk6OjQ2PDZlOmdnNTtpO0BpamdwPHg5cmx5ZjMzbGkzNUA1MzFhYl8yX2ExXjUtMGAtYSNlcDI1MmRjYy5hLS1kLTVzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796620061&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261207130741FDD994F06A9BE4256FEB",
-   "statistics": {
-    "digg_count": 8679,
-    "comment_count": 80,
-    "collect_count": 2959,
-    "share_count": 393
-   },
-   "first_rank_time": 1795975200,
-   "rank_hours": 182,
-   "create_time": 1795422982
   }
  ]
 }
