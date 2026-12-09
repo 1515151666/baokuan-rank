@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-09 22:08:32",
+ "fetched_at": "2026-12-09 22:35:06",
  "snapshot_hour": "2026-12-09 22:00",
  "video_rank_info": [
   {
@@ -21,11 +21,11 @@
    "cost": 4965222.0,
    "duration": 394.746,
    "playlet_name": "十八卖猪被全村笑了三个月",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/0e3c386a6ff3968fd2a30557d61e78e9/6b19380d/video/tos/cn/tos-cn-ve-15/oADl1E4Q9ErE9F4AfDsf0tsPVX4kB9gLSrIQAA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1179&bt=1179&cs=0&ds=4&ft=bwtybEeZuV~.2YO5fA3lL0kI.qKZK~JEvGiWMug3AYW1KAQ9H6KM&mime_type=video_mp4&qs=0&rc=aDg5OTw5ZzszOWdmNWg1M0BpM3l0dnY5cnlqZjMzNGkzM0A0MDRjNjEtXjUxYC5iLWNfYSNma2ovMmRjcjVhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1796803667&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261209160747CE8085F7E0E404D9A434",
+   "play_url": "https://v3-dy-o.zjcdn.com/36f3ed30b4d19ae66a60f7fe5630a699/6b1992c1/video/tos/cn/tos-cn-ve-15/oADl1E4Q9ErE9F4AfDsf0tsPVX4kB9gLSrIQAA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1179&bt=1179&cs=0&ds=4&ft=CZdgCYlIDyjNHvVQ9w3.-cXhd.wg_ErR3-ApQX&mime_type=video_mp4&qs=0&rc=aDg5OTw5ZzszOWdmNWg1M0BpM3l0dnY5cnlqZjMzNGkzM0A0MDRjNjEtXjUxYC5iLWNfYSNma2ovMmRjcjVhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100K_100o_100w_100B_100H&dy_q=1796826887&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612092234473331A007E88D639ABAF7&req_cdn_type=",
    "statistics": {
-    "digg_count": 49967,
+    "digg_count": 49966,
     "comment_count": 407,
-    "collect_count": 7222,
+    "collect_count": 7202,
     "share_count": 779
    },
    "first_rank_time": 1796439600,
@@ -281,12 +281,12 @@
    "cost": 2470874.0,
    "duration": 296.467,
    "playlet_name": "散场亦是开场",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ca691dca0bba22302f2ce1d544c0b91e/6b1937b0/video/tos/cn/tos-cn-ve-15c000-ce/osVQ2zEKEDKE2nnjCUFgwVIE9AyLhf2fAJBrKW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1010&bt=1010&cs=0&ds=4&ft=bwtybEeZuV~.2JO5fA3lL0kI.qKZK~JEkGiWMug3WobF2_Q9H6KM&mime_type=video_mp4&qs=0&rc=ZGlpNDNoZDU3ZmUzOzxlNkBpMzVnPHM5cndwZjMzbGkzNUBfNTZjYy8uXmIxL19jMjU2YSMyNF8yMmRrXjVhLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1796803672&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261209160752B40ACB3C973D24D24E24",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1801542b88447f7e66e84c253d248753/6b199270/video/tos/cn/tos-cn-ve-15c000-ce/osVQ2zEKEDKE2nnjCUFgwVIE9AyLhf2fAJBrKW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1010&bt=1010&cs=0&ds=4&ft=bwtybEeZuV~.0AO5fA3jgx8Igzf_DkJEk39WMug3Yt2om_Q9H6KM&mime_type=video_mp4&qs=0&rc=ZGlpNDNoZDU3ZmUzOzxlNkBpMzVnPHM5cndwZjMzbGkzNUBfNTZjYy8uXmIxL19jMjU2YSMyNF8yMmRrXjVhLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1796826904&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261209223504FBBA256EA98AEA39DA4F",
    "statistics": {
-    "digg_count": 5487,
+    "digg_count": 5514,
     "comment_count": 44,
-    "collect_count": 925,
-    "share_count": 366
+    "collect_count": 922,
+    "share_count": 367
    },
    "first_rank_time": 1796385600,
    "rank_hours": 123,
