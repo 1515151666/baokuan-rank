@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-09 20:19:09",
+ "updated_at": "2026-12-10 23:00:57",
  "bucket": "baodan88888-rank",
- "log_files": 251,
- "lines": 3405,
+ "log_files": 277,
+ "lines": 3930,
  "days": [
   {
    "date": "2026-11-29",
@@ -326,9 +326,9 @@
   },
   {
    "date": "2026-12-09",
-   "requests": 147,
-   "unique_ips": 33,
-   "bytes": 1407116,
+   "requests": 484,
+   "unique_ips": 47,
+   "bytes": 3743622,
    "hourly": [
     2,
     2,
@@ -347,8 +347,40 @@
     11,
     33,
     17,
-    0,
-    0,
+    11,
+    2,
+    15,
+    276,
+    9,
+    10,
+    14
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "requests": 188,
+   "unique_ips": 41,
+   "bytes": 1749131,
+   "hourly": [
+    5,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    6,
+    10,
+    12,
+    12,
+    17,
+    17,
+    14,
+    30,
+    16,
+    10,
+    16,
+    9,
     0,
     0,
     0,
@@ -358,15 +390,15 @@
   }
  ],
  "top_paths": {
-  "hour.json": 1002,
-  "day.json": 467,
-  "baokuan-rank%2Fday.json": 277,
-  "baokuan-rank%2Fhour.json": 277,
+  "hour.json": 1145,
+  "day.json": 538,
+  "baokuan-rank%2Fday.json": 305,
+  "baokuan-rank%2Fhour.json": 305,
   "get_rank_video_info": 180,
-  "baokuan-rank%2Fusage.json": 15,
-  "access-logs%2Fbaodan88888-rank2026-11-29-00-00-00-000000000021": 13,
-  "access-logs%2Fbaodan88888-rank2026-11-29-01-00-00-000000000021": 12,
-  "access-logs%2Fbaodan88888-rank2026-11-29-12-00-00-000000000021": 9,
-  "access-logs%2Fbaodan88888-rank2026-11-29-11-00-00-000000000021": 9
+  "baokuan-rank%2Fusage.json": 16,
+  "access-logs%2Fbaodan88888-rank2026-11-29-00-00-00-000000000021": 14,
+  "access-logs%2Fbaodan88888-rank2026-11-29-01-00-00-000000000021": 13,
+  "access-logs%2Fbaodan88888-rank2026-11-29-12-00-00-000000000021": 10,
+  "access-logs%2Fbaodan88888-rank2026-11-29-11-00-00-000000000021": 10
  }
 }
