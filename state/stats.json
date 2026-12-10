@@ -11628,13 +11628,13 @@
  },
  "7716931999058988297": {
   "ok": true,
-  "like": 25631,
-  "comment": 8933,
-  "collect": 7609,
-  "share": 1090,
+  "like": 30363,
+  "comment": 10804,
+  "collect": 9027,
+  "share": 1323,
   "create_time": 1796739450,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/fb7b02fd13b4fbf447391121abc55849/6b1a340d/video/tos/cn/tos-cn-ve-15/oEYEgEfQ9wyIrAKfYkXGwApIEdMDABFWC53A7X/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1537&bt=1537&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYEtTFaDtGVzmZWAq8_45a&mime_type=video_mp4&qs=0&rc=aTg5OjNpaGY4ODdnZDM7PEBpanc8a3k5cjgzZjMzNGkzM0AvMWNgLTE1NWAxMGEtX19fYSNfYjNwMmRrbGBhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1796868443&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210100723B67CF22BC5DBB4AE9F42",
-  "ts": 1796868444.0307422,
+  "play_url": "https://v3-web.douyinvod.com/7e8c4138ff71a5beaf51a8360693cb4c/6b1aceb8/video/tos/cn/tos-cn-ve-15/oEYEgEfQ9wyIrAKfYkXGwApIEdMDABFWC53A7X/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1537&bt=1537&cs=0&ds=4&ft=TqQkmM0PxNduID.CUYkc6GC_6R3tGg59IT9eFDxpGOV12nzXT&mime_type=video_mp4&qs=0&rc=aTg5OjNpaGY4ODdnZDM7PEBpanc8a3k5cjgzZjMzNGkzM0AvMWNgLTE1NWAxMGEtX19fYSNfYjNwMmRrbGBhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796908038&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210210718B7330756DDCA21DEA931",
+  "ts": 1796908039.1902094,
   "rank": 29,
   "author": "球球影探",
   "source": "tikhub"
@@ -13145,6 +13145,19 @@
   "ts": 1796904441.7458177,
   "rank": 29,
   "author": "万象人间",
+  "source": "tikhub"
+ },
+ "7716954656714345766": {
+  "ok": true,
+  "like": 5209,
+  "comment": 253,
+  "collect": 768,
+  "share": 98,
+  "create_time": 1796744632,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/275ce765d8023f8906e3cdc37af81ec7/6b1acf18/video/tos/cn/tos-cn-ve-15/owaQAIxMg7BZiLOIVhY6Cg69PwuEAviIDQYEj/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=770&bt=770&cs=0&ds=4&ft=c2YTctGHQPRUCjfuu.6.AYWSYkfDFaDtGkdtf.Aq8_45a&mime_type=video_mp4&qs=0&rc=OTRpNDNpOjk2N2U6NDppZEBpanJlaHQ5cjc1ZjMzNGkzM0AyMi0wMDJeNjYxYjFeNi9jYSNyLWxxMmRrL2BhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1796908036&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210210716ED13BFCC152265F5D45A",
+  "ts": 1796908037.3743615,
+  "rank": 30,
+  "author": "春捷来财11",
   "source": "tikhub"
  }
 }
