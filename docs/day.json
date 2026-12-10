@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-10 15:07:37",
- "snapshot_hour": "2026-12-10 15:00",
+ "fetched_at": "2026-12-10 16:08:21",
+ "snapshot_hour": "2026-12-10 16:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -21,15 +21,15 @@
    "cost": 10977.0,
    "duration": 195.186,
    "playlet_name": "满级少年，听妹妹心声整顿家风",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/5f352c564f17490c1be8534b08a13725/6b1a2642/video/tos/cn/tos-cn-ve-15c000-ce/oggeyii4pmpYJTnFAUbjrDwIBfAGiEQjkBH1cE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1600&bt=1600&cs=0&ds=4&ft=tQiBtKJqRv.snpC~pWHghwy35fnobLu-tzWU_4cK.VCJNv7TGW&mime_type=video_mp4&qs=0&rc=OWg3ZWc3Z2VkZDtmOmkzZUBpMzY5b2w5cmtyZjMzbGkzNUAxYGBhL2AxXjUxNi4tXzEwYSNkNjJoMmRzbzZhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1796864847&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090727A7301AD6C1D294A1847D",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4bd67c6f7f18c07b908d0805649c656e/6b1a88ab/video/tos/cn/tos-cn-ve-15c000-ce/oggeyii4pmpYJTnFAUbjrDwIBfAGiEQjkBH1cE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1600&bt=1600&cs=0&ds=4&ft=LUGqLeFmsQOCTt5Sup-eiX4gzWWmVHteFmlI6qd-Ia.9YuuwUBMEq&mime_type=video_mp4&qs=0&rc=OWg3ZWc3Z2VkZDtmOmkzZUBpMzY5b2w5cmtyZjMzbGkzNUAxYGBhL2AxXjUxNi4tXzEwYSNkNjJoMmRzbzZhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1796890040&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016072095BE747EE95DC49E5FB1",
    "statistics": {
-    "digg_count": 13532,
+    "digg_count": 13522,
     "comment_count": 99,
-    "collect_count": 6106,
-    "share_count": 1062
+    "collect_count": 6094,
+    "share_count": 1065
    },
    "first_rank_time": 1796468400,
-   "rank_hours": 117,
+   "rank_hours": 118,
    "create_time": 1796444957
   },
   {
@@ -47,15 +47,15 @@
    "cost": 20899.0,
    "duration": 224.422,
    "playlet_name": "一趟列车见世间百态",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/7e3059e6010ab0d1f5be2d34bb9dd177/6b1a265e/video/tos/cn/tos-cn-ve-15/o8eWex7hBfGKyV6IBALCbghyBAxURACpjsBa8A/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1036&bt=1036&cs=0&ds=4&ft=c2YTctGHQPRUY~fuu.6.AYWSYcJOFaDtGUq6O.Aq8_45a&mime_type=video_mp4&qs=0&rc=OTdmODtpZmk3Nmk2PDdpZkBpM3Vsa3Q5cm1rZjMzNGkzM0BhYjJfNV8xX2MxYjQyXmA2YSMtbDZjMmRjZF5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796864846&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090725BD8DD0F0CCF7FAC39C37",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1f507446def4493800901d3b6872b530/6b1a88c7/video/tos/cn/tos-cn-ve-15/o8eWex7hBfGKyV6IBALCbghyBAxURACpjsBa8A/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1036&bt=1036&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY79GFaDtGHYydWAq8_45a&mime_type=video_mp4&qs=0&rc=OTdmODtpZmk3Nmk2PDdpZkBpM3Vsa3Q5cm1rZjMzNGkzM0BhYjJfNV8xX2MxYjQyXmA2YSMtbDZjMmRjZF5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1796890039&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160719463D6DC610E274D212B9",
    "statistics": {
-    "digg_count": 18952,
-    "comment_count": 1843,
-    "collect_count": 2703,
-    "share_count": 1172
+    "digg_count": 19552,
+    "comment_count": 1893,
+    "collect_count": 2774,
+    "share_count": 1211
    },
    "first_rank_time": 1796572800,
-   "rank_hours": 88,
+   "rank_hours": 89,
    "create_time": 1796545849
   },
   {
@@ -81,7 +81,7 @@
     "share_count": 273
    },
    "first_rank_time": 1796526000,
-   "rank_hours": 101,
+   "rank_hours": 102,
    "create_time": 1796480774
   },
   {
@@ -107,7 +107,7 @@
     "share_count": 779
    },
    "first_rank_time": 1796439600,
-   "rank_hours": 125,
+   "rank_hours": 126,
    "create_time": 1796282308
   },
   {
@@ -133,7 +133,7 @@
     "share_count": 371
    },
    "first_rank_time": 1796544000,
-   "rank_hours": 96,
+   "rank_hours": 97,
    "create_time": 1796387187
   },
   {
@@ -159,7 +159,7 @@
     "share_count": 427
    },
    "first_rank_time": 1796511600,
-   "rank_hours": 105,
+   "rank_hours": 106,
    "create_time": 1796484810
   },
   {
@@ -185,7 +185,7 @@
     "share_count": 364
    },
    "first_rank_time": 1796457600,
-   "rank_hours": 120,
+   "rank_hours": 121,
    "create_time": 1796306464
   },
   {
@@ -211,7 +211,7 @@
     "share_count": 367
    },
    "first_rank_time": 1796385600,
-   "rank_hours": 140,
+   "rank_hours": 141,
    "create_time": 1796303465
   },
   {
@@ -229,7 +229,7 @@
    "cost": 12294.0,
    "duration": 218.8,
    "playlet_name": "饭店风云",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/aaf0a00df6933445c584014457fe582f/6b1a267e/video/tos/cn/tos-cn-ve-15/oMIAwfBU8gJ9DdaEQUtEAqBDHAFFIAMWr4sfZs/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=988&bt=988&cs=0&ds=3&ft=ANlhAGb69Dfxfnus~oJChufZlcjeS432bL3-YnUiZmkaY3&mime_type=video_mp4&qs=0&rc=NDlmZjM5OTdnOTw1PGRpN0BpM3Jtb3A5cmQ0ZjMzNGkzM0BhMWNfMzVfNjQxMzQwXjZhYSNsbWZzMmRral5hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1796864884&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612100908048F77442359AE0077823E",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/22a667d4edce160b5cd3ba8ca3132d7e/6b1a88f1/video/tos/cn/tos-cn-ve-15/oMIAwfBU8gJ9DdaEQUtEAqBDHAFFIAMWr4sfZs/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=988&bt=988&cs=0&ds=3&ft=XVp6XrKyxNduIA.CUYk5tZFgiRItGZqFIT9eF4e-bnO12nzXT&mime_type=video_mp4&qs=0&rc=NDlmZjM5OTdnOTw1PGRpN0BpM3Jtb3A5cmQ0ZjMzNGkzM0BhMWNfMzVfNjQxMzQwXjZhYSNsbWZzMmRral5hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796890087&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612101608078C76DE6F8DC5FA2C5B4F",
    "statistics": {
     "digg_count": 3,
     "comment_count": 0,
@@ -237,7 +237,7 @@
     "share_count": 26
    },
    "first_rank_time": 1796634000,
-   "rank_hours": 71,
+   "rank_hours": 72,
    "create_time": 1796481118
   },
   {
@@ -255,15 +255,15 @@
    "cost": 10060.0,
    "duration": 873.628,
    "playlet_name": "满级厨灵沈知羹之一勺封神",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/56614189dc8cfac33872f80916de1594/6b1a28eb/video/tos/cn/tos-cn-ve-15/oUwoQGC07GAe3d2HQNLzB7WjwBeATCiJIAeHkI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1154&bt=1154&cs=0&ds=3&ft=FdEPFg325fAlqLpiiGNG_E1JE47rWMug3JbTB~Yxlcq66vuNyyIZ8xL2Nzj&mime_type=video_mp4&qs=0&rc=NjdlZTQ7NTQ7NWZlNmU8N0Bpajwza3Y5cjo5ZjMzNGkzM0BfNV42Xy5jX18xNC8xYmIzYSNkcm5yMmRjbjZhLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100B_100H_100K_100o_100w&dy_q=1796864850&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026121009073059E5D48D9F84894AA4FE",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a961485362b5df67a108e4ac3cde0393/6b1a8b60/video/tos/cn/tos-cn-ve-15/oUwoQGC07GAe3d2HQNLzB7WjwBeATCiJIAeHkI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1154&bt=1154&cs=0&ds=3&ft=c2YTctGHQPRU0~fuu.6.AYWSYqTGFaDtGzfXsjAq8_45a&mime_type=video_mp4&qs=0&rc=NjdlZTQ7NTQ7NWZlNmU8N0Bpajwza3Y5cjo5ZjMzNGkzM0BfNV42Xy5jX18xNC8xYmIzYSNkcm5yMmRjbjZhLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100o_100w_100B_100H_100K&dy_q=1796890055&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026121016073550254DF3A1342AC0DAA1",
    "statistics": {
-    "digg_count": 352,
+    "digg_count": 361,
     "comment_count": 6,
-    "collect_count": 111,
-    "share_count": 16
+    "collect_count": 112,
+    "share_count": 18
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796371249
   },
   {
@@ -281,15 +281,15 @@
    "cost": 2739.0,
    "duration": 328.842,
    "playlet_name": "丈夫的白月光偷穿我的高定赴宴",
-   "play_url": "https://v3-web.douyinvod.com/17fd736396919c10b93f8683bc8b5ea9/6b1a34cc/video/tos/cn/tos-cn-ve-15/o89lde2IFh75hIfQ0CLWA0YGAyaRqBPseWJBhp/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1321&bt=1321&cs=0&ds=4&ft=HmU3P812uV~.2YO5fA3lL0kI.qKZK~JEXgPWMug3Z686v_Q9H6KM&mime_type=video_mp4&qs=0&rc=OmRmZzNlNWZnOTU2ZTpkO0BpanhtbnQ5cm1lZjMzNGkzM0A0NC1gXjYzXjUxLzFiYC5gYSNwLjRjMmRrYTZhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796868436&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210100716FE92B82C3B3B35643F5E",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/df7cedaa09b27685a7ac2b47d99c7437/6b1a896a/video/tos/cn/tos-cn-ve-15/o89lde2IFh75hIfQ0CLWA0YGAyaRqBPseWJBhp/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1321&bt=1321&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSYoTGFaDtGHYydWAq8_45a&mime_type=video_mp4&qs=0&rc=OmRmZzNlNWZnOTU2ZTpkO0BpanhtbnQ5cm1lZjMzNGkzM0A0NC1gXjYzXjUxLzFiYC5gYSNwLjRjMmRrYTZhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1796890098&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612101608181304C49FB428AA4F4354",
    "statistics": {
-    "digg_count": 23473,
-    "comment_count": 323,
-    "collect_count": 4208,
-    "share_count": 820
+    "digg_count": 23596,
+    "comment_count": 327,
+    "collect_count": 4225,
+    "share_count": 835
    },
    "first_rank_time": 1796414400,
-   "rank_hours": 132,
+   "rank_hours": 133,
    "create_time": 1796391840
   },
   {
@@ -315,7 +315,7 @@
     "share_count": 597
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 326,
+   "rank_hours": 327,
    "create_time": 1796475511
   },
   {
@@ -341,7 +341,7 @@
     "share_count": 1044
    },
    "first_rank_time": 1796590800,
-   "rank_hours": 83,
+   "rank_hours": 84,
    "create_time": 1796559805
   },
   {
@@ -367,7 +367,7 @@
     "share_count": 311
    },
    "first_rank_time": 1796493600,
-   "rank_hours": 110,
+   "rank_hours": 111,
    "create_time": 1796399577
   },
   {
@@ -385,15 +385,15 @@
    "cost": 8047.0,
    "duration": 444.289,
    "playlet_name": "工科生的金殿复试",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d087b1c332e72e5afc06f55e25ff8969/6b1a2764/video/tos/cn/tos-cn-ve-15/oM0WemPj1IDTAWA8KBii28piEQBRo7AHYgfSGo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1537&bt=1537&cs=0&ds=4&ft=_.eD_3-NSupcfriX.zcZUJOEeZTKHys3-HJJJgqjkm8BBhf3Nl~3Wls.vjTQ&mime_type=video_mp4&qs=0&rc=NDgzZmZpOTs4NGk8NmU5aUBpam4zZHY5cmZnZjMzNGkzM0BgXzYtLTEvNTYxMS1gXi42YSM0Yy9oMmRjNl5hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796864888&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100908087A9F24ACD356DE9FE541",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4c10788af1cdf8064c9b1f7c5171d878/6b1a89d8/video/tos/cn/tos-cn-ve-15/oM0WemPj1IDTAWA8KBii28piEQBRo7AHYgfSGo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1537&bt=1537&cs=0&ds=4&ft=CZdgCYlIDyjNkVVQ9wVE.cXhd.Y8W_8g3-ApQX&mime_type=video_mp4&qs=0&rc=NDgzZmZpOTs4NGk8NmU5aUBpam4zZHY5cmZnZjMzNGkzM0BgXzYtLTEvNTYxMS1gXi42YSM0Yy9oMmRjNl5hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796890092&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160812A9F6B69DD8999D90CD5B",
    "statistics": {
-    "digg_count": 1810,
+    "digg_count": 1847,
     "comment_count": 140,
-    "collect_count": 498,
-    "share_count": 130
+    "collect_count": 505,
+    "share_count": 132
    },
    "first_rank_time": 1796630400,
-   "rank_hours": 72,
+   "rank_hours": 73,
    "create_time": 1796528514
   },
   {
@@ -411,15 +411,15 @@
    "cost": 8040.0,
    "duration": 109.366,
    "playlet_name": "风过旧阳台",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4fcc1423c48139e9f03dc4353f667285/6b1a2618/video/tos/cn/tos-cn-ve-15/owlIVAnFrNQhIiE1siifABg7HwtO7kIDeQByAu/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1215&bt=1215&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSY6JOFaDtGAJ1q9Aq8_45a&mime_type=video_mp4&qs=0&rc=MzY1N2ZoPGhkNDZoOjc4OUBpMzo1c2w5cnFxZjMzNGkzM0AtNTAzXmAtNWMxMGNfNWA2YSNmYjYuMmRjb15hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796864891&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100908112436D10CA6375DBE7EFD",
+   "play_url": "https://v3-web.douyinvod.com/1313bc5a08c200ba1c4ba63e154caa4d/6b1a888b/video/tos/cn/tos-cn-ve-15/owlIVAnFrNQhIiE1siifABg7HwtO7kIDeQByAu/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1215&bt=1215&cs=0&ds=4&ft=I6NeyW8ZQPRUUffuu.6.AYWSY~TGFaDtGv0qh3Aq8_45a&mime_type=video_mp4&qs=0&rc=MzY1N2ZoPGhkNDZoOjc4OUBpMzo1c2w5cnFxZjMzNGkzM0AtNTAzXmAtNWMxMGNfNWA2YSNmYjYuMmRjb15hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796890094&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016081496A7D6F2D33975862857",
    "statistics": {
-    "digg_count": 13566,
-    "comment_count": 108,
-    "collect_count": 1185,
-    "share_count": 282
+    "digg_count": 14712,
+    "comment_count": 109,
+    "collect_count": 1229,
+    "share_count": 285
    },
    "first_rank_time": 1796594400,
-   "rank_hours": 82,
+   "rank_hours": 83,
    "create_time": 1796571950
   },
   {
@@ -445,7 +445,7 @@
     "share_count": 1429
    },
    "first_rank_time": 1796227200,
-   "rank_hours": 184,
+   "rank_hours": 185,
    "create_time": 1796214062
   },
   {
@@ -463,15 +463,15 @@
    "cost": 5243.0,
    "duration": 159.367,
    "playlet_name": "一席家宴，半盏锋芒",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/150be4046a327745232c6dad3db28d77/6b1a2640/video/tos/cn/tos-cn-ve-15/o0AQUis5OEV9BrlM9f7BfwA5gCi4AM4EorYIIo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=661&bt=661&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYdJOFaDtG.zRYWAq8_45a&mime_type=video_mp4&qs=0&rc=aDpnNDdnPGk1ZWY2aGZmOEBpMzs1eHM5cnZ4ZjMzNGkzM0BeMTZfMS5hXjMxYy5gNDE1YSNobW1eMmRzYjZhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864881&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100908016D4AE63E084AE4DF05D5",
+   "play_url": "https://v26-webf.douyinvod.com/1bb735ec2b4516f6b0f05c1717eb08be/6b1a88b3/video/tos/cn/tos-cn-ve-15/o0AQUis5OEV9BrlM9f7BfwA5gCi4AM4EorYIIo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=661&bt=661&cs=0&ds=4&ft=n4BLTzHkQPRUCHfu2rU-Z5jSYITGFaDtG-69-NAq8_45a&mime_type=video_mp4&qs=0&rc=aDpnNDdnPGk1ZWY2aGZmOEBpMzs1eHM5cnZ4ZjMzNGkzM0BeMTZfMS5hXjMxYy5gNDE1YSNobW1eMmRzYjZhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796890084&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160804436EE42BE542CEE26348",
    "statistics": {
-    "digg_count": 2565,
-    "comment_count": 1067,
-    "collect_count": 547,
+    "digg_count": 2572,
+    "comment_count": 1069,
+    "collect_count": 550,
     "share_count": 119
    },
    "first_rank_time": 1796580000,
-   "rank_hours": 86,
+   "rank_hours": 87,
    "create_time": 1796467813
   },
   {
@@ -497,7 +497,7 @@
     "share_count": 202
    },
    "first_rank_time": 1796709600,
-   "rank_hours": 50,
+   "rank_hours": 51,
    "create_time": 1796353835
   },
   {
@@ -515,15 +515,15 @@
    "cost": 5843.0,
    "duration": 121.567,
    "playlet_name": "命灯碎，故人决绝",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/61930854366efb0e30f364019f425778/6b1a25fc/video/tos/cn/tos-cn-ve-15/oEaVvAUA7IIxVBQno8iiTi4QEPhOAxwgV66AA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1348&bt=1348&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSYBJOFaDtG_fL9WAq8_45a&mime_type=video_mp4&qs=0&rc=ZTk1O2lmNjhkNTppOWY8Z0BpMzN4bXQ5cmtvZjMzNGkzM0AuXmMuXzI1XzAxMjBiMzYwYSMtMWheMmRrNF5hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796864851&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090731643C62C296300E98E27E",
+   "play_url": "https://v26-webf.douyinvod.com/bcc82395a994c32f684b8ca6103499ad/6b1a8871/video/tos/cn/tos-cn-ve-15/oEaVvAUA7IIxVBQno8iiTi4QEPhOAxwgV66AA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1348&bt=1348&cs=0&ds=4&ft=n4BLTzHkQPRUFAfuu.6.AYWSYhTGFaDtGBjVd_Rq8_45a&mime_type=video_mp4&qs=0&rc=ZTk1O2lmNjhkNTppOWY8Z0BpMzN4bXQ5cmtvZjMzNGkzM0AuXmMuXzI1XzAxMjBiMzYwYSMtMWheMmRrNF5hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796890056&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016073639881888DD0ACD5C8242",
    "statistics": {
-    "digg_count": 904,
+    "digg_count": 912,
     "comment_count": 41,
-    "collect_count": 380,
-    "share_count": 36
+    "collect_count": 378,
+    "share_count": 37
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796561206
   },
   {
@@ -541,7 +541,7 @@
    "cost": 5492.0,
    "duration": 363.99,
    "playlet_name": "东北重生五八年：带上家人过好日子",
-   "play_url": "https://v3-web.douyinvod.com/93ca26af8f69e1af803c14853848666e/6b1a26f1/video/tos/cn/tos-cn-ve-15/oovLfBC0I47EMB49Fe3eVEkgWygrcGgYKQIAAB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1271&bt=1271&cs=0&ds=4&ft=B0RI1mNvdX6~ejrYlEonsMYa8.6QHCD-_4UHeMZCnzU75NMgxRyqFZ&mime_type=video_mp4&qs=0&rc=OmQ4NGU6NTxkOGY1PGg2ZkBpanE0bXc5cmlsZjMzNGkzM0AtYzJeLS0vX14xNi8xNWIuYSNzaGZzMmRrLV5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796864854&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090734C0D242BCD08379A31DD0",
+   "play_url": "https://v3-dy-o.zjcdn.com/8f18f82b139bb84ff44efe9fc3b3c1d9/6b1a8964/video/tos/cn/tos-cn-ve-15/oovLfBC0I47EMB49Fe3eVEkgWygrcGgYKQIAAB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1271&bt=1271&cs=0&ds=4&ft=c2YTctGHQPRUFAfuu.6.AYWSY4TGFaDtG0C.a.Aq8_45a&mime_type=video_mp4&qs=0&rc=OmQ4NGU6NTxkOGY1PGg2ZkBpanE0bXc5cmlsZjMzNGkzM0AtYzJeLS0vX14xNi8xNWIuYSNzaGZzMmRrLV5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100w_100B_100H_100K_100o&dy_q=1796890057&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160737B6E5354BFB727BA0BF5A&req_cdn_type=",
    "statistics": {
     "digg_count": 187,
     "comment_count": 3,
@@ -549,7 +549,7 @@
     "share_count": 6
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796547683
   },
   {
@@ -575,7 +575,7 @@
     "share_count": 105
    },
    "first_rank_time": 1796612400,
-   "rank_hours": 77,
+   "rank_hours": 78,
    "create_time": 1796289715
   },
   {
@@ -601,7 +601,7 @@
     "share_count": 382
    },
    "first_rank_time": 1796428800,
-   "rank_hours": 128,
+   "rank_hours": 129,
    "create_time": 1796405788
   },
   {
@@ -627,7 +627,7 @@
     "share_count": 351
    },
    "first_rank_time": 1795554000,
-   "rank_hours": 314,
+   "rank_hours": 315,
    "create_time": 1795852557
   },
   {
@@ -645,15 +645,15 @@
    "cost": 4994.0,
    "duration": 169.667,
    "playlet_name": "大海翻身",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f823a7dc6d62aa1750a39fa2f7b9e457/6b1a2653/video/tos/cn/tos-cn-ve-15c000-ce/oQWAQFQgqFH0ABnlerwL9Kwb8EI4fEADEVo4HY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1331&bt=1331&cs=0&ds=4&ft=c2YTctGHQPRUz~fuu.6.AYWSY8JOFaDtGo~EE3Aq8_45a&mime_type=video_mp4&qs=0&rc=aWVoOmhlOjc5ZTU4ZTRnOEBpMzNybHI5cjVwZjMzbGkzNUAuNmEyLTMtX2IxYzBeLi1iYSNuYjBeMmRzcl5hLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796864890&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090810D6661342337C2B5EF64C",
+   "play_url": "https://v3-dy-o.zjcdn.com/698d243f2063034cbb6cfd2bf895d439/6b1a88c6/video/tos/cn/tos-cn-ve-15c000-ce/oQWAQFQgqFH0ABnlerwL9Kwb8EI4fEADEVo4HY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1331&bt=1331&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSYKTGFaDtGCbL9WAq8_45a&mime_type=video_mp4&qs=0&rc=aWVoOmhlOjc5ZTU4ZTRnOEBpMzNybHI5cjVwZjMzbGkzNUAuNmEyLTMtX2IxYzBeLi1iYSNuYjBeMmRzcl5hLS1kLTRzcw%3D%3D&btag=c0000e00028000&cc=1f&cquery=100B_100x_100z_100o_100w&dy_q=1796890093&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016081360C2650064CF9E4D2919&req_cdn_type=",
    "statistics": {
-    "digg_count": 35514,
-    "comment_count": 579,
-    "collect_count": 2750,
-    "share_count": 1046
+    "digg_count": 35660,
+    "comment_count": 654,
+    "collect_count": 2762,
+    "share_count": 1053
    },
    "first_rank_time": 1796630400,
-   "rank_hours": 72,
+   "rank_hours": 73,
    "create_time": 1796568106
   },
   {
@@ -671,7 +671,7 @@
    "cost": 5020.0,
    "duration": 168.753,
    "playlet_name": "七零囤满空间：重生后掀桌不干了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/08c88ca35339c4e04d6ba02f360baa68/6b1a262f/video/tos/cn/tos-cn-ve-15/oYQWIgAa94aFALDrMFUVfQriWy6AyEegDrRWBq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1476&bt=1476&cs=0&ds=4&ft=l1S7lXtWV0xwoCRfjCEd~XO5brCE40iXH6K6hlMyeF~4&mime_type=video_mp4&qs=0&rc=OGhnZTU7Zjg3NGk5NTlkZkBpajtvN3c5cmZrZjMzNGkzM0A1XzMzLTUzXzAxYzAtNS1jYSMyXzYwMmRrbV5hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864855&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090735832F931DDD718CB2DE17",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/fa00a30cc3d4531131115be334c1b8af/6b1a88a2/video/tos/cn/tos-cn-ve-15/oYQWIgAa94aFALDrMFUVfQriWy6AyEegDrRWBq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1476&bt=1476&cs=0&ds=4&ft=ANlhAGb69Dfxfnus~oJChufZlckWL432bL_J9VIiZmkaY3&mime_type=video_mp4&qs=0&rc=OGhnZTU7Zjg3NGk5NTlkZkBpajtvN3c5cmZrZjMzNGkzM0A1XzMzLTUzXzAxYzAtNS1jYSMyXzYwMmRrbV5hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796890058&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160738A56F7BD54503A5C905A3",
    "statistics": {
     "digg_count": 103,
     "comment_count": 1,
@@ -679,7 +679,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796547579
   },
   {
@@ -697,15 +697,15 @@
    "cost": 4943.0,
    "duration": 901.61,
    "playlet_name": "峰会上的隐世译官",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/266944c95e237921236ab24b37cf1383/6b1a290d/video/tos/cn/tos-cn-ve-15/oQ7DRfYGDAgrFgiAcME5OFIYDBCE4AVgfy9DEA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1122&bt=1122&cs=0&ds=3&ft=CZdgCYlIDyjNJ6VQ9wuSVcXhd.tawUG73-ApQX&mime_type=video_mp4&qs=0&rc=M2VkNDc5NTxoOzM5M2Y6O0BpM3I8NHk5cjpoZjMzNGkzM0A1NDYyXjYxNTIxXmExNTQzYSMtXmhwMmQ0LzNhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cquery=100H_100K_100o_100w_100B&dy_q=1796864856&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=20261210090736083224A5683D763CFA9A",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/74b9698f8bf75453d9db7bf1bbad2e81/6b1a8b80/video/tos/cn/tos-cn-ve-15/oQ7DRfYGDAgrFgiAcME5OFIYDBCE4AVgfy9DEA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1122&bt=1122&cs=0&ds=3&ft=ANlhAGb69Dfxm.us~oJChufZlc_WL432bLDoXcHiZmkaY3&mime_type=video_mp4&qs=0&rc=M2VkNDc5NTxoOzM5M2Y6O0BpM3I8NHk5cjpoZjMzNGkzM0A1NDYyXjYxNTIxXmExNTQzYSMtXmhwMmQ0LzNhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cquery=100H_100K_100o_100w_100B&dy_q=1796890059&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=202612101607393C00BC02448253D6D78E",
    "statistics": {
-    "digg_count": 46,
+    "digg_count": 48,
     "comment_count": 0,
-    "collect_count": 22,
+    "collect_count": 24,
     "share_count": 4
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796008629
   },
   {
@@ -723,7 +723,7 @@
    "cost": 4646.0,
    "duration": 287.867,
    "playlet_name": "我不当免费保姆后全家慌了",
-   "play_url": "https://v3-web.douyinvod.com/789677fec094dbac6f9deb75afe7857a/6b1a26a8/video/tos/cn/tos-cn-ve-15/ocr3A5fBNI0F9XrAcpE1AFhTVBDAhie6iQkYEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1050&bt=1050&cs=0&ds=4&ft=I6NeyW8ZQPRUM~fuu.6.AYWSYDJOFaDtGjMfgBAq8_45a&mime_type=video_mp4&qs=0&rc=Mzg5ZmdkODg6aDRnNztnPEBpajQ4Z245cmZtZjMzNGkzM0AzLS0zYC1eNWMxMTAvMF5iYSNuY3NiMmRjcl5hLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1796864858&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121009073773A3601574298C564C36",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/fd6f84774c8add0e26bc0142df084644/6b1a891c/video/tos/cn/tos-cn-ve-15/ocr3A5fBNI0F9XrAcpE1AFhTVBDAhie6iQkYEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1050&bt=1050&cs=0&ds=4&ft=c2YTctGHQPRUCAfuu.6.AYWSY9TGFaDtGLQEVWAq8_45a&mime_type=video_mp4&qs=0&rc=Mzg5ZmdkODg6aDRnNztnPEBpajQ4Z245cmZtZjMzNGkzM0AzLS0zYC1eNWMxMTAvMF5iYSNuY3NiMmRjcl5hLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1796890061&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160741129AF950C50C23EA6D8C",
    "statistics": {
     "digg_count": 144,
     "comment_count": 6,
@@ -731,7 +731,7 @@
     "share_count": 2
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796556092
   },
   {
@@ -749,15 +749,15 @@
    "cost": 4318.0,
    "duration": 152.347,
    "playlet_name": "寒枝遇暖宴",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/3e7eedb2b16a9f39a49ab4b1e96d5857/6b1a263e/video/tos/cn/tos-cn-ve-15/oosjV0KUAxAiv3VaOPYbVV0yBaEJIkIQbQWiT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1418&bt=1418&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYQJOFaDtGs743WAq8_45a&mime_type=video_mp4&qs=0&rc=Nmg7ZDQ8aGZlNzVpOzY7aUBpMzZxdnE5cmZuZjMzNGkzM0AuXmIxYjE2Xy8xMy5iYl4vYSNeNmYxMmRrcV5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864886&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090806590699FD6E44199D90BA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/269cb57f023ea929ca80cedde9785547/6b1a88b1/video/tos/cn/tos-cn-ve-15/oosjV0KUAxAiv3VaOPYbVV0yBaEJIkIQbQWiT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1418&bt=1418&cs=0&ds=4&ft=c2YTctGHQPRUamfuu.6.AYWSYbTGFaDtGnYVEjAq8_45a&mime_type=video_mp4&qs=0&rc=Nmg7ZDQ8aGZlNzVpOzY7aUBpMzZxdnE5cmZuZjMzNGkzM0AuXmIxYjE2Xy8xMy5iYl4vYSNeNmYxMmRrcV5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796890089&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612101608099829D3CEBD76B7DFA58F",
    "statistics": {
-    "digg_count": 4261,
+    "digg_count": 4269,
     "comment_count": 43,
-    "collect_count": 876,
+    "collect_count": 880,
     "share_count": 154
    },
    "first_rank_time": 1796598000,
-   "rank_hours": 81,
+   "rank_hours": 82,
    "create_time": 1796559713
   },
   {
@@ -775,7 +775,7 @@
    "cost": 4354.0,
    "duration": 401.767,
    "playlet_name": "后妈下山，她当我是儿媳",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a1f09ed17a437b31ec735bbe259b4959/6b1a2738/video/tos/cn/tos-cn-ve-15/okSvNIbgXEI5jQQE4n7vSAgiBxZTaAM4ijuPV/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1214&bt=1214&cs=0&ds=4&ft=CZdgCYlIDyjNJ6VQ9wJSVcXhd.xD4nDR3-ApQX&mime_type=video_mp4&qs=0&rc=aDhmNjQzOzMzNTk3NztlPEBpMzY5bXI5cnVoZjMzNGkzM0BgNDNeLV9eXy0xMjY2Ly0vYSM2cV9fMmRrcl5hLS1kLS9zcw%3D%3D&btag=80000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796864887&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090807D61023F3537FB21D4C54",
+   "play_url": "https://v3-web.douyinvod.com/928e49a888299307325ef0316713a20d/6b1a89ab/video/tos/cn/tos-cn-ve-15/okSvNIbgXEI5jQQE4n7vSAgiBxZTaAM4ijuPV/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1214&bt=1214&cs=0&ds=4&ft=nBvFqHZm9Dfxm.us~oJChufZlcDWL432bL0V5HUiZmkaY3&mime_type=video_mp4&qs=0&rc=aDhmNjQzOzMzNTk3NztlPEBpMzY5bXI5cnVoZjMzNGkzM0BgNDNeLV9eXy0xMjY2Ly0vYSM2cV9fMmRrcl5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796890090&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016081007E051860A56ABCDAD7B",
    "statistics": {
     "digg_count": 390,
     "comment_count": 10,
@@ -783,7 +783,7 @@
     "share_count": 49
    },
    "first_rank_time": 1796670000,
-   "rank_hours": 61,
+   "rank_hours": 62,
    "create_time": 1796536011
   },
   {
@@ -801,15 +801,15 @@
    "cost": 1680.0,
    "duration": 207.634,
    "playlet_name": "一天两块钱，我成了黑心司机",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/68f6753adc4c941ebbf7e226b9a28d29/6b1a2672/video/tos/cn/tos-cn-ve-15/o4Enhfm1DAYrFpoA6lEfsxQtEBDIg4WgxT9onA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1354&bt=1354&cs=0&ds=4&ft=l1S7lXtWV0xw80RfjCEd~XO5hrCE40iX6t-EhlMyeF~4&mime_type=video_mp4&qs=0&rc=NjVpPDtkOjU6Zzo4ZGhkaUBpM21qOXI5cnhmZjMzNGkzM0BjNjNjYDQyNmIxMTZjXzMuYSNiampsMmRrZzZhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864883&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090803E51C5535AD403726A661",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/df8ea3b021dd14e55a7445685a85c1d1/6b1a88e5/video/tos/cn/tos-cn-ve-15/o4Enhfm1DAYrFpoA6lEfsxQtEBDIg4WgxT9onA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1354&bt=1354&cs=0&ds=4&ft=ANlhAGb69DfxgYusneBOMzJ4lcNWL432bLpzxerDZmkaY3&mime_type=video_mp4&qs=0&rc=NjVpPDtkOjU6Zzo4ZGhkaUBpM21qOXI5cnhmZjMzNGkzM0BjNjNjYDQyNmIxMTZjXzMuYSNiampsMmRrZzZhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796890086&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016080617A1A27FB1C185A1A5F3",
    "statistics": {
-    "digg_count": 5784,
-    "comment_count": 29,
-    "collect_count": 447,
-    "share_count": 171
+    "digg_count": 5997,
+    "comment_count": 31,
+    "collect_count": 455,
+    "share_count": 179
    },
    "first_rank_time": 1796533200,
-   "rank_hours": 99,
+   "rank_hours": 100,
    "create_time": 1796394658
   },
   {
@@ -827,15 +827,15 @@
    "cost": 4266.0,
    "duration": 255.267,
    "playlet_name": "八零岁月：小人物也有大梦想",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/abe9382d02dea31fdae17a447f6bf35b/6b1a268a/video/tos/cn/tos-cn-ve-15/oA38xgYAPI9LiBdAikvpQEUXQIvzaBUjvGivT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1117&bt=1117&cs=0&ds=4&ft=tQiBtKJqRv.stlC~pWHghwy35fnobLI-tzWU_4DpirkJNv7TGW&mime_type=video_mp4&qs=0&rc=aGhpOGk0OTk8Zzs8PGg8OUBpandqcHE5cnZnZjMzNGkzM0BiMWFiYDIuNTUxLzMtNDEwYSNray9iMmRrNl5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796864859&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121009073961C83F2FE560DE2E0AF4",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2f52fa7261f17363e1c401c613c7f636/6b1a88fd/video/tos/cn/tos-cn-ve-15/oA38xgYAPI9LiBdAikvpQEUXQIvzaBUjvGivT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1117&bt=1117&cs=0&ds=4&ft=l1S7lXtWV0xwtcRfjCEd~XO5YzXE40iXQPFgalMyeF~4&mime_type=video_mp4&qs=0&rc=aGhpOGk0OTk8Zzs8PGg8OUBpandqcHE5cnZnZjMzNGkzM0BiMWFiYDIuNTUxLzMtNDEwYSNray9iMmRrNl5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1796890062&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016074262F49FC6DAA8D0BF12DB",
    "statistics": {
-    "digg_count": 81,
+    "digg_count": 84,
     "comment_count": 2,
-    "collect_count": 14,
-    "share_count": 5
+    "collect_count": 15,
+    "share_count": 6
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796528676
   },
   {
@@ -853,15 +853,15 @@
    "cost": 2264.0,
    "duration": 424.043,
    "playlet_name": "七零悍妇，赶海带全家吃饱饭",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/754784f501a448e19d52b4caec3d026f/6b1a2734/video/tos/cn/tos-cn-ve-15c000-ce/ocU8dMilIhIQ7HBAiXzxEla8RAARIEDvhIPiq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1812&bt=1812&cs=0&ds=4&ft=bwtybEeZuV~.2YO5fA3lL0kI.qKZK~JEg7rWMug3qdN-v_Q9H6KM&mime_type=video_mp4&qs=0&rc=OGY8ODQ8aWlpOzQzaDxkNEBpMztoN3U5cnYzZjMzbGkzNEBfXzIzXjMuNi4xMF40Ml9jYSNyMTVpMmRrY15hLS1kLWJzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1796864860&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121009074049B6348280968CB9FFD6",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/74b0e364a6d389149178feec95f2ed25/6b1a89a8/video/tos/cn/tos-cn-ve-15c000-ce/ocU8dMilIhIQ7HBAiXzxEla8RAARIEDvhIPiq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1812&bt=1812&cs=0&ds=4&ft=ANlhAGb69DfxgYusneBOMzJ4lcuWL432bLpzxerDZmkaY3&mime_type=video_mp4&qs=0&rc=OGY8ODQ8aWlpOzQzaDxkNEBpMztoN3U5cnYzZjMzbGkzNEBfXzIzXjMuNi4xMF40Ml9jYSNyMTVpMmRrY15hLS1kLWJzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1796890064&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121016074431AE2FF0018F80A07B6A",
    "statistics": {
-    "digg_count": 5624,
+    "digg_count": 5647,
     "comment_count": 51,
-    "collect_count": 904,
-    "share_count": 181
+    "collect_count": 909,
+    "share_count": 187
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796477006
   },
   {
@@ -879,7 +879,7 @@
    "cost": 3832.0,
    "duration": 215.72,
    "playlet_name": "家宅往事",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/533fda8997e342b5766b9a764949df86/6b1a2665/video/tos/cn/tos-cn-ve-15/osfYTfALsICZJNMsAkhkI1QqeXDAeEC0aGZ2VL/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1462&bt=1462&cs=0&ds=4&ft=_.eD_3-NSupcfriX.zcZUJOEeyTKHys3-HJJJgqjkm8BBhf3Nl~3Wls.vjTQ&mime_type=video_mp4&qs=0&rc=M2ZnOGY3O2doNjlnaGQ2NkBpM2dmN3A5cnlwZjMzNGkzM0BfYGAtMmAtNS0xMzI0NS5eYSM2c202MmRzL15hLS1kLWFzcw%3D%3D&btag=80000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864862&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100907426EC8860568B384121DFB",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c21d517904f1e2099868ccd24087648c/6b1a88d8/video/tos/cn/tos-cn-ve-15/osfYTfALsICZJNMsAkhkI1QqeXDAeEC0aGZ2VL/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1462&bt=1462&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSY.TGFaDtGhoQ5BAq8_45a&mime_type=video_mp4&qs=0&rc=M2ZnOGY3O2doNjlnaGQ2NkBpM2dmN3A5cnlwZjMzNGkzM0BfYGAtMmAtNS0xMzI0NS5eYSM2c202MmRzL15hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796890065&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160745ED24B438C6CE092B3EA2",
    "statistics": {
     "digg_count": 834,
     "comment_count": 9,
@@ -887,7 +887,7 @@
     "share_count": 32
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796564918
   },
   {
@@ -913,7 +913,7 @@
     "share_count": 114
    },
    "first_rank_time": 1796500800,
-   "rank_hours": 108,
+   "rank_hours": 109,
    "create_time": 1796346891
   },
   {
@@ -931,7 +931,7 @@
    "cost": 3878.0,
    "duration": 40.6,
    "playlet_name": "穿书七零：反派大佬他超爱",
-   "play_url": "https://v26-webf.douyinvod.com/2546cb1c90c468b09cfb2e628db2b9a5/6b1a25b8/video/tos/cn/tos-cn-ve-15c000-ce/oMYz2AfAoAIg6m94A5wWQjFE3wRv5rCgDfESBh/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1806&bt=1806&cs=0&ds=4&ft=I_6b7nW4V0xw.WRfjCEd~XO5IrCE40iXEIdRmlMyeF~4&mime_type=video_mp4&qs=0&rc=NWUzZ2RkNmlmaDVnaDdnN0BpanFncnU5cmhsZjMzbGkzNUA0LmFhMGMvXmIxLjYxNGFiYSNyMC5gMmRjYC1hLS1kLTVzcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1796864864&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100907449442CF84E111F2348D75",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/fdbaefbe129ad45cdcad0bc4501ed80a/6b1a882a/video/tos/cn/tos-cn-ve-15c000-ce/oMYz2AfAoAIg6m94A5wWQjFE3wRv5rCgDfESBh/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1806&bt=1806&cs=0&ds=4&ft=ANlhAGb69Dfxfnus~oJChufZlcXWL432bL3i.4LDZmkaY3&mime_type=video_mp4&qs=0&rc=NWUzZ2RkNmlmaDVnaDdnN0BpanFncnU5cmhsZjMzbGkzNUA0LmFhMGMvXmIxLjYxNGFiYSNyMC5gMmRjYC1hLS1kLTVzcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1796890066&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160746698AC05AAE1C31CF8BFD",
    "statistics": {
     "digg_count": 655,
     "comment_count": 8,
@@ -939,7 +939,7 @@
     "share_count": 61
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1795238059
   },
   {
@@ -957,15 +957,15 @@
    "cost": 3832.0,
    "duration": 834.968,
    "playlet_name": "掀翻乐坛，重铸十年之声",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/3bd9b88997556fd22eac938b9de95ed8/6b1a28d3/video/tos/cn/tos-cn-ve-15/oUIaNwSuivli0tBEA3KigPAo9IykRi8m4CBbQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1083&bt=1083&cs=0&ds=3&ft=c2YTctGHQPRUZxfu2rU-Z5jSYMJOFaDtG.g3ENAq8_45a&mime_type=video_mp4&qs=0&rc=ZjNoODY5O2hoNDc2N2lmOkBpM2w7PHE5cjVtZjMzNGkzM0A2YWExNDYxXjUxL15fLzNhYSNlMGVmMmRrbzNhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cquery=100B_100H_100K_100o_100w&dy_q=1796864865&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=20261210090745F0312559FC03C9001318",
+   "play_url": "https://v3-dy-o.zjcdn.com/165b8a52e8b61e04921fda43f2cd2666/6b1a8b46/video/tos/cn/tos-cn-ve-15/oEIivwPBxNQAyA3IKaRE0mgGvKZiR9kiABYiQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=880&bt=880&cs=0&ds=6&ft=tQiBtKJqRv.sYGC~pWHghwy35fnobLcZ4zWU_4QWIjkJNv7TGW&mime_type=video_mp4&qs=1&rc=aTY7ZjtlNDZlNGk1O2c2ZEBpM2w7PHE5cjVtZjMzNGkzM0BfNjA2XjIvNWMxL2NgLzQ0YSNlMGVmMmRrbzNhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cc=1f&cquery=100K_100o_100w_100B_100H&dy_q=1796890068&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612101607487307F762524AA97E68AE&req_cdn_type=",
    "statistics": {
-    "digg_count": 37,
+    "digg_count": 38,
     "comment_count": 2,
-    "collect_count": 15,
-    "share_count": 3
+    "collect_count": 16,
+    "share_count": 4
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796030959
   },
   {
@@ -983,7 +983,7 @@
    "cost": 3832.0,
    "duration": 1818.767,
    "playlet_name": "前女友归来，我的苦日子到头了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/912dce78faf40ceca1fc2caf7e354987/6b1a2cad/video/tos/cn/tos-cn-ve-15/oA8A8KDMFZbkBZGRU93PAB1AAwfIEDSfgrcyFE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=690&bt=690&cs=0&ds=6&ft=c2YTctGHQPRUZdfu2rU-Z5jSYUJOFaDtG9baVbAq8_45a&mime_type=video_mp4&qs=1&rc=aGU4Ojw8Nmg7M2RoODplNUBpanV5OXI5cjx2ZjMzNGkzM0AtNDJhNjJjXjUxNV8zNGFjYSM0Xl8tMmQ0ci9hLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100H_100K_100o_100w_100B&dy_q=1796864867&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090747510028039EAFC2C162A5",
+   "play_url": "https://v26-webf.douyinvod.com/bce96e7e22ca4368a63f81bd43803c6e/6b1a8f1f/video/tos/cn/tos-cn-ve-15/o0k1IPFcNyDkVbYFATDAE8Bw9Arg4BEACcEff2/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=874&bt=874&cs=0&ds=3&ft=n4BLTzHkQPRUUffuu.6.AYWSYxTGFaDtGL6f3WAq8_45a&mime_type=video_mp4&qs=0&rc=Zjc0PDYzaTw6PGlpNWZmO0BpanV5OXI5cjx2ZjMzNGkzM0BfMmEzNi02XmExXi9eLTBfYSM0Xl8tMmQ0ci9hLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100w_100B_100H_100K_100o&dy_q=1796890069&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210160749D54F4874264312E493D3",
    "statistics": {
     "digg_count": 21,
     "comment_count": 0,
@@ -991,7 +991,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1795543434
   },
   {
@@ -1009,15 +1009,15 @@
    "cost": 3685.0,
    "duration": 126.067,
    "playlet_name": "半杯醉话满纸谎言",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/e7980f5184dab74cca132d2601077ca9/6b1a25ff/video/tos/cn/tos-cn-ve-15/ocNoFd69NInpAMfAErTgvMDgFRfQAB4LIEjVrj/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=758&bt=758&cs=0&ds=3&ft=c2YTctGHQPRU0~fuu.6.AYWSY.JOFaDtGGuVH9Aq8_45a&mime_type=video_mp4&qs=0&rc=ZDM5NTc3aTg7ZGQ5NzVkZUBpamc5eWo5cjdtZjMzNGkzM0AzLi0zLi5iNmMxYmA2MS8xYSNiZHE2MmRjM15hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796864849&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210090729A6C053D930E88161572D",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6a2f592aae05256b13265051207a0e44/6b1a8873/video/tos/cn/tos-cn-ve-15/ocNoFd69NInpAMfAErTgvMDgFRfQAB4LIEjVrj/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=758&bt=758&cs=0&ds=3&ft=l1S7lXtWV0xwnFRfjCET~WO5kzXE40iXs8CuHlMyeF~4&mime_type=video_mp4&qs=0&rc=ZDM5NTc3aTg7ZGQ5NzVkZUBpamc5eWo5cjdtZjMzNGkzM0AzLi0zLi5iNmMxYmA2MS8xYSNiZHE2MmRjM15hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796890053&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210160733FCC8105EFB93F1855AFD",
    "statistics": {
-    "digg_count": 23656,
-    "comment_count": 185,
-    "collect_count": 1498,
-    "share_count": 333
+    "digg_count": 25644,
+    "comment_count": 198,
+    "collect_count": 1594,
+    "share_count": 342
    },
    "first_rank_time": 1796652000,
-   "rank_hours": 66,
+   "rank_hours": 67,
    "create_time": 1796552578
   },
   {
@@ -1035,7 +1035,7 @@
    "cost": 3755.0,
    "duration": 357.518,
    "playlet_name": "七零囤满空间：重生后掀桌不干了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/246484ba146a96109d0991ed964f32a3/6b1a26f9/video/tos/cn/tos-cn-ve-15c000-ce/oUBYAcqFVFomsAThQrED2CfMI1erwb6qEnqZJ9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1178&bt=1178&cs=0&ds=3&ft=c2YTctGHQPRUY~fuu.6.AYWSYIJOFaDtGUq6O.Aq8_45a&mime_type=video_mp4&qs=0&rc=NTRpZzQ1NTk6ZDppNDY6Z0BpM29uOHU5cnBtZjMzbGkzNUAxMS5iNjIuNWExYi9hMDUyYSMwNl9fMmRjYV5hLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1796864868&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210090748DB40AB3065D4A256ACCC",
+   "play_url": "https://v3-dy-o.zjcdn.com/2ff80f2d100eae1d949f603fb102d805/6b1a896b/video/tos/cn/tos-cn-ve-15c000-ce/oEBPAO1iyiApWApQI1iB7hfGE80RwtdVEnasEe/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=960&bt=960&cs=0&ds=6&ft=CZdgCYlIDyjNNEVQ9wgE.cXhd.pmfvI03-ApQX&mime_type=video_mp4&qs=1&rc=Zzg8PDxkOjw0Zjg0aTk4ZEBpM29uOHU5cnBtZjMzbGkzNUAuNl8yMC8yX2MxXzI2YF4yYSMwNl9fMmRjYV5hLS1kLTRzcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100w_100B_100x_100z_100o&dy_q=1796890070&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160750CC52DA9A76F536933578&req_cdn_type=",
    "statistics": {
     "digg_count": 2,
     "comment_count": 0,
@@ -1043,7 +1043,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796553877
   },
   {
@@ -1061,15 +1061,15 @@
    "cost": 3648.0,
    "duration": 159.767,
    "playlet_name": "天降我家王爷才是隐匿高人",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/8707f9df173dae03036e2b96b2a31bd4/6b1a2634/video/tos/cn/tos-cn-ve-15/osBAvfqVmg3eBVPEQHxiABBCpAiiIIqG138oXw/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=788&bt=788&cs=0&ds=4&ft=tQiBtKJqRv.silC~pWHghwy35fnobLF-tzWU_4S1FTBSNv7TGW&mime_type=video_mp4&qs=0&rc=NDtoPDg4NjM5aDM0MzVmZUBpanF4NGs5cjNvZjMzNGkzM0AzLzYvY15iNjUxM14vMTRgYSNrYWRoMmRzcF5hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1796864869&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090749D5B0AABA5173D837F5F8",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/50a24deb56ee45b2d07cfd95fffcb13d/6b1a88a7/video/tos/cn/tos-cn-ve-15/osBAvfqVmg3eBVPEQHxiABBCpAiiIIqG138oXw/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=788&bt=788&cs=0&ds=4&ft=tQiBtKJqRv.sJGC~pWHghwy35fnobLeZ4zWU_4g.mkBSNv7TGW&mime_type=video_mp4&qs=0&rc=NDtoPDg4NjM5aDM0MzVmZUBpanF4NGs5cjNvZjMzNGkzM0AzLzYvY15iNjUxM14vMTRgYSNrYWRoMmRzcF5hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796890072&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612101607516604DB7FE45E80C062E6",
    "statistics": {
-    "digg_count": 1673,
-    "comment_count": 606,
-    "collect_count": 453,
-    "share_count": 58
+    "digg_count": 1680,
+    "comment_count": 608,
+    "collect_count": 452,
+    "share_count": 59
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796564047
   },
   {
@@ -1087,7 +1087,7 @@
    "cost": 3609.0,
    "duration": 323.034,
    "playlet_name": "当年靠哥才进城，如今嫌贫不知天",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6f037112f3f1ec6858412b9fb609bca0/6b1a26d9/video/tos/cn/tos-cn-ve-15c000-ce/o0cMUIwAvzrxy73RAamboPtZlQVYiixhEFBTn/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1304&bt=1304&cs=0&ds=4&ft=c2YTctGHQPRUFAfuu.6.AYWSY1JOFaDtG4QYM3Aq8_45a&mime_type=video_mp4&qs=0&rc=ZGc3aDU8OGhoNGhkZDdpOkBpM3VubnE5cjtrZjMzbGkzNUBeXi00LjMuNTMxMGFiXjQyYSNtX2BqMmRrZV5hLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1796864870&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210090750AF5271935DBA8B4738D3",
+   "play_url": "https://v3-web.douyinvod.com/eb69530a540143978707ff18717597d8/6b1a894c/video/tos/cn/tos-cn-ve-15c000-ce/o0cMUIwAvzrxy73RAamboPtZlQVYiixhEFBTn/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1304&bt=1304&cs=0&ds=4&ft=-H2EMhq8V0xweZRfjCEU.NO50zXE40iXDw_hpBMyeF~4&mime_type=video_mp4&qs=0&rc=ZGc3aDU8OGhoNGhkZDdpOkBpM3VubnE5cjtrZjMzbGkzNUBeXi00LjMuNTMxMGFiXjQyYSNtX2BqMmRrZV5hLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1796890073&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160753D798B0DEF83C7BA73EDD",
    "statistics": {
     "digg_count": 302,
     "comment_count": 2,
@@ -1095,7 +1095,7 @@
     "share_count": 3
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796546127
   },
   {
@@ -1113,7 +1113,7 @@
    "cost": 3342.0,
    "duration": 1215.382,
    "playlet_name": "四小时工作制，火遍全网的神仙公司",
-   "play_url": "https://v3-dy-o.zjcdn.com/d077b8516331f7320f8cd2652a5d1e63/6b1a2a57/video/tos/cn/tos-cn-ve-15/o8HGSv84BAM1ibZA1PiieBIHhBNEiTjgygeNCA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=912&bt=912&cs=0&ds=3&ft=tQiBtKJqRv.silC~pWHghwy35fnobLR-tzWU_4vpNdlJNv7TGW&mime_type=video_mp4&qs=0&rc=aTU7OmhnNDQ5ZWY4ZzQ5ZkBpanY5aGw5cm9yZjMzNGkzM0A2YV4yLjItX2ExNS82NjItYSM2NDBlMmRrMjRhLS1kLWFzcw%3D%3D&btag=c0000e00038000&cc=1f&cquery=100B_100H_100K_100o_100w&dy_q=1796864872&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=202612100907523E03B8930EF85B6D19FF&req_cdn_type=",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b361f6fca153b4e0d401268f18054088/6b1a8cca/video/tos/cn/tos-cn-ve-15/o8HGSv84BAM1ibZA1PiieBIHhBNEiTjgygeNCA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=912&bt=912&cs=0&ds=3&ft=tQiBtKJqRv.stlC~pWHghwy35fnobLIZ4zWU_42VjHbJNv7TGW&mime_type=video_mp4&qs=0&rc=aTU7OmhnNDQ5ZWY4ZzQ5ZkBpanY5aGw5cm9yZjMzNGkzM0A2YV4yLjItX2ExNS82NjItYSM2NDBlMmRrMjRhLS1kLWFzcw%3D%3D&btag=c0000e00038000&cquery=100K_100o_100w_100B_100H&dy_q=1796890075&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=20261210160754E3DFE3A33F9275894EB0",
    "statistics": {
     "digg_count": 20,
     "comment_count": 0,
@@ -1121,7 +1121,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796180922
   },
   {
@@ -1139,15 +1139,15 @@
    "cost": 3255.0,
    "duration": 208.237,
    "playlet_name": "她从病骨长出锋芒",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ce43308a31417e47dd93b935d1b1d70b/6b1a2669/video/tos/cn/tos-cn-ve-15/o4cAmo1CQ0eui9kAiMA4gIEBBgUDgvNB9EfvP6/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1130&bt=1130&cs=0&ds=4&ft=l1S7lXtWV0xwwCRfjCEd~XO5trCE40iX9i1XalMyeF~4&mime_type=video_mp4&qs=0&rc=Z2Y2NTZoZDg4ZTw8ZmkzZ0BpamhyM3Q5cnhzZjMzNGkzM0BiNTY2Mi5iNV8xYTZgYTI1YSNyb2hmMmRzNS1hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796864873&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612100907536A3E9EA0142481219751",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/03dc6463a05d4ae887acde4ba824fe24/6b1a88dc/video/tos/cn/tos-cn-ve-15/o4cAmo1CQ0eui9kAiMA4gIEBBgUDgvNB9EfvP6/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1130&bt=1130&cs=0&ds=4&ft=ANlhAGb69DfxmRus~oJChufZlcbWL432bLTPZIzDZmkaY3&mime_type=video_mp4&qs=0&rc=Z2Y2NTZoZDg4ZTw8ZmkzZ0BpamhyM3Q5cnhzZjMzNGkzM0BiNTY2Mi5iNV8xYTZgYTI1YSNyb2hmMmRzNS1hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1796890076&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261210160756FED395C1A498B0E3CAFD",
    "statistics": {
     "digg_count": 1052,
     "comment_count": 7,
-    "collect_count": 305,
+    "collect_count": 303,
     "share_count": 55
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1795266477
   },
   {
@@ -1165,15 +1165,15 @@
    "cost": 2787.0,
    "duration": 149.014,
    "playlet_name": "前女友归来，我的苦日子到头了",
-   "play_url": "https://v3-web.douyinvod.com/258d2b08b8a0aa4ac598cc6a8033f0dd/6b1a2634/video/tos/cn/tos-cn-ve-15/ooQWfCXffARBA73TAgW0DtEMh8Nmk5FQBBCQOR/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=859&bt=859&cs=0&ds=4&ft=TqQkmM0PxNduzg.CUYkc6GC_6R3tG.giIT9eFDAeGOV12nzXT&mime_type=video_mp4&qs=0&rc=ODg4PGU1PDdkZzczNmU7aUBpajx5M2o5cnY1ZjMzNGkzM0AyYy8yNl80XzIxNWAtMS8zYSNqZmEyMmQ0aTBhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796864879&feature_id=556435990986ff967f266fc5c4088140&l=20261210090759962EC306BD1ABFB4AFDE",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/65d1639ced1e38f6a2fde9645fac4859/6b1a88a7/video/tos/cn/tos-cn-ve-15/ooQWfCXffARBA73TAgW0DtEMh8Nmk5FQBBCQOR/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=859&bt=859&cs=0&ds=4&ft=c2YTctGHQPRUM~fu2rU-Z5jSYLTGFaDtG3Zk4jAq8_45a&mime_type=video_mp4&qs=0&rc=ODg4PGU1PDdkZzczNmU7aUBpajx5M2o5cnY1ZjMzNGkzM0AyYy8yNl80XzIxNWAtMS8zYSNqZmEyMmQ0aTBhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796890082&feature_id=556435990986ff967f266fc5c4088140&l=20261210160802E351EAD244A999B43309",
    "statistics": {
-    "digg_count": 11214,
-    "comment_count": 1105,
-    "collect_count": 2744,
-    "share_count": 168
+    "digg_count": 11578,
+    "comment_count": 1130,
+    "collect_count": 2826,
+    "share_count": 180
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 288,
+   "rank_hours": 289,
    "create_time": 1795567292
   },
   {
@@ -1191,7 +1191,7 @@
    "cost": 3064.0,
    "duration": 260.227,
    "playlet_name": "两块钱的冷库，冻不住的算计",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/84e82c03606e6f99caa70784536bd99c/6b1a269f/video/tos/cn/tos-cn-ve-15/oMgATPvZaBQtNEIxDAImiU3IyQpia7jwgBS4i/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1197&bt=1197&cs=0&ds=3&ft=ANlhAGb69DfxxOus~oJChufZlc4eS432bLG6gxUiZmkaY3&mime_type=video_mp4&qs=0&rc=OTk5Z2Q6MzNnPDo5ZzU2aEBpamc7OXI5cnVmZjMzNGkzM0BhLjEtNGItNmIxMDBiXl8vYSNvZGJlMmRrMF5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796864875&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612100907551BAE5DF51A1894339F36",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/edb535a8986f1933f04e7df73d8f91e2/6b1a8911/video/tos/cn/tos-cn-ve-15/oMgATPvZaBQtNEIxDAImiU3IyQpia7jwgBS4i/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1197&bt=1197&cs=0&ds=3&ft=ANlhAGb69Dfxfnus~oJChufZlcYWL432bL3i.4LDZmkaY3&mime_type=video_mp4&qs=0&rc=OTk5Z2Q6MzNnPDo5ZzU2aEBpamc7OXI5cnVmZjMzNGkzM0BhLjEtNGItNmIxMDBiXl8vYSNvZGJlMmRrMF5hLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796890077&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026121016075775462675BCF027846E7D",
    "statistics": {
     "digg_count": 5,
     "comment_count": 0,
@@ -1199,7 +1199,7 @@
     "share_count": 2
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796523050
   },
   {
@@ -1217,15 +1217,15 @@
    "cost": 3064.0,
    "duration": 1604.572,
    "playlet_name": "重生十八岁，我的创一代身份瞒不住了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/5164217e0b24d541659f92f615846759/6b1a2be0/video/tos/cn/tos-cn-ve-15/oUQ9YVMBEMFvAFynFkGQnABeodFfC0D8BIGf7D/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=667&bt=667&cs=0&ds=2&ft=c2YTctGHQPRUZXfu2rU-Z5jSYOJOFaDtGE9VP-0q8_45a&mime_type=video_mp4&qs=0&rc=NDhpNzZmN2Y0MzVkPGVkZEBpMzQzPHg5cjppZTMzNGkzM0BhMmA1MzJiX2IxMzYyM2NhYSNxMmUtMmRjYHNhLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100o_100w_100B_100H_100K&dy_q=1796864876&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=20261210090756986BB5B7E160D2AFC3CF",
+   "play_url": "https://v3-web.douyinvod.com/3ae322089c601ffffc725ccbccb0027d/6b1a8e52/video/tos/cn/tos-cn-ve-15/oUQ9YVMBEMFvAFynFkGQnABeodFfC0D8BIGf7D/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=667&bt=667&cs=0&ds=2&ft=nBvFqHZm9Dfxm.us~oJChufZlc3WL432bL0V5HUiZmkaY3&mime_type=video_mp4&qs=0&rc=NDhpNzZmN2Y0MzVkPGVkZEBpMzQzPHg5cjppZTMzNGkzM0BhMmA1MzJiX2IxMzYyM2NhYSNxMmUtMmRjYHNhLS1kLTBzcw%3D%3D&btag=c0000e00038000&cquery=100o_100w_100B_100H_100K&dy_q=1796890078&feature_id=e38567d78da7ae34faf3833d9e13c66f&l=20261210160758E3AC43316FD2B30FFB7D",
    "statistics": {
-    "digg_count": 101,
+    "digg_count": 102,
     "comment_count": 1,
     "collect_count": 33,
     "share_count": 14
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1795094871
   },
   {
@@ -1243,7 +1243,7 @@
    "cost": 3064.0,
    "duration": 186.782,
    "playlet_name": "天价手机风波",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4e08bbee150f50a55d2b8d087b8a4897/6b1a2657/video/tos/cn/tos-cn-ve-15/o47HIDlc1DAvYVQNSmF0A9rQwAfgEBHEEjfxSE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=714&bt=714&cs=0&ds=3&ft=c2YTctGHQPRUyxfuu.6.AYWSYKJOFaDtG_fL9WAq8_45a&mime_type=video_mp4&qs=0&rc=ZTc4aDVnNjg3ZDU1aDg3aEBpajc6NXQ5cnc5ZjMzNGkzM0AvLV5iXzMtXl4xMzI0MV81YSNmcmo0MmRjMDZhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796864877&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210090757C4AFD1F9D51107B1E143",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d85c8344d5b6a0278ff9552e14942c12/6b1a88ca/video/tos/cn/tos-cn-ve-15/o47HIDlc1DAvYVQNSmF0A9rQwAfgEBHEEjfxSE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=714&bt=714&cs=0&ds=3&ft=ANlhAGb69DfxmRus~oJChufZlcTWL432bL79itQiZmkaY3&mime_type=video_mp4&qs=0&rc=ZTc4aDVnNjg3ZDU1aDg3aEBpajc6NXQ5cnc5ZjMzNGkzM0AvLV5iXzMtXl4xMzI0MV81YSNmcmo0MmRjMDZhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796890080&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612101607599CBE83039D3775F0FC5E",
    "statistics": {
     "digg_count": 0,
     "comment_count": 0,
@@ -1251,7 +1251,7 @@
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796368051
   },
   {
@@ -1277,7 +1277,7 @@
     "share_count": 1237
    },
    "first_rank_time": 1795852800,
-   "rank_hours": 288,
+   "rank_hours": 289,
    "create_time": 1794446174
   },
   {
@@ -1295,15 +1295,15 @@
    "cost": 2895.0,
    "duration": 1215.449,
    "playlet_name": "和离生效，首辅大人封城捉妻",
-   "play_url": "https://v3-dy-o.zjcdn.com/2c79f15472d1cb33b92dd845818c2aab/6b1a2a5d/video/tos/cn/tos-cn-ve-15/owi9baArEAj6AYfSiwDfs9ABC1UPEuqXAuKgIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1040&bt=1040&cs=0&ds=3&ft=c2YTctGHQPRUZxfu2rU-Z5jSY~JOFaDtG.g3ENAq8_45a&mime_type=video_mp4&qs=0&rc=NTQ4NDxoaDxoODxlaDw6M0BpM3JlM2o5cnl5ZjMzNGkzM0A1LV4yM14vNmExNTFiYzVjYSMyaHFrMmQ0cTZhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cc=1f&cquery=100o_100w_100B_100H_100K&dy_q=1796864878&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210090758926403A19B30415FF785&req_cdn_type=",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2ca4b262c069f1d44a0c261a7a97e3da/6b1a8cd0/video/tos/cn/tos-cn-ve-15/owi9baArEAj6AYfSiwDfs9ABC1UPEuqXAuKgIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1040&bt=1040&cs=0&ds=3&ft=CZdgCYlIDyjNJsVQ9waE.cXhd.0_-CF73-ApQX&mime_type=video_mp4&qs=0&rc=NTQ4NDxoaDxoODxlaDw6M0BpM3JlM2o5cnl5ZjMzNGkzM0A1LV4yM14vNmExNTFiYzVjYSMyaHFrMmQ0cTZhLS1kLS9zcw%3D%3D&btag=c0000e00038000&cquery=100w_100B_100H_100K_100o&dy_q=1796890081&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261210160801FD3F96B6678A7CE9B113",
    "statistics": {
-    "digg_count": 22,
+    "digg_count": 23,
     "comment_count": 0,
     "collect_count": 11,
     "share_count": 0
    },
    "first_rank_time": 1796785200,
-   "rank_hours": 29,
+   "rank_hours": 30,
    "create_time": 1796473922
   }
  ]
