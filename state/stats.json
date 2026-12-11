@@ -12317,14 +12317,14 @@
  },
  "7716440457751907634": {
   "ok": true,
-  "like": 1409,
-  "comment": 73,
-  "collect": 297,
-  "share": 162,
+  "like": 1776,
+  "comment": 101,
+  "collect": 376,
+  "share": 187,
   "create_time": 1796625020,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/9c04397a4ee1bf9cc957d2bbe863fd2c/6b1b77cb/video/tos/cn/tos-cn-ve-15/ooJkrAI80gDggOACQTwABk4taCF89FHEf0Tqfo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1030&bt=1030&cs=0&ds=4&ft=c2YTctGHQPRUz~fuu.6.AYWSY_6jFaDtGcsujjAq8_45a&mime_type=video_mp4&qs=0&rc=ZmU7aGg6ZztnZjhoZzVnZUBpajZ3cXg5cjM3ZjMzNGkzM0A0LTBfMjJeXmIxLjA0YS8tYSNqLS1eMmRrbl9hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796951242&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612110907227E855CC1D41937DA0CF1",
-  "ts": 1796951243.4415784,
-  "rank": 25,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1fb933d5e43ba8c833170136d8694377/6b1bda39/video/tos/cn/tos-cn-ve-15/ooJkrAI80gDggOACQTwABk4taCF89FHEf0Tqfo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1030&bt=1030&cs=0&ds=4&ft=CZdgCYlIDyjN7RVQ9wbhncXhd.mlpzZ03-ApQX&mime_type=video_mp4&qs=0&rc=ZmU7aGg6ZztnZjhoZzVnZUBpajZ3cXg5cjM3ZjMzNGkzM0A0LTBfMjJeXmIxLjA0YS8tYSNqLS1eMmRrbl9hLS1kLS9zcw%3D%3D&btag=80000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1796976440&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121116072066DB5826E70E12A66D21",
+  "ts": 1796976440.680695,
+  "rank": 7,
   "author": "学新而影",
   "source": "tikhub"
  },
@@ -13747,14 +13747,14 @@
  },
  "7717651295498371514": {
   "ok": true,
-  "like": 1537,
-  "comment": 3,
-  "collect": 583,
-  "share": 80,
+  "like": 6166,
+  "comment": 38,
+  "collect": 2368,
+  "share": 344,
   "create_time": 1796906899,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/0f1d69126a18df35f58fbcbc9698dd7c/6b1b77ab/video/tos/cn/tos-cn-ve-15c000-ce/o4oYg0LGWVOVfmG1JBGARUNX7gWgdDABeTIZe1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1407&bt=1407&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSYJ6jFaDtG9AJ~G0q8_45a&mime_type=video_mp4&qs=0&rc=O2lkN2ZlZzs4PDc4aDpoZkBpajxzNG85cjU8ZjMzbGkzNUBgX19eNGExNTUxYDRfMC8wYSNqYF5wMmRraWFhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796951238&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261211090718584CB755870FC8318C5A",
-  "ts": 1796951238.8480043,
-  "rank": 23,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/957e0a5e0a32435b24b5b11cba175c47/6b1bda1b/video/tos/cn/tos-cn-ve-15c000-ce/o4oYg0LGWVOVfmG1JBGARUNX7gWgdDABeTIZe1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1407&bt=1407&cs=0&ds=4&ft=l1S7lXtWV0xwSCRfjCET~WO5j08E40iX3CQ3qlMyeF~4&mime_type=video_mp4&qs=0&rc=O2lkN2ZlZzs4PDc4aDpoZkBpajxzNG85cjU8ZjMzbGkzNUBgX19eNGExNTUxYDRfMC8wYSNqYF5wMmRraWFhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796976438&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261211160718923198CA23787F6CECE1",
+  "ts": 1796976439.2633417,
+  "rank": 9,
   "author": "二明剧场",
   "source": "tikhub"
  },
@@ -14237,6 +14237,19 @@
   "ts": 1796972841.5969226,
   "rank": 30,
   "author": "星星爆榜6",
+  "source": "tikhub"
+ },
+ "7717674419706973450": {
+  "ok": true,
+  "like": 1395,
+  "comment": 10,
+  "collect": 657,
+  "share": 75,
+  "create_time": 1796912227,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ccc2fb79201e82d21eaab0a8dd1318fa/6b1bda2f/video/tos/cn/tos-cn-ve-15/o4iWPshxqQjPBMIRujAEawNNQD7EmIAwaci27/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=709&bt=709&cs=0&ds=2&ft=c2YTctGHQPRUFAfuu.6.AYWSYVDmFaDtGHuJDjAq8_45a&mime_type=video_mp4&qs=0&rc=PGlpaTtlN2U6OGYzNDhlZ0BpanU6eHA5cnZkZjMzNGkzM0AyYV8xYGA0X14xXjBhNC01YSMzLnBlMmQ0cGFhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1796976437&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612111607177A08048F3653715A8A14",
+  "ts": 1796976438.1026297,
+  "rank": 25,
+  "author": "剧说有点细",
   "source": "tikhub"
  }
 }
