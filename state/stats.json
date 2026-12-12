@@ -12538,13 +12538,13 @@
  },
  "7716951961572068659": {
   "ok": true,
-  "like": 6143,
+  "like": 6187,
   "comment": 39,
-  "collect": 1728,
-  "share": 211,
+  "collect": 1745,
+  "share": 213,
   "create_time": 1796744381,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f9954457073f6efc76b8d391e8a6eb61/6b1d9d29/video/tos/cn/tos-cn-ve-15/oohqCQufrYASL1zYB2FEg3D1AGA9Pq9EIVfjNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=887&bt=887&cs=0&ds=4&ft=XVp6XrKyxNduZY.CUYkc6GC_6R3tG8WgvT9eFMJdGOV12nzXT&mime_type=video_mp4&qs=0&rc=aDU2Nmc7NWVlMzkzZWZpPEBpanQ6ZnU5cnc0ZjMzNGkzM0AyNDRhNjAwNl4xMy1iNWAvYSNzMDQyMmRjb2BhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1797091656&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261213000736EA3C2EED33822C7923EA",
-  "ts": 1797091656.8001697,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c72d9275b9eb2a44a04fd4fdbfe062e9/6b1dff89/video/tos/cn/tos-cn-ve-15/oohqCQufrYASL1zYB2FEg3D1AGA9Pq9EIVfjNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=887&bt=887&cs=0&ds=4&ft=ANlhAGb69DfxxOus~oJChufZlcvic032bLMs~lLDZmkaY3&mime_type=video_mp4&qs=0&rc=aDU2Nmc7NWVlMzkzZWZpPEBpanQ6ZnU5cnc0ZjMzNGkzM0AyNDRhNjAwNl4xMy1iNWAvYSNzMDQyMmRjb2BhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1797116840&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261213070720D41AB46EE34BB16CB03C",
+  "ts": 1797116841.2596529,
   "rank": 4,
   "author": "壹块",
   "source": "tikhub"
@@ -15346,14 +15346,14 @@
  },
  "7718357141538475327": {
   "ok": true,
-  "like": 4083,
-  "comment": 11,
-  "collect": 628,
-  "share": 101,
+  "like": 5875,
+  "comment": 19,
+  "collect": 948,
+  "share": 174,
   "create_time": 1797071204,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/399077435ce2f9157d871bdd4c90ff12/6b1d9c09/video/tos/cn/tos-cn-ve-15/oo2EeLCTBhHeRgdZesJqAMI0eSgDR6NoGGukIA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1592&bt=1592&cs=0&ds=4&ft=tQiBtKJqRv.s~dC~pWHghwy35fnobLwW-VWU_4oyHdbJNv7TGW&mime_type=video_mp4&qs=0&rc=OjloNjY1PGU8Nzg3PDg7NUBpanM7OXI5cmprZjMzNGkzM0AzMDNhMjZiXmMxYjRhLWBhYSMuMzAwMmRza2JhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797091644&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612130007245995FDDFFA195FF69472",
-  "ts": 1797091644.9635684,
-  "rank": 22,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/24a2b82683bffa95efa7dc15b62bc52e/6b1dfe78/video/tos/cn/tos-cn-ve-15/oo2EeLCTBhHeRgdZesJqAMI0eSgDR6NoGGukIA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1592&bt=1592&cs=0&ds=4&ft=XVp6XrKyxNdupY.CUYk84jWLAX1tGIrGvT9eFr0oR6V12nzXT&mime_type=video_mp4&qs=0&rc=OjloNjY1PGU8Nzg3PDg7NUBpanM7OXI5cmprZjMzNGkzM0AzMDNhMjZiXmMxYjRhLWBhYSMuMzAwMmRza2JhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797116843&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261213070723B6E9B75F797EBD7490D1",
+  "ts": 1797116843.9635484,
+  "rank": 10,
   "author": "☘️绿薄荷",
   "source": "tikhub"
  },
@@ -15615,6 +15615,32 @@
   "ts": 1797113239.4537451,
   "rank": 28,
   "author": "笑笑鸭",
+  "source": "tikhub"
+ },
+ "7718475924093619471": {
+  "ok": true,
+  "like": 2516,
+  "comment": 6,
+  "collect": 187,
+  "share": 47,
+  "create_time": 1797098838,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/aefefbc18e1a081d03ddebe11eebaf0b/6b1dfe5d/video/tos/cn/tos-cn-ve-15/oE7xyMwisIWTaAbzxEQb2YjYIQVndEPHABPio/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1498&bt=1498&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY1AYmaDtGgnaUBAq8_45a&mime_type=video_mp4&qs=0&rc=Njs0PDkzOzk7MzQ1NGg8OEBpanJoa2w5cmpyZjMzNGkzM0AvNTReYV9jNV8xXjYxNC1gYSNhbDBnMmQ0Y2JhLS1kLWFzcw%3D%3D&btag=80000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797116838&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261213070718822C05092EEA53851088",
+  "ts": 1797116838.937197,
+  "rank": 5,
+  "author": "福星高照",
+  "source": "tikhub"
+ },
+ "7718328320215513472": {
+  "ok": true,
+  "like": 570,
+  "comment": 543,
+  "collect": 94,
+  "share": 19,
+  "create_time": 1797064740,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2ad951f3c46d2396139504a9fc5d9777/6b1dfe68/video/tos/cn/tos-cn-ve-15/owoAE4ijcIBWH2QAFGJgfIiN1dELeloANamoXB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1469&bt=1469&cs=0&ds=4&ft=c2YTctGHQPRUZdfu2rU-Z5jSYWAYmaDtGRjsb3Aq8_45a&mime_type=video_mp4&qs=0&rc=OmQ8Z2U0NDM2aGY4ODVlNkBpM3YzbHA5cjZqZjMzNGkzM0AvYi4wLzEzXjExY14wXi0wYSMwNTIzMmRzMmJhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797116839&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612130707190F0DB1764168E6322972",
+  "ts": 1797116840.0141141,
+  "rank": 21,
+  "author": "俊哥影视",
   "source": "tikhub"
  }
 }
