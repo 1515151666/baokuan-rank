@@ -13773,14 +13773,14 @@
  },
  "7717647421970451746": {
   "ok": true,
-  "like": 3930,
-  "comment": 28,
-  "collect": 1880,
-  "share": 209,
+  "like": 4854,
+  "comment": 30,
+  "collect": 2384,
+  "share": 235,
   "create_time": 1796905905,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4029f6178710545eb2d755279311a6e3/6b1c4a98/video/tos/cn/tos-cn-ve-15/oMwiKwlRI23AC4jBVavBfA3etGAiQDUgbNu1Es/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1320&bt=1320&cs=0&ds=4&ft=tQiBtKJqRv.s.hC~pWHghwy35fnobLjBQVWU_4BVTxbJNv7TGW&mime_type=video_mp4&qs=0&rc=OWc3OTk1PGRpNmY7MzU2aEBpam9kZXE5cjY8ZjMzNGkzM0AwMGI2MzExXmExMmNgLmBfYSNvXi5vMmRjYWFhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797005249&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612120007299A0DDC188BC70D58A897",
-  "ts": 1797005250.1523063,
-  "rank": 26,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d191a567b3fe137ebbd7251662fb6e87/6b1d0f6d/video/tos/cn/tos-cn-ve-15/oMwiKwlRI23AC4jBVavBfA3etGAiQDUgbNu1Es/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1320&bt=1320&cs=0&ds=4&ft=bwtybEeZuV~.2JO5fA3lL0kI.qKZK~JEVk4UMug3BavF2_Q9H6KM&mime_type=video_mp4&qs=0&rc=OWc3OTk1PGRpNmY7MzU2aEBpam9kZXE5cjY8ZjMzNGkzM0AwMGI2MzExXmExMmNgLmBfYSNvXi5vMmRjYWFhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797055638&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261212140717662EABB83BADA627BE67",
+  "ts": 1797055638.510887,
+  "rank": 27,
   "author": "臣香电影",
   "source": "tikhub"
  },
@@ -14709,14 +14709,14 @@
  },
  "7718046353535864073": {
   "ok": true,
-  "like": 210,
-  "comment": 193,
-  "collect": 51,
-  "share": 16,
+  "like": 1144,
+  "comment": 975,
+  "collect": 327,
+  "share": 89,
   "create_time": 1797000875,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2482bd1243363b7b4df524d3ae1698c0/6b1cacff/video/tos/cn/tos-cn-ve-15/osISc1bAsBgcDgeoxgEAMiiADcBvnjQEufJOMC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1351&bt=1351&cs=0&ds=4&ft=CZdgCYlIDyjNk9VQ9wLF_nXhd.RA.km73-ApQX&mime_type=video_mp4&qs=0&rc=NGc2OmQ4PDk5ZzZpNWk1OUBpajo0ZGs5cjozZjMzNGkzM0A2YjFiLTMtNjExMjJiYjRiYSMxazFrMmRjMGJhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797030436&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121207071654B3FAD91714DE8DDCA8",
-  "ts": 1797030437.807536,
-  "rank": 28,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/11348313d513780799689fbbe38bbeaf/6b1d0f72/video/tos/cn/tos-cn-ve-15/osISc1bAsBgcDgeoxgEAMiiADcBvnjQEufJOMC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1351&bt=1351&cs=0&ds=4&ft=c2YTctGHQPRU0~fu2rU-Z5jSYripmaDtGFML9-0q8_45a&mime_type=video_mp4&qs=0&rc=NGc2OmQ4PDk5ZzZpNWk1OUBpajo0ZGs5cjozZjMzNGkzM0A2YjFiLTMtNjExMjJiYjRiYSMxazFrMmRjMGJhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797055639&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612121407191EB157CE068A1F853439",
+  "ts": 1797055639.5637422,
+  "rank": 29,
   "author": "火山君",
   "source": "tikhub"
  },
@@ -15095,6 +15095,19 @@
   "ts": 1797052052.147756,
   "rank": 30,
   "author": "多米乐39",
+  "source": "tikhub"
+ },
+ "7718003745983958282": {
+  "ok": true,
+  "like": 938,
+  "comment": 15,
+  "collect": 296,
+  "share": 35,
+  "create_time": 1796989657,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b036b0bebedc19a79cec86d0ddf96b78/6b1d0fba/video/tos/cn/tos-cn-ve-15/oQD23EngrIQGCF4ANN8fkPOKmreSB9gycrQ9AA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1024&bt=1024&cs=0&ds=4&ft=c2YTctGHQPRUUffuu.6.AYWSYsipmaDtGDbz1WAq8_45a&mime_type=video_mp4&qs=0&rc=ODc1Zzg4aGc2O2ZkOWg8NkBpajl5cG05cmp3ZjMzNGkzM0A2YS00MzM2NjQxMDYtYS0yYSNoX2xwMmRraWFhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1797055636&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261212140716026BD5540F69F1ACDD59",
+  "ts": 1797055637.4730084,
+  "rank": 26,
+  "author": "咔咔咖咖",
   "source": "tikhub"
  }
 }
