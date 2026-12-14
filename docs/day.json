@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-14 09:07:41",
+ "fetched_at": "2026-12-14 09:40:29",
  "snapshot_hour": "2026-12-14 09:00",
  "video_rank_info": [
   {
@@ -359,12 +359,12 @@
    "cost": 2032906.0,
    "duration": 181.417,
    "playlet_name": "迟来深情仍为你",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4e554e3df4aa70a0e6adfe492223ecca/6b1f17cd/video/tos/cn/tos-cn-ve-15c000-ce/o4oYg0LGWVOVfmG1JBGARUNX7gWgdDABeTIZe1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1407&bt=1407&cs=0&ds=4&ft=tQiBtKJqRv.snpC~pWHghwy35fnobLRPGVWU_4Boq1kJNv7TGW&mime_type=video_mp4&qs=0&rc=O2lkN2ZlZzs4PDc4aDpoZkBpajxzNG85cjU8ZjMzbGkzNUBgX19eNGExNTUxYDRfMC8wYSNqYF5wMmRraWFhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1797188840&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261214030720EE299C504D1A2087767D",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f2f1f675d95321b046b2f0b0b953a93e/6b1f73f1/video/tos/cn/tos-cn-ve-15c000-ce/o4oYg0LGWVOVfmG1JBGARUNX7gWgdDABeTIZe1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1407&bt=1407&cs=0&ds=4&ft=KRLZK_40.wSOSMYldXnpMut8.Ck2PwMH6kad2cdoO7TpUCEV-fu8Z4o&mime_type=video_mp4&qs=0&rc=O2lkN2ZlZzs4PDc4aDpoZkBpajxzNG85cjU8ZjMzbGkzNUBgX19eNGExNTUxYDRfMC8wYSNqYF5wMmRraWFhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1797212428&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612140940282A5911DB87FB2A85FD76",
    "statistics": {
-    "digg_count": 20793,
-    "comment_count": 165,
-    "collect_count": 5544,
-    "share_count": 812
+    "digg_count": 21431,
+    "comment_count": 171,
+    "collect_count": 5623,
+    "share_count": 823
    },
    "first_rank_time": 1796950800,
    "rank_hours": 73,
