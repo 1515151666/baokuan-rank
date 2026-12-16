@@ -12681,13 +12681,13 @@
  },
  "7717266983015763241": {
   "ok": true,
-  "like": 16801,
-  "comment": 11997,
-  "collect": 6016,
-  "share": 892,
+  "like": 16930,
+  "comment": 12095,
+  "collect": 6058,
+  "share": 895,
   "create_time": 1796817465,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ebf11c4cb639f4f12c031fb2bbde10c8/6b22d421/video/tos/cn/tos-cn-ve-15/ooPFhABUII9DU1bUAff7ZETGrXsTDD2MGQEgAA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1165&bt=1165&cs=0&ds=4&ft=ANlhAGb69Dfxm.us~oJChufZlcx72M32bLCs8FdiZmkaY3&mime_type=video_mp4&qs=0&rc=ZzQ3N2RoZDNkZDZlNjNpNEBpamlzank5cm9tZjMzNGkzM0A2XmFhM2M2NS4xLzE2My81YSNkNWxxMmQ0bmBhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797433647&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612162307276DED481BA4A6C617A8AE",
-  "ts": 1797433648.228685,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/92c3af74ab5ce85508971b718b8ccf25/6b23368f/video/tos/cn/tos-cn-ve-15/ooPFhABUII9DU1bUAff7ZETGrXsTDD2MGQEgAA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1165&bt=1165&cs=0&ds=4&ft=G9XMGJE8fjCd1.~ORcgyWU9GZYzFjrKLbi16Rkaa8EPMejVhWL6&mime_type=video_mp4&qs=0&rc=ZzQ3N2RoZDNkZDZlNjNpNEBpamlzank5cm9tZjMzNGkzM0A2XmFhM2M2NS4xLzE2My81YSNkNWxxMmQ0bmBhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797458845&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261217060725184D38AD9FFDB38158BE",
+  "ts": 1797458846.2167509,
   "rank": 27,
   "author": "西兰花说影视（收徒中）",
   "source": "tikhub"
@@ -18895,13 +18895,13 @@
  },
  "7719768859443629491": {
   "ok": true,
-  "like": 1378,
-  "comment": 7,
-  "collect": 192,
-  "share": 65,
+  "like": 1756,
+  "comment": 9,
+  "collect": 263,
+  "share": 130,
   "create_time": 1797400163,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2bea48faef1a59efbfaaa5ca96326471/6b22d4e8/video/tos/cn/tos-cn-ve-15/ocO2eiIstAxQxiMsD3f7O4AIGeAzLCReDEmsHE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1327&bt=1327&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY0nD6aDtGhSZk_Rq8_45a&mime_type=video_mp4&qs=0&rc=O2U1ZzozaDxoODc4NGVmZ0BpM3h0aHk5cnk0ZjMzNGkzM0AwYzUxYTEuNjUxNDAtYDJhYSM0MHJgMmRjc2VhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1797433642&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121623072123F4FE247F41933D7630",
-  "ts": 1797433642.775672,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/87ba584eea86d353d99c80c8eed1fee4/6b23375a/video/tos/cn/tos-cn-ve-15/ocO2eiIstAxQxiMsD3f7O4AIGeAzLCReDEmsHE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1327&bt=1327&cs=0&ds=4&ft=CZdgCYlIDyjNb~VQ9wdV24Xhd.JGZoZ03-ApQX&mime_type=video_mp4&qs=0&rc=O2U1ZzozaDxoODc4NGVmZ0BpM3h0aHk5cnk0ZjMzNGkzM0AwYzUxYTEuNjUxNDAtYDJhYSM0MHJgMmRjc2VhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1797458844&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121706072387ADAF92F403B374E2FC",
+  "ts": 1797458844.8941514,
   "rank": 18,
   "author": "云朵上榜4",
   "source": "tikhub"
@@ -19099,6 +19099,32 @@
   "ts": 1797455241.502449,
   "rank": 27,
   "author": "🍒煊煊剧场🍇🍇",
+  "source": "tikhub"
+ },
+ "7719869013660011839": {
+  "ok": true,
+  "like": 266,
+  "comment": 2,
+  "collect": 38,
+  "share": 13,
+  "create_time": 1797423352,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ea705078a4f3b4bca19a71bba1574e90/6b23368b/video/tos/cn/tos-cn-ve-15/oE6DFCnTPBrcMhZEQhCEEfEfEfRHWIAWTBX7AN/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1374&bt=1374&cs=0&ds=3&ft=_.eD_3-NSupcUGiX.zcZUJOEeQKGvys3-HUACFTjkm8BBSLsxv6Uq_uvvjTQ&mime_type=video_mp4&qs=0&rc=PDQ0ZjM3Mzw5aWY2ZDs4NEBpMzlodG85cmk6ZjMzNGkzM0BeL2NeNC0xNjExLy81YWFhYSMua25oMmRzamVhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797458838&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261217060718328595A24145D0A7EA77",
+  "ts": 1797458839.4489675,
+  "rank": 20,
+  "author": "若澜说剧",
+  "source": "tikhub"
+ },
+ "7719886075077872930": {
+  "ok": true,
+  "like": 1438,
+  "comment": 17,
+  "collect": 243,
+  "share": 37,
+  "create_time": 1797427244,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4b2eeb7fb6df861fc5a2397bcfadec25/6b233718/video/tos/cn/tos-cn-ve-15/oM8eQRPaRCBWe2QgCRDejUAiIJaAhWyJMB7FQJ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=906&bt=906&cs=0&ds=4&ft=ANlhAGb69Dfxfnus~oJChufZlctSCM32bLD9cHUiZmkaY3&mime_type=video_mp4&qs=0&rc=Nmk6N2c5aDw1NmlkMzhpaEBpM2x4bG45cms7ZjMzNGkzM0AxNGFhNS1fNi4xNTIwNV42YSMvLjZgMmRzamVhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1797458840&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121706072060B90D2D0820973818A1",
+  "ts": 1797458841.2063575,
+  "rank": 28,
+  "author": "王璐丹",
   "source": "tikhub"
  }
 }
