@@ -18791,14 +18791,14 @@
  },
  "7719768112354037046": {
   "ok": true,
-  "like": 992,
-  "comment": 23,
-  "collect": 211,
-  "share": 31,
+  "like": 1620,
+  "comment": 44,
+  "collect": 341,
+  "share": 89,
   "create_time": 1797399744,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/95a7b6d9d6137245747b5881a0ed2bfc/6b22aa1e/video/tos/cn/tos-cn-ve-15/oMw3b9yiUUASBEN8QqvAaIUEPiIsWiQIMQIQ6/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=666&bt=666&cs=0&ds=3&ft=CZdgCYlIDyjNeRVQ9wyk44Xhd.Mq3CG73-ApQX&mime_type=video_mp4&qs=0&rc=ZGQ4aWU1N2U3ODk1aWk2ZkBpam55OHQ5cmo0ZjMzNGkzM0A1XmA1XjQuNWExMTRfXjE0YSNybGpeMmRramVhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797422837&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612162007174C108C4DF696714B237F",
-  "ts": 1797422838.083271,
-  "rank": 24,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f0ea2546df1a86d3f6ca887e2d9d4275/6b22fe85/video/tos/cn/tos-cn-ve-15/oYtrIgD4QABExx0efAAgIozFvhECd6pt5Ko9DV/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=817&bt=817&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYtwE6aDtG8XOOWAq8_45a&mime_type=video_mp4&qs=0&rc=Njs8NzppNTo6Zzc7PDY3NEBpam55OHQ5cmo0ZjMzNGkzM0AxLzNgYC5eXjIxLS5gY2AxYSNybGpeMmRramVhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1797444444&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121702072483A5432D1051DD2FE094",
+  "ts": 1797444445.2908006,
+  "rank": 25,
   "author": "墨与白",
   "source": "tikhub"
  },
@@ -18995,6 +18995,19 @@
   "ts": 1797440842.0214343,
   "rank": 29,
   "author": "好运暴涨",
+  "source": "tikhub"
+ },
+ "7719453445719199002": {
+  "ok": true,
+  "like": 466,
+  "comment": 0,
+  "collect": 119,
+  "share": 14,
+  "create_time": 1797326507,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/7067e0ec5e2afda13ba9f362c6c14417/6b22fe4a/video/tos/cn/tos-cn-ve-15/ocQrBCeuEibFixYAPguQI0yY9GoiDAgqAfwIjD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=985&bt=985&cs=0&ds=4&ft=tQiBtKJqRv.sslC~pWHghwy35fnobLy~IPWU_4uihwZJNv7TGW&mime_type=video_mp4&qs=0&rc=Mzo2ZDk6MzVpOmY4O2ZoNkBpM2s4b285cjtqZjMzNGkzM0BhMDYuLzAzNjExNTNiLzQuYSNxLy9gMmRrMGRhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797444442&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612170207225FB0F51DEE861A58915D",
+  "ts": 1797444443.2020433,
+  "rank": 29,
+  "author": "是糖糖啦",
   "source": "tikhub"
  }
 }
