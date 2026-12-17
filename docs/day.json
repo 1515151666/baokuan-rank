@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-17 13:07:39",
+ "fetched_at": "2026-12-17 13:26:08",
  "snapshot_hour": "2026-12-17 13:00",
  "video_rank_info": [
   {
@@ -1165,11 +1165,11 @@
    "cost": 166779.0,
    "duration": 189.917,
    "playlet_name": "一生爱恨，尽数清零",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/dbfe89793b3fe37f361c8406b1ee0b0b/6b234499/video/tos/cn/tos-cn-ve-15/ocA8IaIGBZeBe9jQPWhdBemE3cLEL7AOABCY9A/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1208&bt=1208&cs=0&ds=4&ft=CZdgCYlIDyjNJsVQ9wVHv4Xhd.J4MPQ03-ApQX&mime_type=video_mp4&qs=0&rc=OTQ4ODxoZjM5PDY3ZTU6ZkBpM3gzN3k5cjNqZjMzNGkzM0A0MjAxMy81NTUxNjZhYGIyYSNncmpfMmQ0c2JhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797462444&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261217070724FEB7B6DCAC2EF13CA945",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/44290229e36fefc402801843b6118cf4/6b239d5c/video/tos/cn/tos-cn-ve-15/ocA8IaIGBZeBe9jQPWhdBemE3cLEL7AOABCY9A/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1208&bt=1208&cs=0&ds=4&ft=tQiBtKJqRv.sgGC~pWHghwy35fnobL~hmPWU_4wGHvbJNv7TGW&mime_type=video_mp4&qs=0&rc=OTQ4ODxoZjM5PDY3ZTU6ZkBpM3gzN3k5cjNqZjMzNGkzM0A0MjAxMy81NTUxNjZhYGIyYSNncmpfMmQ0c2JhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797485167&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121713260715766B68F45DCD5EF101",
    "statistics": {
-    "digg_count": 2763,
+    "digg_count": 2776,
     "comment_count": 19,
-    "collect_count": 1089,
+    "collect_count": 1091,
     "share_count": 96
    },
    "first_rank_time": 1797390000,
