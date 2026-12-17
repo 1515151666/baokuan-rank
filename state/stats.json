@@ -17179,14 +17179,14 @@
  },
  "7719149850076028091": {
   "ok": true,
-  "like": 6472,
-  "comment": 716,
-  "collect": 1492,
-  "share": 317,
+  "like": 6831,
+  "comment": 741,
+  "collect": 1558,
+  "share": 323,
   "create_time": 1797256040,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/49c4ff0cc50571416e28508175a5c6f8/6b22e24a/video/tos/cn/tos-cn-ve-15c000-ce/osCBpyEIQJgWVePfnAF8ApJqQprBjBA2DCe7hy/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=c2YTctGHQPRUZdfu2rU-Z5jSY8G46aDtG~FqOjAq8_45a&mime_type=video_mp4&qs=0&rc=O2hkNDxnaGVlZGQ7NjkzOUBpM242bnM5cm94ZjMzbGkzNEAxNl8tLzEuNmMxXjYzNDBeYSNoXnBhMmRjaWNhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1797437242&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261217000722F88A2902EBA4F71AD42A",
-  "ts": 1797437243.1346326,
-  "rank": 25,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ac636b14e62f753463f4dbda6b954e13/6b2360df/video/tos/cn/tos-cn-ve-15c000-ce/osCBpyEIQJgWVePfnAF8ApJqQprBjBA2DCe7hy/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=c2YTctGHQPRUaSfuu.6.AYWSYvKB6aDtGpKtPWAq8_45a&mime_type=video_mp4&qs=0&rc=O2hkNDxnaGVlZGQ7NjkzOUBpM242bnM5cm94ZjMzbGkzNEAxNl8tLzEuNmMxXjYzNDBeYSNoXnBhMmRjaWNhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797469647&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121709072694B6E8E6C0F57845EC4C",
+  "ts": 1797469647.8511147,
+  "rank": 28,
   "author": "花妹妹说剧",
   "source": "tikhub"
  },
@@ -19151,6 +19151,19 @@
   "ts": 1797466046.494884,
   "rank": 23,
   "author": "大河之东碎片时间",
+  "source": "tikhub"
+ },
+ "7719857335425846543": {
+  "ok": true,
+  "like": 1003,
+  "comment": 1,
+  "collect": 158,
+  "share": 46,
+  "create_time": 1797420479,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/16372edb29868db900eeef38f7081666/6b23610d/video/tos/cn/tos-cn-ve-15/oQD1IyhprAxzQehUgIi0kBNBeP1cuKTiAABwjE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1308&bt=1308&cs=0&ds=4&ft=CZdgCYlIDyjNk9VQ9wl5k4Xhd.0Gp4NR3-ApQX&mime_type=video_mp4&qs=0&rc=ZmRlPDY3O2c2OzU0Zmc8NkBpM3Y5d205cng6ZjMzNGkzM0BeNmBiNTJhXzYxX2AxM2NgYSNucGEuMmQ0LmVhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1797469643&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261217090723A023FD6BBC025672DB80",
+  "ts": 1797469644.3719575,
+  "rank": 26,
+  "author": "六星沐",
   "source": "tikhub"
  }
 }
