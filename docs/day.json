@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-18 22:08:03",
+ "fetched_at": "2026-12-18 22:50:16",
  "snapshot_hour": "2026-12-18 22:00",
  "video_rank_info": [
   {
@@ -619,12 +619,12 @@
    "cost": 575473.0,
    "duration": 102.702,
    "playlet_name": "一年两箱油，你上什么高速啊",
-   "play_url": "https://v96-cmi-ov.zjcdn.com/d5f7609f57523928ebc69c8f9bc5134b/6b251450/video/tos/cn/tos-cn-ve-15/oMC8AfVPgL4e0BOAgWIGtxeER7HrAmRqBE8dN7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1233&bt=1233&cs=0&ds=4&ft=ANlhAGb69DfxxOus~oJChufZlcmvX-32bLJw~arDZmkaY3&mime_type=video_mp4&qs=0&rc=aDQ3aWU8Z2RlNjRpZTk0OkBpam9rbHU5cm06ZjMzNGkzM0AwMC0tLTUzNi4xNTIvLS4wYSM1M2hiMmRrNmNhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797581242&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261218160722FA8B1DE2273AAB35ECDE",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c88ea407373e4409c3749b68b75d10d6/6b2572b4/video/tos/cn/tos-cn-ve-15/oMC8AfVPgL4e0BOAgWIGtxeER7HrAmRqBE8dN7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1233&bt=1233&cs=0&ds=4&ft=CZdgCYlIDyjNQvVQ9wXJNtXhd.watML73-ApQX&mime_type=video_mp4&qs=0&rc=aDQ3aWU8Z2RlNjRpZTk0OkBpam9rbHU5cm06ZjMzNGkzM0AwMC0tLTUzNi4xNTIvLS4wYSM1M2hiMmRrNmNhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797605406&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121822500680D46CE4AA20177808C8",
    "statistics": {
-    "digg_count": 45829,
-    "comment_count": 15282,
-    "collect_count": 3039,
-    "share_count": 531
+    "digg_count": 46267,
+    "comment_count": 15371,
+    "collect_count": 3090,
+    "share_count": 543
    },
    "first_rank_time": 1797235200,
    "rank_hours": 103,
@@ -697,12 +697,12 @@
    "cost": 692689.0,
    "duration": 395.4,
    "playlet_name": "乡路搭车，错把归乡孝客当司机",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a16db44e1c34529a0132f7998dd02d60/6b251579/video/tos/cn/tos-cn-ve-15c000-ce/osv7EMPAdiHJhYYakgatv7EXsxPQAitIWRBBA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1230&bt=1230&cs=0&ds=4&ft=c2YTctGHQPRUGAfuu.6.AYWSYT2pgaDtGIEUkWAq8_45a&mime_type=video_mp4&qs=0&rc=ODtpZ2k5Z2hkZ2c0ZjQ7NUBpajw4a3U5cmk0ZjMzbGkzNUAzNWM0Y2M1X2MxXzQtNjA0YSNrYG5qMmRrYmBhLS1kLTVzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797581246&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121816072653734B332FD8CD451DEE",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/44e558b6b7569fe7aa994914d2280341/6b2573e1/video/tos/cn/tos-cn-ve-15c000-ce/osv7EMPAdiHJhYYakgatv7EXsxPQAitIWRBBA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1230&bt=1230&cs=0&ds=4&ft=CZdgCYlIDyjNQvVQ9wWJNtXhd.watML73-ApQX&mime_type=video_mp4&qs=0&rc=ODtpZ2k5Z2hkZ2c0ZjQ7NUBpajw4a3U5cmk0ZjMzbGkzNUAzNWM0Y2M1X2MxXzQtNjA0YSNrYG5qMmRrYmBhLS1kLTVzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797605414&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261218225014519BE6332BA91551716F",
    "statistics": {
-    "digg_count": 25467,
-    "comment_count": 427,
-    "collect_count": 1955,
-    "share_count": 203
+    "digg_count": 25887,
+    "comment_count": 438,
+    "collect_count": 1975,
+    "share_count": 206
    },
    "first_rank_time": 1797044400,
    "rank_hours": 156,
@@ -879,11 +879,11 @@
    "cost": 284314.0,
    "duration": 131.054,
    "playlet_name": "七零深山打猎逆袭：张阳的故事",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c120b5bd30c2e324f6e89da63ef47c32/6b251470/video/tos/cn/tos-cn-ve-15/oE1YIfEIQAgrCpHfEhFN9WYLE6yIoAAKDBq9gv/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1668&bt=1668&cs=0&ds=4&ft=l1S7lXtWV0xwtcRfjCET~WO5xDck40iX_1GEeUMyeF~4&mime_type=video_mp4&qs=0&rc=Ojg7ZjloZDhmaTc1aGRnaEBpMzdqanE5cjNkZjMzNGkzM0AyMTBeYGA1X18xXmEtNi5hYSMuX2RmMmRrbWNhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797581245&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261218160725DE25D122CC793D323A0F",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4ad995cd166b2013381624a8944e4a7c/6b2572d7/video/tos/cn/tos-cn-ve-15/oE1YIfEIQAgrCpHfEhFN9WYLE6yIoAAKDBq9gv/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1668&bt=1668&cs=0&ds=4&ft=ANlhAGb69DfxxOusneBOMzJ4lczh~-32bLnV7erDZmkaY3&mime_type=video_mp4&qs=0&rc=Ojg7ZjloZDhmaTc1aGRnaEBpMzdqanE5cjNkZjMzNGkzM0AyMTBeYGA1X18xXmEtNi5hYSMuX2RmMmRrbWNhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797605412&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612182250123418E2BCDAE38C3DABDC",
    "statistics": {
-    "digg_count": 11865,
-    "comment_count": 6885,
-    "collect_count": 2945,
+    "digg_count": 11881,
+    "comment_count": 6900,
+    "collect_count": 2939,
     "share_count": 473
    },
    "first_rank_time": 1795546800,
@@ -1191,11 +1191,11 @@
    "cost": 206903.0,
    "duration": 114.15,
    "playlet_name": "蝶碎螳螂梦：挣脱精心编织的牢笼",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/7afb6c38c8386136edc3e56930cc49da/6b25145e/video/tos/cn/tos-cn-ve-15/oAfQsqECHBAF6EOQgIBkncAIUJVgnr6kDA9eEI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1025&bt=1025&cs=0&ds=4&ft=CZdgCYlIDyjNl~VQ9wTHftXhd.xhASXR3-ApQX&mime_type=video_mp4&qs=0&rc=ZTo7PGQ6NWQ1OzY1Z2VlaEBpamRuZm05cmtkZjMzNGkzM0BgXzZgNjQ0XjYxNjIyXy0vYSMwLmdmMmQ0XmNhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797581244&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261218160724C3EA54C001CEB9D15ADC",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/cf82a7678dd70e782224cf51842d3846/6b2572c5/video/tos/cn/tos-cn-ve-15/oAfQsqECHBAF6EOQgIBkncAIUJVgnr6kDA9eEI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1025&bt=1025&cs=0&ds=4&ft=G9XMGJE8fjCd1.~ORcgyWU9GZYzFjrKSmXB6RkaZvzd.ejVhWL6&mime_type=video_mp4&qs=0&rc=ZTo7PGQ6NWQ1OzY1Z2VlaEBpamRuZm05cmtkZjMzNGkzM0BgXzZgNjQ0XjYxNjIyXy0vYSMwLmdmMmQ0XmNhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797605411&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261218225011C6C44F007E35DA662A6B",
    "statistics": {
-    "digg_count": 4566,
+    "digg_count": 4563,
     "comment_count": 73,
-    "collect_count": 2108,
+    "collect_count": 2103,
     "share_count": 318
    },
    "first_rank_time": 1797256800,
