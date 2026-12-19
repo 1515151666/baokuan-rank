@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-19 12:07:48",
+ "fetched_at": "2026-12-19 12:42:56",
  "snapshot_hour": "2026-12-19 12:00",
  "video_rank_info": [
   {
@@ -1269,12 +1269,12 @@
    "cost": 610670.0,
    "duration": 192.773,
    "playlet_name": "四家武馆拆匾，沈家姑娘接下第四场",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/55abaa3886fdb7cd3e4c9391e45bf7ef/6b25d999/video/tos/cn/tos-cn-ve-15/ocQrBCeuEibFixYAPguQI0yY9GoiDAgqAfwIjD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=985&bt=985&cs=0&ds=4&ft=CZdgCYlIDyjNCRVQ9wCIJtXhd.VrUgNR3-ApQX&mime_type=video_mp4&qs=0&rc=Mzo2ZDk6MzVpOmY4O2ZoNkBpM2s4b285cjtqZjMzNGkzM0BhMDYuLzAzNjExNTNiLzQuYSNxLy9gMmRrMGRhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797631657&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261219060736F5F73B8BC1BC95FFB0E9",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b03dd750f3835d0bccb82ab367738a51/6b26363f/video/tos/cn/tos-cn-ve-15/ocQrBCeuEibFixYAPguQI0yY9GoiDAgqAfwIjD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=985&bt=985&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wBSEtXhd.1GAaa03-ApQX&mime_type=video_mp4&qs=0&rc=Mzo2ZDk6MzVpOmY4O2ZoNkBpM2s4b285cjtqZjMzNGkzM0BhMDYuLzAzNjExNTNiLzQuYSNxLy9gMmRrMGRhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797655375&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261219124255E023F8221F70E4D5B978",
    "statistics": {
-    "digg_count": 3143,
-    "comment_count": 30,
-    "collect_count": 899,
-    "share_count": 148
+    "digg_count": 4323,
+    "comment_count": 40,
+    "collect_count": 1188,
+    "share_count": 181
    },
    "first_rank_time": 1797444000,
    "rank_hours": 59,
