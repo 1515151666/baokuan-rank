@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-20 03:07:34",
+ "fetched_at": "2026-12-20 03:39:52",
  "snapshot_hour": "2026-12-20 03:00",
  "video_rank_info": [
   {
@@ -255,12 +255,12 @@
    "cost": 1070746.0,
    "duration": 225.908,
    "playlet_name": "错将明珠作寻常",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6d55c6a83ca81a3125ea29fd8f07da0a/6b26aca1/video/tos/cn/tos-cn-ve-15/okBgXCcJEB9knIigIfezAU2AgnmDFg8MQFAii1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1246&bt=1246&cs=0&ds=4&ft=c2YTctGHQPRUzqfu2rU-Z5jSYREvgaDtGEjfQbAq8_45a&mime_type=video_mp4&qs=0&rc=NTlnaTc0Omc7aWk5OzVlZkBpanZ5bXA5cjdlZjMzNGkzM0A1My40NDAtNi0xY15gYWJhYSMubzEvMmRzNGRhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797685648&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026121921072823382E2CFC1ACAE86596",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ce1240a1876246c444b6406b8d060fd3/6b270894/video/tos/cn/tos-cn-ve-15/okBgXCcJEB9knIigIfezAU2AgnmDFg8MQFAii1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1246&bt=1246&cs=0&ds=4&ft=c2YTctGHQPRUZdfu2rU-Z5jSYj9EgaDtGX89OjAq8_45a&mime_type=video_mp4&qs=0&rc=NTlnaTc0Omc7aWk5OzVlZkBpanZ5bXA5cjdlZjMzNGkzM0A1My40NDAtNi0xY15gYWJhYSMubzEvMmRzNGRhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797709187&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261220033947D8AE420A6C7432ED2B4A",
    "statistics": {
-    "digg_count": 88405,
-    "comment_count": 42686,
-    "collect_count": 12772,
-    "share_count": 865
+    "digg_count": 88498,
+    "comment_count": 42773,
+    "collect_count": 12764,
+    "share_count": 866
    },
    "first_rank_time": 1797332400,
    "rank_hours": 105,
@@ -567,12 +567,12 @@
    "cost": 1841155.0,
    "duration": 122.439,
    "playlet_name": "道士变猪",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f3371d8ce6fbca2a2864e28ee43b96e4/6b26ac3b/video/tos/cn/tos-cn-ve-15/oYEiINefoR1QIMA96VIrcgFDWVjDnhgAAC3uFB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1148&bt=1148&cs=0&ds=4&ft=tQiBtKJqRv.s.hC~pWHghwy35fnobLpIuHWU_4FM0bkJNv7TGW&mime_type=video_mp4&qs=0&rc=ZDhlZmU1NTppZGdlOjkzM0BpanRqN3U5cng7ZjMzNGkzM0AxYGFiXy0yXl4xM2FiMTZhYSNpL3BrMmRrLmVhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797685649&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261219210729C0F1EB8B942E9B3FED1C",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/50ea6598255b2976432bc233d48c551b/6b27082e/video/tos/cn/tos-cn-ve-15/oYEiINefoR1QIMA96VIrcgFDWVjDnhgAAC3uFB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1148&bt=1148&cs=0&ds=4&ft=CZdgCYlIDyjNl~VQ9wi8YtXhd.DxxfQ03-ApQX&mime_type=video_mp4&qs=0&rc=ZDhlZmU1NTppZGdlOjkzM0BpanRqN3U5cng7ZjMzNGkzM0AxYGFiXy0yXl4xM2FiMTZhYSNpL3BrMmRrLmVhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797709188&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261220033948D27FB8AD538E2C0D17E2",
    "statistics": {
-    "digg_count": 34031,
-    "comment_count": 3609,
-    "collect_count": 2080,
-    "share_count": 644
+    "digg_count": 34202,
+    "comment_count": 3630,
+    "collect_count": 2081,
+    "share_count": 651
    },
    "first_rank_time": 1797483600,
    "rank_hours": 63,
@@ -645,11 +645,11 @@
    "cost": 1025761.0,
    "duration": 224.034,
    "playlet_name": "我的小狼崽妹妹",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/41b8a42c09a963ecd0b0769cc2298283/6b26aca3/video/tos/cn/tos-cn-ve-15c000-ce/osCBpyEIQJgWVePfnAF8ApJqQprBjBA2DCe7hy/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=ANlhAGb69DfxgYusneBOMzJ4lcyFV-32bLGqSerDZmkaY3&mime_type=video_mp4&qs=0&rc=O2hkNDxnaGVlZGQ7NjkzOUBpM242bnM5cm94ZjMzbGkzNEAxNl8tLzEuNmMxXjYzNDBeYSNoXnBhMmRjaWNhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1797685651&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612192107311040727AFCF0AB7E80A2",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/eae6f2de35c018c93387f1ae0c3e135e/6b270896/video/tos/cn/tos-cn-ve-15c000-ce/osCBpyEIQJgWVePfnAF8ApJqQprBjBA2DCe7hy/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=c2YTctGHQPRUamfuu.6.AYWSYJ9EgaDtGJNM~HAq8_45a&mime_type=video_mp4&qs=0&rc=O2hkNDxnaGVlZGQ7NjkzOUBpM242bnM5cm94ZjMzbGkzNEAxNl8tLzEuNmMxXjYzNDBeYSNoXnBhMmRjaWNhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797709190&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261220033950A729DB903F0ED6FADC4E",
    "statistics": {
-    "digg_count": 10267,
-    "comment_count": 990,
-    "collect_count": 2296,
+    "digg_count": 10293,
+    "comment_count": 992,
+    "collect_count": 2297,
     "share_count": 416
    },
    "first_rank_time": 1797296400,
@@ -697,11 +697,11 @@
    "cost": 579761.0,
    "duration": 257.417,
    "playlet_name": "我的小狼崽妹妹",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a1b083800c18ecf8129948c77b99ef1c/6b26acc6/video/tos/cn/tos-cn-ve-15/oIGBzhEf8hE1iAA5IhaseCxBgiPACWQztRkQE1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1649&bt=1649&cs=0&ds=4&ft=CZdgCYlIDyjNk6VQ9woYBtXhd.MTQzeR3-ApQX&mime_type=video_mp4&qs=0&rc=aWY7ZWZlOTc8ZTszaTw1M0BpM2s5dnM5cjVnZjMzNGkzM0AwYmIvMGMwXy0xYGEtMDVeYSNqMG5qMmRjLmRhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1797685653&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612192107320CCB97F6EBE9984F6EC2",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/33eefcbaadc4d0fb3742aa2bde7d8b8f/6b2708b9/video/tos/cn/tos-cn-ve-15/oIGBzhEf8hE1iAA5IhaseCxBgiPACWQztRkQE1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1649&bt=1649&cs=0&ds=4&ft=CZdgCYlIDyjNQvVQ9we8YtXhd.Ga6KA73-ApQX&mime_type=video_mp4&qs=0&rc=aWY7ZWZlOTc8ZTszaTw1M0BpM2s5dnM5cjVnZjMzNGkzM0AwYmIvMGMwXy0xYGEtMDVeYSNqMG5qMmRjLmRhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797709192&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261220033952834461312A4B6E7FECA4",
    "statistics": {
     "digg_count": 12100,
-    "comment_count": 6678,
-    "collect_count": 1799,
+    "comment_count": 6682,
+    "collect_count": 1795,
     "share_count": 244
    },
    "first_rank_time": 1797350400,
