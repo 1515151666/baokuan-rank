@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-21 03:07:51",
+ "fetched_at": "2026-12-21 03:10:53",
  "snapshot_hour": "2026-12-21 03:00",
  "video_rank_info": [
   {
@@ -47,12 +47,12 @@
    "cost": 1408000.0,
    "duration": 165.443,
    "playlet_name": "龙凤被风波",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d06b51e4f1560ff4d4f3159bd605bcc0/6b27fdf7/video/tos/cn/tos-cn-ve-15/oMZARfRiXgGeBkVEQq7iAKBCMAkiIlbS1DC78E/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1086&bt=1086&cs=0&ds=4&ft=_.eD_3-NSupcUgiX.zcZUJOEenRtqys3-HFnWJTjkm8BBYb7ndz_4uIWvjTQ&mime_type=video_mp4&qs=0&rc=Ojs1Ozk6NTQ0ZzY0aTczNUBpajY8bnU5cjg1ZjMzNGkzM0BfNl5eNS40Nl4xXzAuYi5eYSM1YmlxMmRjL2VhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797772066&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261220210746F9F871BE2050204EC2FA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/3c2dcf859d17ea57f11d0da3cd12574a/6b28530e/video/tos/cn/tos-cn-ve-15/oMZARfRiXgGeBkVEQq7iAKBCMAkiIlbS1DC78E/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1086&bt=1086&cs=0&ds=4&ft=tQiBtKJqRv.sn1C~pWHghwy35fnobLJ8KWWU_4P0N0bJNv7TGW&mime_type=video_mp4&qs=0&rc=Ojs1Ozk6NTQ0ZzY0aTczNUBpajY8bnU5cjg1ZjMzNGkzM0BfNl5eNS40Nl4xXzAuYi5eYSM1YmlxMmRjL2VhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797793849&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261221031049ED32054B5C8E1BE8E65C",
    "statistics": {
-    "digg_count": 36506,
-    "comment_count": 16018,
-    "collect_count": 4081,
-    "share_count": 817
+    "digg_count": 36585,
+    "comment_count": 16096,
+    "collect_count": 4074,
+    "share_count": 821
    },
    "first_rank_time": 1797415200,
    "rank_hours": 106,
@@ -905,12 +905,12 @@
    "cost": 281445.0,
    "duration": 204.638,
    "playlet_name": "锁不住的她，奔赴西北旷野",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2faa597b5a6b4124bb22f1ff05a77f3f/6b27fe23/video/tos/cn/tos-cn-ve-15/oopAdOD2FjQsIJDwA9diABPARlvQICgfgrXNeE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=700&bt=700&cs=0&ds=4&ft=c2YTctGHQPRUY~fuu.6.AYWSYWosgaDtGBdOAWAq8_45a&mime_type=video_mp4&qs=0&rc=OWU8Njs8aGk8NTw2PGU7OUBpajt4PGw5cnVxZjMzNGkzM0A2YTVjLjE0XjIxLWIvMDYyYSM1Y2poMmQ0YmRhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797772071&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612202107516B4741DDFF1B665AA979",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/10a22f58d610d8ea8a382c985704c75c/6b285338/video/tos/cn/tos-cn-ve-15/oopAdOD2FjQsIJDwA9diABPARlvQICgfgrXNeE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=700&bt=700&cs=0&ds=4&ft=3Saj37T9p~btNLLrk2Nq1lQ8JioRInlw722c6B3YyRMlWCVvDDs9ZmuxNo8ZousZ.&mime_type=video_mp4&qs=0&rc=OWU8Njs8aGk8NTw2PGU7OUBpajt4PGw5cnVxZjMzNGkzM0A2YTVjLjE0XjIxLWIvMDYyYSM1Y2poMmQ0YmRhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1797793852&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122103105209385256B0547A8BE501",
    "statistics": {
-    "digg_count": 5231,
-    "comment_count": 1483,
-    "collect_count": 686,
-    "share_count": 70
+    "digg_count": 5269,
+    "comment_count": 1494,
+    "collect_count": 689,
+    "share_count": 71
    },
    "first_rank_time": 1797649200,
    "rank_hours": 41,
