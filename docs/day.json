@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-21 07:07:30",
+ "fetched_at": "2026-12-21 07:16:29",
  "snapshot_hour": "2026-12-21 07:00",
  "video_rank_info": [
   {
@@ -801,12 +801,12 @@
    "cost": 593028.0,
    "duration": 111.567,
    "playlet_name": "白骨太子妃",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/e32b515c06c8f26da56fa0a8a0a98815/6b283606/video/tos/cn/tos-cn-ve-15/oU3KHLE2MGsIbeDewA4kAHo1QeD79KCIbeIGsg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2059&bt=2059&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSYWJLaaDtGazk8WAq8_45a&mime_type=video_mp4&qs=0&rc=OjtnZjs8NDNnM2Y2aGZmOUBpajR3cGs5cnF1ZjMzNGkzM0AvMWBgXl5iNjYxYy8vYjNhYSNmaTZzMmRjNGFhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797786471&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122101075163FD67EE0B2CE8C6848C",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/dc364c1cf6ec604e26e25a065891fd6f/6b288c6b/video/tos/cn/tos-cn-ve-15/oU3KHLE2MGsIbeDewA4kAHo1QeD79KCIbeIGsg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2059&bt=2059&cs=0&ds=4&ft=bwtybEeZuV~..TO5fA3lL0kI.qKZK~JEU9hMMug30ECh4RQ9H6KM&mime_type=video_mp4&qs=0&rc=OjtnZjs8NDNnM2Y2aGZmOUBpajR3cGs5cnF1ZjMzNGkzM0AvMWBgXl5iNjYxYy8vYjNhYSNmaTZzMmRjNGFhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797808588&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261221071628AA26EA2D3B009B6C84AE",
    "statistics": {
-    "digg_count": 7444,
+    "digg_count": 7458,
     "comment_count": 47,
-    "collect_count": 3462,
-    "share_count": 544
+    "collect_count": 3472,
+    "share_count": 545
    },
    "first_rank_time": 1795521600,
    "rank_hours": 539,
