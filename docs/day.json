@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-22 11:08:10",
+ "fetched_at": "2026-12-22 11:11:17",
  "snapshot_hour": "2026-12-22 11:00",
  "video_rank_info": [
   {
@@ -47,12 +47,12 @@
    "cost": 142100.0,
    "duration": 181.6,
    "playlet_name": "三粒米带火一家店",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/801cd5109cfb4b3c9197bad69fdcee36/6b29c005/video/tos/cn/tos-cn-ve-15/oUQQsUOxEIP4OP5IJIaiAlBTCoirQby9UWSA0/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1233&bt=1233&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYzd2aaDtGRl.THAq8_45a&mime_type=video_mp4&qs=0&rc=N2Y8OzQ8aGk4NjM8Z2Q3OUBpM2g5dGs5cm5tZjMzNGkzM0AvXzEzLl42Xy4xYGAtLzIzYSMxbHMxMmQ0NWZhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1797887264&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261222050744E1C9D02D07E941684795",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/38c268b4a9cef13942d40aec09c10cce/6b2a152f/video/tos/cn/tos-cn-ve-15/oUQQsUOxEIP4OP5IJIaiAlBTCoirQby9UWSA0/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1233&bt=1233&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSY_L3aaDtGgAO09Aq8_45a&mime_type=video_mp4&qs=0&rc=N2Y8OzQ8aGk4NjM8Z2Q3OUBpM2g5dGs5cm5tZjMzNGkzM0AvXzEzLl42Xy4xYGAtLzIzYSMxbHMxMmQ0NWZhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797909066&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612221111069B9B0A08D1C22D10BBB2",
    "statistics": {
-    "digg_count": 16943,
-    "comment_count": 113,
-    "collect_count": 4125,
-    "share_count": 1283
+    "digg_count": 17073,
+    "comment_count": 116,
+    "collect_count": 4139,
+    "share_count": 1289
    },
    "first_rank_time": 1795460400,
    "rank_hours": 577,
@@ -437,11 +437,11 @@
    "cost": 423230.0,
    "duration": 321.467,
    "playlet_name": "街口见春来",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/799d6177449ad84544b7a1c4cb9f79f4/6b29c081/video/tos/cn/tos-cn-ve-15/owwalQverMAEG0QlB9FEgnDhAJA97dYEIJfSCT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=c2YTctGHQPRUZXfu2rU-Z5jSYRd2aaDtGCIeVbAq8_45a&mime_type=video_mp4&qs=0&rc=aDQ8ZmRlZWc4ODVmZmQ8M0BpM3QzaHg5cnJtZjMzNGkzM0BeLTZjMzZjNmExMV8uXzItYSNjZi5mMmRjZ2ZhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1797887248&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122205072888E686D42EC750204740",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/873b6e5c6166cd71a1dba4e58497de64/6b2a15c2/video/tos/cn/tos-cn-ve-15/owwalQverMAEG0QlB9FEgnDhAJA97dYEIJfSCT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1207&bt=1207&cs=0&ds=4&ft=c2YTctGHQPRUFAfuu.6.AYWSY.L3aaDtGryv7.Aq8_45a&mime_type=video_mp4&qs=0&rc=aDQ8ZmRlZWc4ODVmZmQ8M0BpM3QzaHg5cnJtZjMzNGkzM0BeLTZjMzZjNmExMV8uXzItYSNjZi5mMmRjZ2ZhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797909073&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612221111131EAF071DB5D369418C20",
    "statistics": {
-    "digg_count": 4853,
+    "digg_count": 4863,
     "comment_count": 39,
-    "collect_count": 1645,
+    "collect_count": 1648,
     "share_count": 393
    },
    "first_rank_time": 1797638400,
@@ -515,12 +515,12 @@
    "cost": 370858.0,
    "duration": 284.397,
    "playlet_name": "白骨太子妃",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6622b530d31d06ee0fc3e40ea8b59533/6b29c06b/video/tos/cn/tos-cn-ve-15/oYamPQCDrBsxbyeFEyY8qAInAAEkfI7gB9E4cP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1451&bt=1451&cs=0&ds=4&ft=tQiBtKJqRv.sb5C~pWHghwy35fnobLiARWWU_4g0PIDJNv7TGW&mime_type=video_mp4&qs=0&rc=MzMzaWg2aWc5Njw4NztmOkBpM3U8cnI5cjZ2ZjMzNGkzM0BjMGEwNS42XmExYTQuLjA1YSNhcDFtMmRzZ2VhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1797887263&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122205074302012A35088F48FBAA58",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f5eaca01b08661336bfd1d31db755b9b/6b2a159e/video/tos/cn/tos-cn-ve-15/oYamPQCDrBsxbyeFEyY8qAInAAEkfI7gB9E4cP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1451&bt=1451&cs=0&ds=4&ft=c2YTctGHQPRUZXfu2rU-Z5jSYpL3aaDtGR~J~bAq8_45a&mime_type=video_mp4&qs=0&rc=MzMzaWg2aWc5Njw4NztmOkBpM3U8cnI5cjZ2ZjMzNGkzM0BjMGEwNS42XmExYTQuLjA1YSNhcDFtMmRzZ2VhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797909074&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122211111481622C977247C30022B5",
    "statistics": {
-    "digg_count": 8683,
-    "comment_count": 70,
-    "collect_count": 3290,
-    "share_count": 400
+    "digg_count": 8903,
+    "comment_count": 71,
+    "collect_count": 3356,
+    "share_count": 415
    },
    "first_rank_time": 1797840000,
    "rank_hours": 20,
@@ -853,12 +853,12 @@
    "cost": 149208.0,
    "duration": 168.81,
    "playlet_name": "少帅，夫人跑路后惊艳上海滩",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b19d49cdca400f196b3b10fab96a0f5a/6b29bffa/video/tos/cn/tos-cn-ve-15/oMCQBBayQIApxiiQOiY2QcOIxPkcPAPDAw7yE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1371&bt=1371&cs=0&ds=4&ft=tQiBtKJqRv.sHOC~pWHghwy35fnobLaARWWU_4ZQB169Nv7TGW&mime_type=video_mp4&qs=0&rc=aWc5NWQ3aTtnPDw1ODg6NUBpM3ByeGs5cjx3ZjMzNGkzM0AyYWBfYmBiNWIxMGMtMDBfYSNlcW0uMmQ0ZWVhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1797887266&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261222050746403D376AB7BF362C6DB9",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a100d30b590250a2a15306cb50186943/6b2a152b/video/tos/cn/tos-cn-ve-15/oMCQBBayQIApxiiQOiY2QcOIxPkcPAPDAw7yE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1371&bt=1371&cs=0&ds=4&ft=ANlhAGb69Dfxi.us~oJChufZlcyKI332bL~rB-HiZmkaY3&mime_type=video_mp4&qs=0&rc=aWc5NWQ3aTtnPDw1ODg6NUBpM3ByeGs5cjx3ZjMzNGkzM0AyYWBfYmBiNWIxMGMtMDBfYSNlcW0uMmQ0ZWVhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797909075&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612221111155AD4619A6D7F99459425",
    "statistics": {
-    "digg_count": 4693,
+    "digg_count": 4774,
     "comment_count": 26,
-    "collect_count": 1791,
-    "share_count": 150
+    "collect_count": 1828,
+    "share_count": 156
    },
    "first_rank_time": 1797840000,
    "rank_hours": 20,
