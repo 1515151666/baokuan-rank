@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-26 03:07:28",
+ "fetched_at": "2026-12-26 03:40:27",
  "snapshot_hour": "2026-12-26 03:00",
  "video_rank_info": [
   {
@@ -13,7 +13,7 @@
    "task_name": "碧海端原生AI真人《归来时繁花依旧》JG",
    "video_title": "",
    "author_name": "周海燕",
-   "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_okCEABDYFAgWj4OxA9twAELAmzeEIeAfwou5yE.jpeg?from=3782654143",
+   "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_okCEABDYFAgWj4OxA9twAELAmzeEIeAfwou5yE.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt5c3d2ac2e52e44bf64a1703ccf696df9~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113200533&x-signature=C1dW1OVJBU72DCcYOElqQoABjLI%3D",
    "cover": "https://p5-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogRJxuGpLaulVbWfR7gUAD2BzCfAQOCegWmR1I~tplv-noop.image?dy_q=1798063666&l=2026122406074669CE785EA048F8729D59&x-expires=1798067520&x-signature=7uUemC7aPy4KgbCxurCigtKeIP8%3D",
    "comprehensive_index": 100.0,
@@ -34,6 +34,32 @@
   },
   {
    "rank": 2,
+   "item_id": "7722630817285669258",
+   "task_id": "7720522682714341403",
+   "task_name": " 快创端原生AI真人《接手巷口旧院，巧解景区停车难题》",
+   "video_title": "#此刻的生活 #云初令 #新剧来袭",
+   "author_name": "小幸运",
+   "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oIWAzAthbgjFyqYD0ICAeXAlA2EUfIAAzKAJIZ.jpeg?from=3782654143",
+   "task_icon": "https://p26-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/91d44853ec374dbdabe0863998b4630d~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2112771202&x-signature=lo1S56zoSEToCFL%2BxvGOw1phKEE%3D",
+   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4aAAxykxiBki9TENLsT1Q4lPGSIAviIITAEP~tplv-noop.image?dy_q=1798088862&dy_va_biz_cert=&l=202612241307420B4E4EB62133F4A724F0&x-expires=1798092902&x-signature=BIi8ljlbn2zQttONiKEpTzDLWD8%3D",
+   "comprehensive_index": 99.47090460482514,
+   "play": 0,
+   "cost": 0,
+   "duration": 440.878,
+   "playlet_name": "接手巷口旧院，巧解景区停车难题",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1bad878072060d276c3072326560e29b/6b2ef290/video/tos/cn/tos-cn-ve-15/o8viaQAIBii1Axos7lPIEGq1QTAdgELAn4yTo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1111&bt=1111&cs=0&ds=4&ft=c2YTctGHQPRUM~fu2rU-Z5jSY2zS4aDtGsiuhbAq8_45a&mime_type=video_mp4&qs=0&rc=OmlpOzc2Zjo4NDc2Mzc2ZEBpajNucnI5cjc3ZjMzNGkzM0A1NTMtYi1jNV4xNC80YzU1YSNmYGo2MmRramphLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1798227624&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261226034024F1166280656105FB200E",
+   "statistics": {
+    "digg_count": 40655,
+    "comment_count": 138,
+    "collect_count": 6895,
+    "share_count": 559
+   },
+   "first_rank_time": 1798088400,
+   "rank_hours": 39,
+   "create_time": 1798066384
+  },
+  {
+   "rank": 3,
    "item_id": "7722385421061082403",
    "task_id": "7712415757543964698",
    "task_name": "顶好端原生AI真人《少帅，夫人跑路后惊艳上海滩》短剧推广",
@@ -42,7 +68,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_fe5ae988a8c548808a06d30e50a9ab66.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/d697b0f0d2de42478c57e691c9d1c45e~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2111046713&x-signature=gsyO6LhFRCS2lL6U6NATGGVEdiE%3D",
    "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIjVGehDBIUaQP2e3HWALCGWQe7tAJDGRBE5JL~tplv-noop.image?dy_q=1798119390&l=20261224213630230304EF4C920D3633E9&x-expires=1798123170&x-signature=b18ZmgyNiBlP0Jz7knWEC9u50rs%3D",
-   "comprehensive_index": 98.99001037219399,
+   "comprehensive_index": 98.93713965532719,
    "play": 0,
    "cost": 0,
    "duration": 180.6,
@@ -59,7 +85,7 @@
    "create_time": 1798009161
   },
   {
-   "rank": 3,
+   "rank": 4,
    "item_id": "7722508832777194806",
    "task_id": "7722029138518753307",
    "task_name": "【蜜糖】端原生AI真人《十天死局：我用金针救少帅》",
@@ -68,7 +94,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_oQBVCEiIDeVxBCHIgEfGAKAACFytAoAA0x798U.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1882100455376004/xtsubm_icon_1882100455376004_1797924827587.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113285142&x-signature=nb2bamQCL9FJGwx3Szo2c7%2F9mXo%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oc8gLu3yAdwA9rNr9wZBAey0IEIhIDFrH04KfD~tplv-noop.image?dy_q=1798081679&l=202612241107597D51E82BE975AD974FC4&x-expires=1798085506&x-signature=HbzUoEfNv3Df3FFlLvWPdEB5Yq0%3D",
-   "comprehensive_index": 98.51754628256731,
+   "comprehensive_index": 98.51663531785003,
    "play": 0,
    "cost": 0,
    "duration": 227.44,
@@ -85,7 +111,7 @@
    "create_time": 1798037813
   },
   {
-   "rank": 4,
+   "rank": 5,
    "item_id": "7722893020265303322",
    "task_id": "7721591125098266687",
    "task_name": "碧海端原生AI真人《功臣受辱，另起炉灶》JG",
@@ -94,7 +120,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oEn7UVkgILozALeGfAGIAABNXjAuEkGvBQSe7Y.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt9eb485448de9bc5a2acb051906faafdb~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113183134&x-signature=5b2%2FaqinPHgWWXEgmXkaOs1FuPA%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMItICBU7O6WA6GWfLIGeCkeFP1BhIPAGhnhCG~tplv-noop.image?dy_q=1798200620&l=202612252010205B25699C81E9F6109938&x-expires=1798204418&x-signature=Dp7tuxEJktD9OCOe9V6FakBoIs4%3D",
-   "comprehensive_index": 97.53135343885367,
+   "comprehensive_index": 97.43189058276714,
    "play": 0,
    "cost": 0,
    "duration": 198.206,
@@ -111,7 +137,7 @@
    "create_time": 1798126666
   },
   {
-   "rank": 5,
+   "rank": 6,
    "item_id": "7723021153733104058",
    "task_id": "7721291405956153354",
    "task_name": "【蜜糖】端原生AI真人《当虚假偏爱反噬，我重启人生》",
@@ -120,7 +146,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oM37mfEDLADHO8O3BeNzUMgEDfA6FJArMFAVFI.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1882100455376004/xtsubm_icon_1882100455376004_1797753266831.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113113339&x-signature=KuC6rjEdKbQiE4J80oHsUFnvCSw%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oc69fADLfrIEtF9br9SO5AnAwEXtBWxI4joaEp~tplv-noop.image?dy_q=1798214892&l=20261226000812277A2D18D1A8C842C49B&x-expires=1798218613&x-signature=yCqK9U4nb7LxRwT4cEYpL%2BsCxJE%3D",
-   "comprehensive_index": 97.03404862680927,
+   "comprehensive_index": 96.94954008091199,
    "play": 0,
    "cost": 0,
    "duration": 121.234,
@@ -137,7 +163,7 @@
    "create_time": 1798157072
   },
   {
-   "rank": 6,
+   "rank": 7,
    "item_id": "7723078331936348096",
    "task_id": "7721589019617968138",
    "task_name": "碧海端原生AI真人《热风袭院，刺墙守我宅基地》JG",
@@ -146,7 +172,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_og9CPiAsAoVfB9Ra6qBnAODHdAEAIAvjBexyig.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xte16a43ebc2b29be3705647aa0979cf88~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113182623&x-signature=k%2FAG%2BBtfVszZS%2FghFQ5U7PjH848%3D",
    "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/o8S6Bf9cBAg1insAKti4vKEtlBDIzrrg0RegFA~tplv-noop.image?dy_q=1798193415&l=202612251810143AB05FED1799DF9B9CF0&x-expires=1798197151&x-signature=vf8C%2BJEzjSwTanMGy34G8A%2BPgTA%3D",
-   "comprehensive_index": 96.4284810009266,
+   "comprehensive_index": 96.35100306789215,
    "play": 0,
    "cost": 0,
    "duration": 136.734,
@@ -163,7 +189,7 @@
    "create_time": 1798170595
   },
   {
-   "rank": 7,
+   "rank": 8,
    "item_id": "7722392544130223394",
    "task_id": "7721285277062955049",
    "task_name": "【蜜糖】端原生AI真人《全职妻子的秘密收入》",
@@ -172,7 +198,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_633bdbfbf80e4b4f8a2c197a8f6f6d0b.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1882100455376004/xtsubm_icon_1882100455376004_1797751618920.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113111942&x-signature=BAfFtYeOcNomYyKx4zK73UeAUZU%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o8oIv4j6ADcKDNMrv4FIgJIE9AfGFNEfAoBrd3~tplv-noop.image?dy_q=1798031274&l=202612232107542FF589DE9DABCE488178&x-expires=1798035010&x-signature=6cjX12du8THfx%2FHWMqvFaCiRd2M%3D",
-   "comprehensive_index": 96.3000054193439,
+   "comprehensive_index": 96.2834261064646,
    "play": 0,
    "cost": 0,
    "duration": 136.852,
@@ -189,7 +215,7 @@
    "create_time": 1798010746
   },
   {
-   "rank": 8,
+   "rank": 9,
    "item_id": "7722895872954043689",
    "task_id": "7712415598697316402",
    "task_name": "顶好端原生AI真人《少帅，夫人跑路后惊艳上海滩》短剧推广",
@@ -198,7 +224,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_379fada087da4bdfc2ec9c0ae7388d04.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/d697b0f0d2de42478c57e691c9d1c45e~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2111046713&x-signature=gsyO6LhFRCS2lL6U6NATGGVEdiE%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oogt9Tk8rIDSAhAxPBLF04zEIeDBmCA1KgfmON~tplv-noop.image?dy_q=1798153678&l=202612250707586CD0459B7FD3087BA5A9&x-expires=1798157499&x-signature=o8Qyg4PrpHNfoEJqsRAZOl5%2F%2Bgs%3D",
-   "comprehensive_index": 95.42152711924858,
+   "comprehensive_index": 95.58956788616203,
    "play": 0,
    "cost": 0,
    "duration": 221.937,
@@ -215,7 +241,7 @@
    "create_time": 1798127880
   },
   {
-   "rank": 9,
+   "rank": 10,
    "item_id": "7722663328737449827",
    "task_id": "7720896937486483465",
    "task_name": "碧海端原生AI真人《守住妈妈的养老钱》JG",
@@ -224,7 +250,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_osWUQA1VjAlhJePAQ2GjG7NE8eO8Q8WABeYgIM.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt8704fd200dc866db2cbe4afd18723697~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113021512&x-signature=eLICz%2FCjFZr3JFFmkp4ZvjXGEfg%3D",
    "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/ooU5iTasiBlKvQsCIPAB3jaBxAIFvMUtmEWoy~tplv-noop.image?dy_q=1798186062&l=202612251607425A32E18ABB1ADDE7BD67&x-expires=1798189962&x-signature=AXYDdcVIL278bDn%2FovyWyrCklEs%3D",
-   "comprehensive_index": 94.34835218497838,
+   "comprehensive_index": 94.29277027960968,
    "play": 0,
    "cost": 0,
    "duration": 300.7,
@@ -241,7 +267,7 @@
    "create_time": 1798073821
   },
   {
-   "rank": 10,
+   "rank": 11,
    "item_id": "7723193539638594857",
    "task_id": "7722755440971153418",
    "task_name": "碧海端原生AI真人《新娘未进门，婚房先搬家》JG",
@@ -250,7 +276,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oYAMA6APAqwwKEWZApIPaEiABQAU2rNqiZvBi.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtbe28e189b296b751a21c5a2f51e485df~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113454190&x-signature=TheFin7EN109VcaIEeveL42TEs4%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oAAYWyB8IiZism3AyS1AuB0BlIVrDQJfgAqige~tplv-noop.image?dy_q=1798214891&l=202612260008112BB1EF01D0D004464BAF&x-expires=1798218706&x-signature=UrL1lWq1a6OW%2FmJERUL52SGaDkA%3D",
-   "comprehensive_index": 93.31353760065458,
+   "comprehensive_index": 93.24306151779206,
    "play": 0,
    "cost": 0,
    "duration": 215.087,
@@ -267,7 +293,7 @@
    "create_time": 1798197762
   },
   {
-   "rank": 11,
+   "rank": 12,
    "item_id": "7723121179287899434",
    "task_id": "7722739757259816970",
    "task_name": "【端原生】泰北AIGC首发仿真人漫剧《入画不归人》",
@@ -276,7 +302,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_7d95753e75c5e06153e536b632a28222.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/c52e63d852d1422dae2b1cb59997ede3~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113450476&x-signature=cfKTudiuEM%2FESK6ikO6Q03iI1PQ%3D",
    "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIWxC1AIfABRBVBiAT3uN3IgLieCwlgduDiIAh~tplv-noop.image?dy_q=1798204233&l=202612252110334ACE744BB593E5C48FE8&x-expires=1798207951&x-signature=0T0Mc9JqsvXdjdjBvgg9LDohXU4%3D",
-   "comprehensive_index": 92.74139294584131,
+   "comprehensive_index": 92.66731921008608,
    "play": 0,
    "cost": 0,
    "duration": 118.1,
@@ -293,7 +319,7 @@
    "create_time": 1798180378
   },
   {
-   "rank": 12,
+   "rank": 13,
    "item_id": "7723193917847440666",
    "task_id": "7722755440971153418",
    "task_name": "碧海端原生AI真人《新娘未进门，婚房先搬家》JG",
@@ -302,7 +328,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oYAMA6APAqwwKEWZApIPaEiABQAU2rNqiZvBi.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtbe28e189b296b751a21c5a2f51e485df~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113454190&x-signature=TheFin7EN109VcaIEeveL42TEs4%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQq9nLEBGcuzQcNeA7vTldgQDfAsFADg2BqrkQ~tplv-noop.image?dy_q=1798214895&l=20261226000815C23822992CDECA3B9742&x-expires=1798218700&x-signature=qXjDk8PYdwSWDem8gmm6vbUMbRo%3D",
-   "comprehensive_index": 92.72916096503457,
+   "comprehensive_index": 92.62912411174696,
    "play": 0,
    "cost": 0,
    "duration": 205.845,
@@ -319,7 +345,7 @@
    "create_time": 1798197464
   },
   {
-   "rank": 13,
+   "rank": 14,
    "item_id": "7722837864714751241",
    "task_id": "7722443098905182262",
    "task_name": "快创端原生AI真人《将门弓起，护我掌上明珠》",
@@ -328,7 +354,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_2e786000521e21cb9d525.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/5be69026998944a0a21e71578c9fcc8b~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113381438&x-signature=%2FZpgvg7mBGupmYSMBMs1J%2FA6l44%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooAFaFA3eWjBDEzw7fCCgvB3AGEyBBNQEWegQ0~tplv-noop.image?dy_q=1798135650&l=202612250207306802B93630FDD8208FAB&x-expires=1798139440&x-signature=mLwYOO1L6A9XUfOj%2FWr386muICk%3D",
-   "comprehensive_index": 92.52115466975494,
+   "comprehensive_index": 92.4580295119574,
    "play": 0,
    "cost": 0,
    "duration": 190.219,
@@ -345,7 +371,7 @@
    "create_time": 1798114413
   },
   {
-   "rank": 14,
+   "rank": 15,
    "item_id": "7723211046677007714",
    "task_id": "7723117945937281051",
    "task_name": "碧海端原生AI真人《离职后的风波》JG",
@@ -354,7 +380,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_o8AAFPPKDsjy3IIxAAEAiRAzZAGPabxbQBO7i.jpeg?from=3782654143",
    "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtb79cca937d859aaaee8d009f69a1b99b~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113538569&x-signature=W26zfZgLRi4GMv38dXgcv87vx4M%3D",
    "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMD5cwfsCvZlrFOAbs1BAlNwELQAtA0g96pr4f~tplv-noop.image?dy_q=1798222056&l=20261226020736F7FEBDE3A8A6A1E74662&x-expires=1798225849&x-signature=nOMflkxEAbBjmbMNin6syNvlNvs%3D",
-   "comprehensive_index": 92.4266637378438,
+   "comprehensive_index": 92.31456017107416,
    "play": 0,
    "cost": 0,
    "duration": 193.539,
@@ -371,7 +397,7 @@
    "create_time": 1798201733
   },
   {
-   "rank": 15,
+   "rank": 16,
    "item_id": "7723042262183239002",
    "task_id": "7722739757259816970",
    "task_name": "【端原生】泰北AIGC首发仿真人漫剧《入画不归人》",
@@ -380,7 +406,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_775de738cc4ddc33fa99b055729c7061.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/c52e63d852d1422dae2b1cb59997ede3~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113450476&x-signature=cfKTudiuEM%2FESK6ikO6Q03iI1PQ%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4rqCObJhBbQcAF9vA6QKB8F1LAhgRfBfFhDEg~tplv-noop.image?dy_q=1798200622&l=20261225201022DBFCC06E02DCBEB3D224&x-expires=1798204367&x-signature=WqLqwyTUMvq1vRdyeKSfSohfL9U%3D",
-   "comprehensive_index": 92.36969270080385,
+   "comprehensive_index": 92.30174742046151,
    "play": 0,
    "cost": 0,
    "duration": 145.613,
@@ -397,7 +423,33 @@
    "create_time": 1798167600
   },
   {
-   "rank": 16,
+   "rank": 17,
+   "item_id": "7722460123247021338",
+   "task_id": "7722314878291820595",
+   "task_name": "顶好端原生AI真人《一碗燕窝祖母焕发新生》短剧推广",
+   "video_title": "#新剧来袭 #短剧推荐",
+   "author_name": "秋风",
+   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_4df5bfa99b194c0598c5928e8741d50d.jpeg?from=3782654143",
+   "task_icon": "https://p9-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/24dcea9a92054144ac4c5cc0d08fce3f~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113351597&x-signature=du%2BAbKZGwExdu6g%2BDgiUkhgk640%3D",
+   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEElINWf7DPIlHA9ZsKrpCFA4QxDp0gAAFfdrB~tplv-noop.image?dy_q=1798146453&l=202612250507332BFC6C9AAC84A531F41C&x-expires=1798150226&x-signature=ZBPdeUKprgRw3zlIpphR%2B3mw0lg%3D",
+   "comprehensive_index": 92.08314882802675,
+   "play": 0,
+   "cost": 0,
+   "duration": 173.374,
+   "playlet_name": "一碗燕窝祖母焕发新生",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/dc420116016db70faff1c3f8af1fb055/6b2ef187/video/tos/cn/tos-cn-ve-15/o0w7eVQBU3mtyXafBmAz9qAQM8AYXBgfUCtW2I/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1316&bt=1316&cs=0&ds=4&ft=tQiBtKJqRv.sslC~pWHghwy35fnobL9qbTWU_48Zx~I2Nv7TGW&mime_type=video_mp4&qs=0&rc=ZTg5aGYzNDRnOGg1NmU0O0BpM2ludHk5cjl1ZjMzNGkzM0AwX2I1MDU0X18xYV5eNmNiYSNwXmBoMmRjLWlhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798227626&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122603402635BF8CF0B26F40404541",
+   "statistics": {
+    "digg_count": 7156,
+    "comment_count": 26,
+    "collect_count": 2889,
+    "share_count": 306
+   },
+   "first_rank_time": 1798146000,
+   "rank_hours": 23,
+   "create_time": 1798026569
+  },
+  {
+   "rank": 18,
    "item_id": "7723133306543426879",
    "task_id": "7722739757259816970",
    "task_name": "【端原生】泰北AIGC首发仿真人漫剧《入画不归人》",
@@ -406,7 +458,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_88563086dd4bd8707a2a6a8feebf717f.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/c52e63d852d1422dae2b1cb59997ede3~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113450476&x-signature=cfKTudiuEM%2FESK6ikO6Q03iI1PQ%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMJugSgIiUBAlN6iwaBd01FoxaLAeAC0I3NWf5~tplv-noop.image?dy_q=1798214893&dy_va_biz_cert=&l=2026122600081378B82572CE0C67DD1CB1&x-expires=1798218668&x-signature=PJp5yioZIMESAvjfD%2B4YRb98vsI%3D",
-   "comprehensive_index": 91.05209312654799,
+   "comprehensive_index": 90.97499819469319,
    "play": 0,
    "cost": 0,
    "duration": 175.335,
@@ -423,7 +475,7 @@
    "create_time": 1798183270
   },
   {
-   "rank": 17,
+   "rank": 19,
    "item_id": "7722837126933723603",
    "task_id": "7721641395794133011",
    "task_name": "碧海端原生AI真人《何家的席，苏家的账》JG",
@@ -432,7 +484,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_o0Aql2EgCoAisiKQB0eO4rfZAFBsACAIyAuzoZ.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt581ad9ab8477ae969e309ca9975f151e~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113194780&x-signature=Wlbb%2F4RazjvaomhTQRahYn6%2F2%2BM%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osIDrLBeqOEQABxUWTSAvicAEsD3tEbEogfF9B~tplv-noop.image?dy_q=1798193416&l=202612251810169D475BADDF550EF370B3&x-expires=1798197190&x-signature=suchnP%2FRI6GJxa6aDspvfsnMZRA%3D",
-   "comprehensive_index": 90.90736953268429,
+   "comprehensive_index": 90.81366512879993,
    "play": 0,
    "cost": 0,
    "duration": 174.615,
@@ -449,16 +501,16 @@
    "create_time": 1798114283
   },
   {
-   "rank": 18,
+   "rank": 20,
    "item_id": "7723209178885410082",
    "task_id": "7723133178052509706",
    "task_name": "碧海端原生AI真人《善良有尺忍让有度》",
    "video_title": "#善良有尺忍让有度",
    "author_name": "小叶说影视",
-   "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_okAbF8m3AZo9rnC6IjWAaBAfD9DA0k4CgACQEe.jpeg?from=3782654143",
+   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_okAbF8m3AZo9rnC6IjWAaBAfD9DA0k4CgACQEe.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt79e534e88c7d24f5c127f51794407185~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113542089&x-signature=9QG3xGXH1WPOidmbK1mzObdzpic%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/okYyIDiB4OfA0y5CW1yuAkLIdliyKeAl63Bo2g~tplv-noop.image?dy_q=1798225647&l=202612260307273DFF09F616280B615735&x-expires=1798229636&x-signature=03%2FPPiBEPYBYeoKakThdRHkLidg%3D",
-   "comprehensive_index": 90.71720964671506,
+   "comprehensive_index": 90.61799835723194,
    "play": 0,
    "cost": 0,
    "duration": 389.888,
@@ -475,7 +527,7 @@
    "create_time": 1798201017
   },
   {
-   "rank": 19,
+   "rank": 21,
    "item_id": "7722825188806544649",
    "task_id": "7722054252034080795",
    "task_name": "顶好端原生AI真人《十天死局：我用金针救少帅》短剧推广",
@@ -484,7 +536,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_aaf09532768c486b9eb16898a358fe72.jpeg?from=3782654143",
    "task_icon": "https://p26-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/13de2a42bf754bee9bd37ef78b819f82~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113290868&x-signature=na7IG%2Fkei6WqhsAo6MjNifv4rOM%3D",
    "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0Q9wDrAP2bVzyuZDAQcKLF52VFBFgfqEfA0rG~tplv-noop.image?dy_q=1798160849&l=2026122509072900414D51D868728DA551&x-expires=1798164682&x-signature=njRdwqaO%2BmKeJjgFglq9DtZqnGQ%3D",
-   "comprehensive_index": 90.6897184849754,
+   "comprehensive_index": 90.59905396599112,
    "play": 0,
    "cost": 0,
    "duration": 233.222,
@@ -501,7 +553,7 @@
    "create_time": 1798111531
   },
   {
-   "rank": 20,
+   "rank": 22,
    "item_id": "7723143214420786873",
    "task_id": "7723067723324243987",
    "task_name": "碧海端原生AI真人《丈夫吃了半年剩饭后》JG",
@@ -510,7 +562,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_23466fcc986fe76b5101b29ebd26ff2f.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt2315bf27598de858146fbd39154d664a~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113526899&x-signature=U2X6IIPaP6ekxDFMgoVK%2B8Jhac0%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/osMvud8tDeDDWXfBO9jDAbOcQXgJHQ1g7Q4ez8~tplv-noop.image?dy_q=1798207644&l=2026122522072444493D6BD4AB08C5D7C6&x-expires=1798211389&x-signature=xMSlRR%2BmlBeTTGXQaxKIL6BUPcE%3D",
-   "comprehensive_index": 90.67999284021862,
+   "comprehensive_index": 90.57295366799283,
    "play": 0,
    "cost": 0,
    "duration": 145.52,
@@ -527,7 +579,7 @@
    "create_time": 1798186308
   },
   {
-   "rank": 21,
+   "rank": 23,
    "item_id": "7722371540519505202",
    "task_id": "7710537882977255478",
    "task_name": "【蜜糖】端原生AI真人《凌晨两点，我请全家看喜事》",
@@ -536,7 +588,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_okPACiNIAwANi2NnRaPTCaIzZ4AoETAgKBZ3L.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1877018475194058/xtsubm_icon_1877018475194058_1795249281659.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2110609524&x-signature=eALWSwQerzzj%2Fo5j4Jp9ikQmT3Q%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEmE2BeI7AV7WxcESQC87eAzGBQWLcBeG8YrXr~tplv-noop.image?dy_q=1798055547&l=20261224035227973C25A6E93E027E923E&x-expires=1798059288&x-signature=UPvv5JFlMhdq%2F5MmE1KcQ3ErIuI%3D",
-   "comprehensive_index": 90.55984401130229,
+   "comprehensive_index": 90.54652086837568,
    "play": 0,
    "cost": 0,
    "duration": 141.271,
@@ -553,33 +605,7 @@
    "create_time": 1798005935
   },
   {
-   "rank": 22,
-   "item_id": "7723120873208630571",
-   "task_id": "7722743641152765978",
-   "task_name": "碧海端原生AI真人《人心叵测：旧情再难重圆》JG",
-   "video_title": "#新聊斋 #新剧来袭",
-   "author_name": "旧梦如风33",
-   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_okyAAgzIPNgpCE7iAwZ5jIAQgPiBA1AmsaDaY.jpeg?from=3782654143",
-   "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt5a432979eeab14f0bc715f5c76ed4e01~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113451438&x-signature=g7T0iGE3THSwkZfZxr8DdFzoXvY%3D",
-   "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/owAjoPyixJBKIu4cPaBBQhvbCVAuiIT4jAIPA~tplv-noop.image?dy_q=1798197029&l=2026122519102942A284460D0E4E090D94&x-expires=1798200867&x-signature=i62fczYRDPtu6NccruITZycQvyQ%3D",
-   "comprehensive_index": 90.5069644463044,
-   "play": 0,
-   "cost": 0,
-   "duration": 238.5,
-   "playlet_name": "人心叵测：旧情再难重圆",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/487c8d41020fbb37f573ed42e2671d96/6b2eea09/video/tos/cn/tos-cn-ve-15/owAbjgmTCIxAiPEPJZo4yaIiuQ4XBAyPKuQvX/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=871&bt=871&cs=0&ds=3&ft=l1S7lXtWV0xwlCRfjCEd~XO5EHFF40iXrbJKhlMyeF~4&mime_type=video_mp4&qs=0&rc=aDk6NDM4PDVoO2U7OTczM0BpMztodXI5cmQzZjMzNGkzM0BhLWA0X2MuX2MxYl4vMi8yYSMtc2c0MmQ0ZmthLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798225643&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026122603072398E7183460B834537446",
-   "statistics": {
-    "digg_count": 11058,
-    "comment_count": 58,
-    "collect_count": 3790,
-    "share_count": 205
-   },
-   "first_rank_time": 1798196400,
-   "rank_hours": 9,
-   "create_time": 1798180518
-  },
-  {
-   "rank": 23,
+   "rank": 24,
    "item_id": "7721723446295661878",
    "task_id": "7720483734302031898",
    "task_name": "【点众】原生任务《海棠落尽不归秋》女频TF",
@@ -588,7 +614,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_379fada087da4bdfc2ec9c0ae7388d04.jpeg?from=3782654143",
    "task_icon": "https://p26-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/d901a40e918c4c7d88dd6b089f41d05e~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2112925202&x-signature=U36j3XlWagNUfGANF8GX%2BT49J3Q%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYfjp1WAAABElGg78uDeDrIWKI9F2E9MRFpA4m~tplv-noop.image?dy_q=1797944864&dy_va_biz_cert=&l=2026122221074418461343161B151BCAB8&x-expires=1797948676&x-signature=o6CBasIVY%2Bm%2BBmbQoyCNfswtJBE%3D",
-   "comprehensive_index": 90.39970652440383,
+   "comprehensive_index": 90.49786844305117,
    "play": 0,
    "cost": 0,
    "duration": 212.905,
@@ -605,7 +631,33 @@
    "create_time": 1797854963
   },
   {
-   "rank": 24,
+   "rank": 25,
+   "item_id": "7723120873208630571",
+   "task_id": "7722743641152765978",
+   "task_name": "碧海端原生AI真人《人心叵测：旧情再难重圆》JG",
+   "video_title": "#新聊斋 #新剧来袭",
+   "author_name": "旧梦如风33",
+   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_okyAAgzIPNgpCE7iAwZ5jIAQgPiBA1AmsaDaY.jpeg?from=3782654143",
+   "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt5a432979eeab14f0bc715f5c76ed4e01~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113451438&x-signature=g7T0iGE3THSwkZfZxr8DdFzoXvY%3D",
+   "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/owAjoPyixJBKIu4cPaBBQhvbCVAuiIT4jAIPA~tplv-noop.image?dy_q=1798197029&l=2026122519102942A284460D0E4E090D94&x-expires=1798200867&x-signature=i62fczYRDPtu6NccruITZycQvyQ%3D",
+   "comprehensive_index": 90.42506152323064,
+   "play": 0,
+   "cost": 0,
+   "duration": 238.5,
+   "playlet_name": "人心叵测：旧情再难重圆",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/487c8d41020fbb37f573ed42e2671d96/6b2eea09/video/tos/cn/tos-cn-ve-15/owAbjgmTCIxAiPEPJZo4yaIiuQ4XBAyPKuQvX/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=871&bt=871&cs=0&ds=3&ft=l1S7lXtWV0xwlCRfjCEd~XO5EHFF40iXrbJKhlMyeF~4&mime_type=video_mp4&qs=0&rc=aDk6NDM4PDVoO2U7OTczM0BpMztodXI5cmQzZjMzNGkzM0BhLWA0X2MuX2MxYl4vMi8yYSMtc2c0MmQ0ZmthLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798225643&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026122603072398E7183460B834537446",
+   "statistics": {
+    "digg_count": 11058,
+    "comment_count": 58,
+    "collect_count": 3790,
+    "share_count": 205
+   },
+   "first_rank_time": 1798196400,
+   "rank_hours": 9,
+   "create_time": 1798180518
+  },
+  {
+   "rank": 26,
    "item_id": "7722878273235944805",
    "task_id": "7722755440971153418",
    "task_name": "碧海端原生AI真人《新娘未进门，婚房先搬家》JG",
@@ -614,7 +666,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oA2AMCEFYhDA9zwPriArF3wEfwoAGqQAtiIG7e.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtbe28e189b296b751a21c5a2f51e485df~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113454190&x-signature=TheFin7EN109VcaIEeveL42TEs4%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8frJM9pAYDLGafEMWFuKAucEkvMQwB0S5DojA~tplv-noop.image?dy_q=1798178862&dy_va_biz_cert=&l=20261225140742EF16F95CE7330FC2CA6F&x-expires=1798182666&x-signature=WP7hPrpbnLDngf%2BN8zQyLDLZ4%2BU%3D",
-   "comprehensive_index": 90.34968323949577,
+   "comprehensive_index": 90.33895094170975,
    "play": 0,
    "cost": 0,
    "duration": 204.334,
@@ -631,7 +683,7 @@
    "create_time": 1798123898
   },
   {
-   "rank": 25,
+   "rank": 27,
    "item_id": "7723221237370998057",
    "task_id": "7723117945937281051",
    "task_name": "碧海端原生AI真人《离职后的风波》JG",
@@ -640,7 +692,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_oYPAuElDgOACHyiFfAp9AAAzECDfIwIrzMzDxN.jpeg?from=3782654143",
    "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtb79cca937d859aaaee8d009f69a1b99b~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113538569&x-signature=W26zfZgLRi4GMv38dXgcv87vx4M%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o47uQbSEqV9fCIxIxBFrAZ8DgRDnTA0MfmLAjq~tplv-noop.image?dy_q=1798222058&l=202612260207372D5DD4D321F0A4ECFAA0&x-expires=1798225852&x-signature=OEIPu3RlkTXPACdZjlxi%2FVkow1I%3D",
-   "comprehensive_index": 90.25134100766262,
+   "comprehensive_index": 90.17951605576364,
    "play": 0,
    "cost": 0,
    "duration": 194.444,
@@ -657,7 +709,7 @@
    "create_time": 1798204465
   },
   {
-   "rank": 26,
+   "rank": 28,
    "item_id": "7723163674000624906",
    "task_id": "7722739757259816970",
    "task_name": "【端原生】泰北AIGC首发仿真人漫剧《入画不归人》",
@@ -666,7 +718,7 @@
    "author_avatar": "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_fe5ae988a8c548808a06d30e50a9ab66.jpeg?from=3782654143",
    "task_icon": "https://p3-star-fe-sign.byteimg.com/tos-cn-i-9hvokabxw2/c52e63d852d1422dae2b1cb59997ede3~tplv-9hvokabxw2-demand-icon.jpeg?rk3s=aa7f29a7&x-expires=2113450476&x-signature=cfKTudiuEM%2FESK6ikO6Q03iI1PQ%3D",
    "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/ocITPtxIQEKi8w45PMhOyGaFisRyu8ArBIxCA~tplv-noop.image?dy_q=1798207647&l=20261225220727E6E5C7E2FCF9BEC9FA71&x-expires=1798211372&x-signature=dCQvJQbt1Ybh454hOLsiOXHKrtU%3D",
-   "comprehensive_index": 90.19532771220555,
+   "comprehensive_index": 90.09319886570763,
    "play": 0,
    "cost": 0,
    "duration": 125.867,
@@ -683,7 +735,7 @@
    "create_time": 1798190351
   },
   {
-   "rank": 27,
+   "rank": 29,
    "item_id": "7721741505186024723",
    "task_id": "7720837750748708874",
    "task_name": "碧海端原生AI真人《迟到一分钟的代价》JG",
@@ -692,7 +744,7 @@
    "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oMSDFCGERA6AnHTiIAAZEfcKoK82qQAleEY9wg.jpeg?from=3782654143",
    "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt1142533a11527c11f5c6c32e1f5a8e5e~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113007734&x-signature=JGXjU17s5bUwBnfRTBLgnZULxHw%3D",
    "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o8Qfjp7BBBA8PAFJKWVAORn3aCWUlFUMkfetiq~tplv-noop.image?dy_q=1797880062&l=20261222030742FF0BBB3BEB2334CCF25D&x-expires=1797883842&x-signature=NppWs6cuFI1iYDyerLGQx%2Fc9mGk%3D",
-   "comprehensive_index": 90.109541325179,
+   "comprehensive_index": 90.00913811134562,
    "play": 0,
    "cost": 0,
    "duration": 180.211,
@@ -709,7 +761,7 @@
    "create_time": 1797859246
   },
   {
-   "rank": 28,
+   "rank": 30,
    "item_id": "7722908856476816875",
    "task_id": "7722013751511089195",
    "task_name": "碧海端原生AI真人《叫我下乡，我搬空家底勇闯东北》JG",
@@ -718,7 +770,7 @@
    "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_ooebAlMAEWfKIAI2I9wLPB4GEyAKPQ7eG0EAAB.jpeg?from=3782654143",
    "task_icon": "https://p9-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xtba3e402867c63a7f6c4fce264f5839f3~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113281494&x-signature=Lfq6oNGCpPBKCWhGVOaxTDL%2FYJY%3D",
    "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osXyoBPyIDg3GiA1AItQEIhQRqPSNFiLMzBia~tplv-noop.image?dy_q=1798225648&l=2026122603072869E97F62BE3FBAEF26CC&x-expires=1798229370&x-signature=i94RdpaCO1Zsvt8Y%2F59AcpLgnmI%3D",
-   "comprehensive_index": 90.08018787176765,
+   "comprehensive_index": 90.0,
    "play": 0,
    "cost": 0,
    "duration": 122.602,
@@ -733,58 +785,6 @@
    "first_rank_time": 1798225200,
    "rank_hours": 1,
    "create_time": 1798130956
-  },
-  {
-   "rank": 29,
-   "item_id": "7722816437815803279",
-   "task_id": "7718302986921345062",
-   "task_name": "碧海端原生AI真人《说好的五五分》JG",
-   "video_title": "#电影活久久",
-   "author_name": "吴蹈68",
-   "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oonpIlINAAA4A9aGwEFF20oDifSe3iNEEACDYI.jpeg?from=3782654143",
-   "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt1bcb5b99b8ab748fc657791cf6483033~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2112417533&x-signature=6zd8eZPB0%2Byw%2Fx77ymFMDejCcWg%3D",
-   "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/okAABK7sJUrIfBE9fUDPsAKxCL99ESFgAo6ACa~tplv-noop.image?dy_q=1798197030&l=20261225191029C07D732F430DCC0C96DD&x-expires=1798200852&x-signature=X%2FCIuBrWw%2BNDEASxh0KZyuDG2bE%3D",
-   "comprehensive_index": 90.04143882608346,
-   "play": 0,
-   "cost": 0,
-   "duration": 222.819,
-   "playlet_name": "说好的五五分",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/a8f6775a3dde493549a02fb3cf6adb07/6b2ebfce/video/tos/cn/tos-cn-ve-15/oA7s9PC3rICVAhAf9BLFF4SEE6DQUWAsKgfvQa/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=791&bt=791&cs=0&ds=3&ft=ANlhAGb69DfxgousneBOMzJ4lcLqJa32bL4.CerDZmkaY3&mime_type=video_mp4&qs=0&rc=NmU5aGdnNWdmOjo1PGQ2N0BpM3VkOXk5cjVpZjMzNGkzM0BgYmBgNDMwXjIxYDVgLy80YSMubWteMmRrNmphLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798214848&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261226000728E31B5D8A2788884558D7",
-   "statistics": {
-    "digg_count": 1615,
-    "comment_count": 2,
-    "collect_count": 167,
-    "share_count": 58
-   },
-   "first_rank_time": 1798196400,
-   "rank_hours": 9,
-   "create_time": 1798109483
-  },
-  {
-   "rank": 30,
-   "item_id": "7722241477376326218",
-   "task_id": "7706379929793183771",
-   "task_name": "【蜜糖】端原生AI真人《病弱督军的替嫁医妻》",
-   "video_title": "#新剧来袭 #新聊斋 #云初令",
-   "author_name": "新奇",
-   "author_avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_6d919325f6e1333fa9f595f55d435200.jpeg?from=3782654143",
-   "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1877018475194058/xtsubm_icon_1877018475194058_1794281219105.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2109641436&x-signature=7UGnGjJGqVCpRWNEsgv%2FbuOt6sw%3D",
-   "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o4CWK3S9mEkeA6sAErugPiD4FmfBABdTkICqMm~tplv-noop.image?dy_q=1798013269&l=2026122316074914793B05A8015304AEBF&x-expires=1798017081&x-signature=L1wFcTFupWCFJNfrwKlLZyjN5r8%3D",
-   "comprehensive_index": 90.0,
-   "play": 0,
-   "cost": 0,
-   "duration": 212.467,
-   "playlet_name": "病弱督军的替嫁医妻",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/e00cbf8ee589de304ef5dd9a2d8a5474/6b2ebfdc/video/tos/cn/tos-cn-ve-15/o05GfADKufxAqF98rkNmihCAgQ5VBsFIDq4uEt/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1304&bt=1304&cs=0&ds=4&ft=CZdgCYlIDyjNx0VQ9wuaOpXhd.qB5uMg3-ApQX&mime_type=video_mp4&qs=0&rc=NmY1NDQ3aWY7OWU7PDs6Z0BpajlzOHY5cjxoZjMzNGkzM0A0YGFgNTUtXy0xMF41YDIwYSNvYWc2MmRrZWlhLS1kLS9zcw%3D%3D&btag=80000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798214872&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122600075251A67BA99114DDE7D0C2",
-   "statistics": {
-    "digg_count": 14676,
-    "comment_count": 5171,
-    "collect_count": 4099,
-    "share_count": 426
-   },
-   "first_rank_time": 1798012800,
-   "rank_hours": 60,
-   "create_time": 1797975562
   }
  ]
 }
