@@ -21495,14 +21495,14 @@
  },
  "7720721767081743851": {
   "ok": true,
-  "like": 21769,
-  "comment": 160,
-  "collect": 4352,
-  "share": 1496,
+  "like": 22778,
+  "comment": 177,
+  "collect": 4494,
+  "share": 1552,
   "create_time": 1797621999,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f0fccc685c16c4690c4f8fff9b40b2b5/6b2dd0de/video/tos/cn/tos-cn-ve-15/osHPa00YOIWEQDiyygPiFOl6l5HQdA4GBAI5t/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1287&bt=1287&cs=0&ds=4&ft=CZdgCYlIDyjNQvVQ9ww5JpXhd.2x63Ug3-ApQX&mime_type=video_mp4&qs=0&rc=NzNkNzk3PGU6ODlnNmg2Z0BpM2hkNHI5cndyZjMzNGkzM0AzNi1hMzEvNWAxXzYyXmEvYSMwbmJuMmQ0M2ZhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1798153666&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261225070746948DDE99AB947C775122",
-  "ts": 1798153667.123969,
-  "rank": 13,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/e692e9d4cbbc26cc19191557458a6d0f/6b2fe725/video/tos/cn/tos-cn-ve-15/osHPa00YOIWEQDiyygPiFOl6l5HQdA4GBAI5t/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1287&bt=1287&cs=0&ds=4&ft=ANlhAGb69DfxsRus~oJChufZlca.qa32bLCxLskuZmkaY3&mime_type=video_mp4&qs=0&rc=NzNkNzk3PGU6ODlnNmg2Z0BpM2hkNHI5cndyZjMzNGkzM0AzNi1hMzEvNWAxXzYyXmEvYSMwbmJuMmQ0M2ZhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1798290441&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612262107210FD2033B9F0C95BD81E3",
+  "ts": 1798290441.784234,
+  "rank": 27,
   "author": "素素漫剧",
   "source": "tikhub"
  },
@@ -26760,14 +26760,14 @@
  },
  "7723121179287899434": {
   "ok": true,
-  "like": 1756,
-  "comment": 1863,
-  "collect": 667,
-  "share": 149,
+  "like": 2443,
+  "comment": 2361,
+  "collect": 936,
+  "share": 175,
   "create_time": 1798180378,
-  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2afeb9626e930107409e42318b5dcc46/6b2f7acc/video/tos/cn/tos-cn-ve-15/o0iwVugpLiAQ3SV1AhQAEIIufNAAgBADWBxeli/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1248&bt=1248&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSY1b94aDtGE5NhHAq8_45a&mime_type=video_mp4&qs=0&rc=aTc7OjZkMzY3OTZnNTxlOkBpanBob2s5cmszZjMzNGkzM0A1MC9eNC5gXjMxYmA0Ll40YSNkcDZvMmRjYWthLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798262822&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261226132702C4987B3BBA367332314A",
-  "ts": 1798262823.3652482,
-  "rank": 28,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/58f648ff30524796fb6a3820c19277c6/6b2fe6b1/video/tos/cn/tos-cn-ve-15/o0iwVugpLiAQ3SV1AhQAEIIufNAAgBADWBxeli/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1248&bt=1248&cs=0&ds=4&ft=c2YTctGHQPRUY~fuu.6.AYWSYesM4aDtG9IR~WAq8_45a&mime_type=video_mp4&qs=0&rc=aTc7OjZkMzY3OTZnNTxlOkBpanBob2s5cmszZjMzNGkzM0A1MC9eNC5gXjMxYmA0Ll40YSNkcDZvMmRjYWthLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1798290443&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122621072338AB1C6CD14476A41A5F",
+  "ts": 1798290443.7730222,
+  "rank": 29,
   "author": "野猫剧场",
   "source": "tikhub"
  },
@@ -27809,6 +27809,19 @@
   "ts": 1798289110.1663783,
   "rank": 29,
   "author": "迪迪爱看剧",
+  "source": "tikhub"
+ },
+ "7723174740763938058": {
+  "ok": true,
+  "like": 5358,
+  "comment": 62,
+  "collect": 289,
+  "share": 51,
+  "create_time": 1798193041,
+  "play_url": "https://v5-dy-ov-experiment.zjcdn.com/76e04926a111629e55964f14b2e3bf28/6b2fe7ce/video/tos/cn/tos-cn-ve-15/okg5fADXQOQBzF7NWW8ePQEBAIWuCuUE1PfHEv/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1071&bt=1071&cs=0&ds=3&ft=CZdgCYlIDyjNQvVQ9w31apXhd.ccgCd73-ApQX&mime_type=video_mp4&qs=0&rc=ZmU4aWUzMzg2MzY2NWU1N0BpM3ZwZXk5cnk2ZjMzNGkzM0BfXl80YTQtNTIxLjE2MDVhYSM1c2VfMmRrZ2thLS1kLS9zcw%3D%3D&btag=80000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1798290439&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612262107190EF4FEC989776D626FB0",
+  "ts": 1798290440.4332724,
+  "rank": 15,
+  "author": "剪烛丶",
   "source": "tikhub"
  }
 }
