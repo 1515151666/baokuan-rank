@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-27 11:08:12",
- "snapshot_hour": "2026-12-27 11:00",
+ "fetched_at": "2026-12-27 12:07:30",
+ "snapshot_hour": "2026-12-27 12:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -29,7 +29,7 @@
     "share_count": 990
    },
    "first_rank_time": 1798030800,
-   "rank_hours": 87,
+   "rank_hours": 88,
    "create_time": 1798010746
   },
   {
@@ -55,7 +55,7 @@
     "share_count": 478
    },
    "first_rank_time": 1798135200,
-   "rank_hours": 58,
+   "rank_hours": 59,
    "create_time": 1798114413
   },
   {
@@ -81,7 +81,7 @@
     "share_count": 519
    },
    "first_rank_time": 1798012800,
-   "rank_hours": 92,
+   "rank_hours": 93,
    "create_time": 1797975562
   },
   {
@@ -107,7 +107,7 @@
     "share_count": 734
    },
    "first_rank_time": 1798063200,
-   "rank_hours": 78,
+   "rank_hours": 79,
    "create_time": 1797997124
   },
   {
@@ -133,7 +133,7 @@
     "share_count": 351
    },
    "first_rank_time": 1798052400,
-   "rank_hours": 81,
+   "rank_hours": 82,
    "create_time": 1798005935
   },
   {
@@ -159,7 +159,7 @@
     "share_count": 538
    },
    "first_rank_time": 1798030800,
-   "rank_hours": 87,
+   "rank_hours": 88,
    "create_time": 1797994750
   },
   {
@@ -185,7 +185,7 @@
     "share_count": 280
    },
    "first_rank_time": 1798113600,
-   "rank_hours": 64,
+   "rank_hours": 65,
    "create_time": 1797907461
   },
   {
@@ -211,7 +211,7 @@
     "share_count": 320
    },
    "first_rank_time": 1798045200,
-   "rank_hours": 83,
+   "rank_hours": 84,
    "create_time": 1797857032
   },
   {
@@ -237,7 +237,7 @@
     "share_count": 384
    },
    "first_rank_time": 1798056000,
-   "rank_hours": 80,
+   "rank_hours": 81,
    "create_time": 1797943367
   },
   {
@@ -263,7 +263,7 @@
     "share_count": 160
    },
    "first_rank_time": 1798102800,
-   "rank_hours": 67,
+   "rank_hours": 68,
    "create_time": 1797998223
   },
   {
@@ -289,7 +289,7 @@
     "share_count": 166
    },
    "first_rank_time": 1798077600,
-   "rank_hours": 74,
+   "rank_hours": 75,
    "create_time": 1798035012
   },
   {
@@ -315,7 +315,7 @@
     "share_count": 754
    },
    "first_rank_time": 1798149600,
-   "rank_hours": 54,
+   "rank_hours": 55,
    "create_time": 1798100514
   },
   {
@@ -333,15 +333,15 @@
    "cost": 637043.0,
    "duration": 174.034,
    "playlet_name": "浮世相逢岁月安",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c199e1e42fe916ed84242e44bd6cf37a/6b305e48/video/tos/cn/tos-cn-ve-15/o4j1lQBNIABibs5YfAAgES2i3Gpy9PNNW2xeNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1311&bt=1311&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY0wQPaDtG-e3vWAq8_45a&mime_type=video_mp4&qs=0&rc=aTY8Mzk4ODo6OTY4aWg6OUBpamd2cnM5cnNmZjMzNGkzM0AwXjExNGAtX14xYTNjNTI0YSM0bnJsMmRjYWhhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798321002&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612270536428F9E89923CD77AD08F93",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2eb0d3837bb9d86f5ad0af22d161c723/6b30b9de/video/tos/cn/tos-cn-ve-15/o4j1lQBNIABibs5YfAAgES2i3Gpy9PNNW2xeNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1311&bt=1311&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYGDHPaDtGLhTcWAq8_45a&mime_type=video_mp4&qs=0&rc=aTY8Mzk4ODo6OTY4aWg6OUBpamd2cnM5cnNmZjMzNGkzM0AwXjExNGAtX14xYTNjNTI0YSM0bnJsMmRjYWhhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798344448&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261227120728BBD75EBF1C9A269D5448",
    "statistics": {
-    "digg_count": 30972,
-    "comment_count": 4430,
-    "collect_count": 4444,
-    "share_count": 342
+    "digg_count": 32342,
+    "comment_count": 4736,
+    "collect_count": 4689,
+    "share_count": 349
    },
    "first_rank_time": 1797901200,
-   "rank_hours": 123,
+   "rank_hours": 124,
    "create_time": 1797837211
   },
   {
@@ -367,7 +367,7 @@
     "share_count": 744
    },
    "first_rank_time": 1797987600,
-   "rank_hours": 99,
+   "rank_hours": 100,
    "create_time": 1797949794
   },
   {
@@ -393,7 +393,7 @@
     "share_count": 1087
    },
    "first_rank_time": 1797922800,
-   "rank_hours": 117,
+   "rank_hours": 118,
    "create_time": 1797876473
   },
   {
@@ -419,7 +419,7 @@
     "share_count": 1119
    },
    "first_rank_time": 1797840000,
-   "rank_hours": 140,
+   "rank_hours": 141,
    "create_time": 1797508735
   },
   {
@@ -445,7 +445,7 @@
     "share_count": 254
    },
    "first_rank_time": 1798113600,
-   "rank_hours": 64,
+   "rank_hours": 65,
    "create_time": 1798077604
   },
   {
@@ -471,7 +471,7 @@
     "share_count": 1434
    },
    "first_rank_time": 1797886800,
-   "rank_hours": 127,
+   "rank_hours": 128,
    "create_time": 1797568820
   },
   {
@@ -497,7 +497,7 @@
     "share_count": 303
    },
    "first_rank_time": 1798164000,
-   "rank_hours": 50,
+   "rank_hours": 51,
    "create_time": 1798112170
   },
   {
@@ -523,7 +523,7 @@
     "share_count": 1128
    },
    "first_rank_time": 1797991200,
-   "rank_hours": 98,
+   "rank_hours": 99,
    "create_time": 1797942128
   },
   {
@@ -549,7 +549,7 @@
     "share_count": 209
    },
    "first_rank_time": 1797944400,
-   "rank_hours": 111,
+   "rank_hours": 112,
    "create_time": 1797854963
   },
   {
@@ -575,7 +575,7 @@
     "share_count": 111
    },
    "first_rank_time": 1798340400,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1798022520
   },
   {
@@ -601,7 +601,7 @@
     "share_count": 219
    },
    "first_rank_time": 1798138800,
-   "rank_hours": 57,
+   "rank_hours": 58,
    "create_time": 1798112508
   },
   {
@@ -627,7 +627,7 @@
     "share_count": 675
    },
    "first_rank_time": 1797879600,
-   "rank_hours": 129,
+   "rank_hours": 130,
    "create_time": 1797859246
   },
   {
@@ -653,7 +653,7 @@
     "share_count": 512
    },
    "first_rank_time": 1798182000,
-   "rank_hours": 45,
+   "rank_hours": 46,
    "create_time": 1798125757
   },
   {
@@ -679,7 +679,7 @@
     "share_count": 270
    },
    "first_rank_time": 1798135200,
-   "rank_hours": 58,
+   "rank_hours": 59,
    "create_time": 1798103431
   },
   {
@@ -705,7 +705,7 @@
     "share_count": 496
    },
    "first_rank_time": 1797969600,
-   "rank_hours": 104,
+   "rank_hours": 105,
    "create_time": 1797931980
   },
   {
@@ -731,7 +731,7 @@
     "share_count": 331
    },
    "first_rank_time": 1798167600,
-   "rank_hours": 49,
+   "rank_hours": 50,
    "create_time": 1798122646
   },
   {
@@ -757,7 +757,7 @@
     "share_count": 1433
    },
    "first_rank_time": 1797483600,
-   "rank_hours": 239,
+   "rank_hours": 240,
    "create_time": 1797424873
   },
   {
@@ -783,7 +783,7 @@
     "share_count": 363
    },
    "first_rank_time": 1798340400,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1798074627
   },
   {
@@ -809,7 +809,7 @@
     "share_count": 338
    },
    "first_rank_time": 1798110000,
-   "rank_hours": 65,
+   "rank_hours": 66,
    "create_time": 1798064740
   },
   {
@@ -835,7 +835,7 @@
     "share_count": 497
    },
    "first_rank_time": 1797526800,
-   "rank_hours": 227,
+   "rank_hours": 228,
    "create_time": 1797471415
   },
   {
@@ -861,7 +861,7 @@
     "share_count": 447
    },
    "first_rank_time": 1798185600,
-   "rank_hours": 44,
+   "rank_hours": 45,
    "create_time": 1798073821
   },
   {
@@ -887,7 +887,7 @@
     "share_count": 127
    },
    "first_rank_time": 1798117200,
-   "rank_hours": 63,
+   "rank_hours": 64,
    "create_time": 1798076700
   },
   {
@@ -913,7 +913,7 @@
     "share_count": 25
    },
    "first_rank_time": 1798340400,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1798079271
   },
   {
@@ -939,7 +939,7 @@
     "share_count": 608
    },
    "first_rank_time": 1797652800,
-   "rank_hours": 192,
+   "rank_hours": 193,
    "create_time": 1797587914
   },
   {
@@ -965,7 +965,7 @@
     "share_count": 443
    },
    "first_rank_time": 1797894000,
-   "rank_hours": 125,
+   "rank_hours": 126,
    "create_time": 1797860904
   },
   {
@@ -991,7 +991,7 @@
     "share_count": 140
    },
    "first_rank_time": 1798120800,
-   "rank_hours": 62,
+   "rank_hours": 63,
    "create_time": 1798080762
   },
   {
@@ -1017,7 +1017,7 @@
     "share_count": 547
    },
    "first_rank_time": 1797771600,
-   "rank_hours": 159,
+   "rank_hours": 160,
    "create_time": 1797685653
   },
   {
@@ -1043,7 +1043,7 @@
     "share_count": 105
    },
    "first_rank_time": 1798120800,
-   "rank_hours": 62,
+   "rank_hours": 63,
    "create_time": 1798090379
   },
   {
@@ -1069,7 +1069,7 @@
     "share_count": 84
    },
    "first_rank_time": 1798135200,
-   "rank_hours": 58,
+   "rank_hours": 59,
    "create_time": 1798109354
   },
   {
@@ -1095,7 +1095,7 @@
     "share_count": 311
    },
    "first_rank_time": 1797980400,
-   "rank_hours": 101,
+   "rank_hours": 102,
    "create_time": 1797942386
   },
   {
@@ -1121,7 +1121,7 @@
     "share_count": 136
    },
    "first_rank_time": 1797922800,
-   "rank_hours": 117,
+   "rank_hours": 118,
    "create_time": 1797832606
   },
   {
@@ -1147,7 +1147,7 @@
     "share_count": 156
    },
    "first_rank_time": 1798164000,
-   "rank_hours": 50,
+   "rank_hours": 51,
    "create_time": 1798118789
   },
   {
@@ -1173,7 +1173,7 @@
     "share_count": 137
    },
    "first_rank_time": 1798182000,
-   "rank_hours": 45,
+   "rank_hours": 46,
    "create_time": 1798109988
   },
   {
@@ -1199,7 +1199,7 @@
     "share_count": 1050
    },
    "first_rank_time": 1797674400,
-   "rank_hours": 186,
+   "rank_hours": 187,
    "create_time": 1797655440
   },
   {
@@ -1225,7 +1225,7 @@
     "share_count": 50
    },
    "first_rank_time": 1798340400,
-   "rank_hours": 1,
+   "rank_hours": 2,
    "create_time": 1798019999
   },
   {
@@ -1251,7 +1251,7 @@
     "share_count": 130
    },
    "first_rank_time": 1798192800,
-   "rank_hours": 42,
+   "rank_hours": 43,
    "create_time": 1798114283
   },
   {
@@ -1277,7 +1277,7 @@
     "share_count": 269
    },
    "first_rank_time": 1798182000,
-   "rank_hours": 45,
+   "rank_hours": 46,
    "create_time": 1798119391
   },
   {
@@ -1303,7 +1303,7 @@
     "share_count": 261
    },
    "first_rank_time": 1796526000,
-   "rank_hours": 505,
+   "rank_hours": 506,
    "create_time": 1796286422
   }
  ]
