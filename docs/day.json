@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-28 04:07:33",
+ "fetched_at": "2026-12-28 04:30:10",
  "snapshot_hour": "2026-12-28 04:00",
  "video_rank_info": [
   {
@@ -203,12 +203,12 @@
    "cost": 593215.0,
    "duration": 274.716,
    "playlet_name": "五块钱的修路风波",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/742db6660d531da670c18dca44a480da/6b3146e1/video/tos/cn/tos-cn-ve-15/oo4vTBayQIAiRiKQBiWpUPCIyPp5vAktigMUE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1721&bt=1721&cs=0&ds=4&ft=G9XMGJE8fjCdXc~ORcgyWU9GZYzFjrKtbGx6RkaZdDT5ljVhWL6&mime_type=video_mp4&qs=0&rc=NWY3ZDc8PDxlOTRoPDc1M0BpMzw3bWw5cjVrZjMzNGkzM0A2LjJiXjUwNmExMzAtLTQyYSMyMi1qMmRrYWhhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1798380447&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612272207271F478943579057363661",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/fd1727de176a7a92b0925a186d2e9543/6b31a090/video/tos/cn/tos-cn-ve-15/oo4vTBayQIAiRiKQBiWpUPCIyPp5vAktigMUE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1721&bt=1721&cs=0&ds=4&ft=ANlhAGb69Dfxm.us~oJChufZlcpue132bLhlGFYuZmkaY3&mime_type=video_mp4&qs=0&rc=NWY3ZDc8PDxlOTRoPDc1M0BpMzw3bWw5cjVrZjMzNGkzM0A2LjJiXjUwNmExMzAtLTQyYSMyMi1qMmRrYWhhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1798403406&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612280430065AA8088207EF2F515806",
    "statistics": {
-    "digg_count": 5196,
+    "digg_count": 5246,
     "comment_count": 38,
-    "collect_count": 1544,
-    "share_count": 342
+    "collect_count": 1550,
+    "share_count": 345
    },
    "first_rank_time": 1798045200,
    "rank_hours": 100,
@@ -229,12 +229,12 @@
    "cost": 300870.0,
    "duration": 268.377,
    "playlet_name": "停车场关停后一位难求",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/0e32e4e3c2e8d2f8cf9eefa804b2ab8c/6b3146d9/video/tos/cn/tos-cn-ve-15/oc5BqdWIq2MMACD8AbGKN8QQXBA7kgVf5EXffQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=966&bt=966&cs=0&ds=4&ft=tQiBtKJqRv.sn1C~pWHghwy35fnobLGtXwWU_4NTpFbJNv7TGW&mime_type=video_mp4&qs=0&rc=OjVmZmk5NztmZzo5NTs5O0BpMzk5eHk5cmU5ZjMzNGkzM0BhLS5hNC8wXmIxMjIvLV8yYSMua2xzMmRja2lhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798380445&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612272207255D3DAFBD32DAFED6DDBB",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/93be482aac722df15175913a97bc9b24/6b31a088/video/tos/cn/tos-cn-ve-15/oc5BqdWIq2MMACD8AbGKN8QQXBA7kgVf5EXffQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=966&bt=966&cs=0&ds=4&ft=_.eD_3-NSupcyxiXXbvb4e2EexpTuys3-HONM1JscA8BB1k0M2etwaQOvjTQ&mime_type=video_mp4&qs=0&rc=OjVmZmk5NztmZzo5NTs5O0BpMzk5eHk5cmU5ZjMzNGkzM0BhLS5hNC8wXmIxMjIvLV8yYSMua2xzMmRja2lhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798403404&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261228043004948BFE5D39A62040F508",
    "statistics": {
-    "digg_count": 18930,
-    "comment_count": 184,
-    "collect_count": 1809,
-    "share_count": 390
+    "digg_count": 19105,
+    "comment_count": 185,
+    "collect_count": 1818,
+    "share_count": 391
    },
    "first_rank_time": 1798056000,
    "rank_hours": 97,
