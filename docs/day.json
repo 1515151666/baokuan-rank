@@ -3,7 +3,7 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-28 08:07:50",
+ "fetched_at": "2026-12-28 08:50:17",
  "snapshot_hour": "2026-12-28 08:00",
  "video_rank_info": [
   {
@@ -333,12 +333,12 @@
    "cost": 637043.0,
    "duration": 174.034,
    "playlet_name": "浮世相逢岁月安",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b18ec8cf3cedb4beb5293f0a14207371/6b317ebc/video/tos/cn/tos-cn-ve-15/o4j1lQBNIABibs5YfAAgES2i3Gpy9PNNW2xeNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1311&bt=1311&cs=0&ds=4&ft=c2YTctGHQPRUz~fuu.6.AYWSYajfPaDtGOkSiWAq8_45a&mime_type=video_mp4&qs=0&rc=aTY8Mzk4ODo6OTY4aWg6OUBpamd2cnM5cnNmZjMzNGkzM0AwXjExNGAtX14xYTNjNTI0YSM0bnJsMmRjYWhhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798394846&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122802072638103547225E94ED5E96",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/5ac2c99356afaae254a9e11b8b325dd0/6b31dd24/video/tos/cn/tos-cn-ve-15/o4j1lQBNIABibs5YfAAgES2i3Gpy9PNNW2xeNB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1311&bt=1311&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSYJkFPaDtGVi3mBAq8_45a&mime_type=video_mp4&qs=0&rc=aTY8Mzk4ODo6OTY4aWg6OUBpamd2cnM5cnNmZjMzNGkzM0AwXjExNGAtX14xYTNjNTI0YSM0bnJsMmRjYWhhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798419014&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261228085014EF14AB30D02591615EBF",
    "statistics": {
-    "digg_count": 33824,
-    "comment_count": 5020,
-    "collect_count": 4921,
-    "share_count": 364
+    "digg_count": 34270,
+    "comment_count": 5108,
+    "collect_count": 5001,
+    "share_count": 367
    },
    "first_rank_time": 1797901200,
    "rank_hours": 144,
