@@ -3,8 +3,8 @@
   "status_code": 0,
   "status_message": "success"
  },
- "fetched_at": "2026-12-31 18:29:31",
- "snapshot_hour": "2026-12-31 18:00",
+ "fetched_at": "2027-01-01 02:34:46",
+ "snapshot_hour": "2027-01-01 02:00",
  "video_rank_info": [
   {
    "rank": 1,
@@ -21,15 +21,15 @@
    "cost": 2251108.0,
    "duration": 181.836,
    "playlet_name": "少帅，夫人跑路后惊艳上海滩",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/dd4ffdb1cd755be72b1043c7682fd1c1/6b365944/video/tos/cn/tos-cn-ve-15/owZJxAqZICQ4ZiE1wmifABgRWJrq9VIAeTByA4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=886&bt=886&cs=0&ds=6&ft=ANlhAGb69Dfx_ousneBOMzJ4lcOXEf32bLi-derDZmkaY3&mime_type=video_mp4&qs=0&rc=Njc4ODg2OTczaTQzZmg8ZUBpanA5OWw5cnZrZjMzNGkzM0A2Li1jNTM2NjMxM2AvMDAvYSNeaF8tMmRjcWxhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798712927&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261231182847F376A890A9C656E74214",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ba660232dc8003246941ac18b4ed6050/6b36cafd/video/tos/cn/tos-cn-ve-15/owZJxAqZICQ4ZiE1wmifABgRWJrq9VIAeTByA4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=886&bt=886&cs=0&ds=6&ft=tQiBtKJqRv.snpC~pWHghwy35fnobLekU5WU_4NcKCkJNv7TGW&mime_type=video_mp4&qs=0&rc=Njc4ODg2OTczaTQzZmg8ZUBpanA5OWw5cnZrZjMzNGkzM0A2Li1jNTM2NjMxM2AvMDAvYSNeaF8tMmRjcWxhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798742040&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20270101023400143456F9BEB8E68E04F3",
    "statistics": {
-    "digg_count": 15838,
+    "digg_count": 15849,
     "comment_count": 163,
-    "collect_count": 7315,
-    "share_count": 1131
+    "collect_count": 7297,
+    "share_count": 1138
    },
    "first_rank_time": 1798408800,
-   "rank_hours": 85,
+   "rank_hours": 93,
    "create_time": 1798382567
   },
   {
@@ -47,15 +47,15 @@
    "cost": 4536258.0,
    "duration": 100.218,
    "playlet_name": "温泉雾散，山庄灯火重明",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b9f9db1f612b0fab065c44e85e44811f/6b3658f5/video/tos/cn/tos-cn-ve-15/o4IoiwanBAAnIwxxzoQBPQiEAgQvZHBINEkog/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1124&bt=1124&cs=0&ds=6&ft=CZdgCYlIDyjNQvVQ9waf5oXhd.ygJID73-ApQX&mime_type=video_mp4&qs=0&rc=ZDg1NDVlaDllZTU8Ojo7Z0BpMzM4ams5cmpqZjMzNGkzM0AzNTM1XmJjXzIxMDU1YS40YSNoZy0wMmRrZGxhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798712929&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=2026123118284903115A835AD89772823B",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/048ff9358928fad1a78d4ae80a16ea8d/6b36caae/video/tos/cn/tos-cn-ve-15/oshOiAfACMIgQG9JACgCQzFEEekBOrj9D9AQBE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1480&bt=1480&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYnbDxaDtG43oNWAq8_45a&mime_type=video_mp4&qs=0&rc=ODM8NDs7ZDtpOmZoNzU5PEBpMzM4ams5cmpqZjMzNGkzM0AtY2NeLy4tNi8xXl5jMTAyYSNoZy0wMmRrZGxhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1798742042&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010234027FFBD324CC9CF1128409",
    "statistics": {
-    "digg_count": 15871,
-    "comment_count": 8161,
-    "collect_count": 5318,
-    "share_count": 702
+    "digg_count": 16295,
+    "comment_count": 8440,
+    "collect_count": 5409,
+    "share_count": 718
    },
    "first_rank_time": 1798426800,
-   "rank_hours": 80,
+   "rank_hours": 88,
    "create_time": 1798376037
   },
   {
@@ -73,15 +73,15 @@
    "cost": 6072329.0,
    "duration": 113.221,
    "playlet_name": "凤面照深宫",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/123d5004e9bb1d4386828f578ede1641/6b3658fd/video/tos/cn/tos-cn-ve-15/oYoMDI9EDOSJoBhFgEf8A1QskFEvMrAA9eY99y/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=918&bt=918&cs=0&ds=6&ft=tQiBtKJqRv.sn1C~pWHgyW~3kILrbL_E35WU_4WPhKY9Nv7TGW&mime_type=video_mp4&qs=0&rc=ZzZkNTU4O2g4ZTs8NWQ8NUBpMzh0ZXg5cnk7ZjMzNGkzM0AyY2I2NWAyX14xNWEtYWA0YSNgNW0vMmRjMW1hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798712924&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612311828436247FD7C4E930A55DD61",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/d4b757e91356709ac73cf29081c65f99/6b36cab5/video/tos/cn/tos-cn-ve-15/oQ09DEgOIErQkjAHEBywFDFPvMYpiAfoe5AyJ9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1140&bt=1140&cs=0&ds=4&ft=c2YTctGHQPRUU~fuu.6.AYWSYsbDxaDtGQb7dWAq8_45a&mime_type=video_mp4&qs=0&rc=ODk1OmZpN2RpNzQ4OGQ0OkBpMzh0ZXg5cnk7ZjMzNGkzM0A2M19hMF82Xl4xNTZgNi9fYSNgNW0vMmRjMW1hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1798742036&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010233562E7417BBCD91D199DB33",
    "statistics": {
-    "digg_count": 13203,
-    "comment_count": 45,
-    "collect_count": 4631,
-    "share_count": 586
+    "digg_count": 13305,
+    "comment_count": 46,
+    "collect_count": 4648,
+    "share_count": 593
    },
    "first_rank_time": 1798509600,
-   "rank_hours": 57,
+   "rank_hours": 65,
    "create_time": 1798473562
   },
   {
@@ -99,15 +99,15 @@
    "cost": 4506618.0,
    "duration": 198.7,
    "playlet_name": "青丘别故人",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/cb6d0257567683c5af6f15cd78daed3c/6b365950/video/tos/cn/tos-cn-ve-15/oMWoaejqVCRQuAW7fBfIpT3g5YBCAW8p5J3MQO/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1188&bt=1188&cs=0&ds=6&ft=c2YTctGHQPRUCAfuu.6.AYWSYnpKxaDtGHDY9WAq8_45a&mime_type=video_mp4&qs=0&rc=Z2Q1Nzg1aDpnNzdmODtlNkBpajs1ZHE5cmRxZjMzNGkzM0AwMTUuXjVjNi8xXi9eXjQvYSNnc2ZxMmRrL2xhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1798712922&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261231182842BDC60417AEB0F2EB31E4",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6642ccbbfa095b1dd33d194dd47182c2/6b36cb09/video/tos/cn/tos-cn-ve-15/osIIFIAAvl9Qno3qAaWsKP6TQQxxiizBEvBtw/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1553&bt=1553&cs=0&ds=4&ft=l1S7lXtWV0xw.WRfjCEd~XO5Ht0w40iX.Ksn-lMyeF~4&mime_type=video_mp4&qs=0&rc=ZzhpNjw6ZDtlO2Y1aDg2ZEBpajs1ZHE5cmRxZjMzNGkzM0AuMDI0YzAvXzIxMzU1YS1jYSNnc2ZxMmRrL2xhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100H_100K_100o_100w_100B&dy_q=1798742035&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010233559A54243C325D71A45F62",
    "statistics": {
-    "digg_count": 5379,
+    "digg_count": 5440,
     "comment_count": 73,
-    "collect_count": 1828,
-    "share_count": 361
+    "collect_count": 1832,
+    "share_count": 363
    },
    "first_rank_time": 1798509600,
-   "rank_hours": 57,
+   "rank_hours": 65,
    "create_time": 1798422300
   },
   {
@@ -125,15 +125,15 @@
    "cost": 2471552.0,
    "duration": 197.067,
    "playlet_name": "浮世相逢岁月安",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/75506f73ba947611f7706be7db48ebcd/6b365952/video/tos/cn/tos-cn-ve-15/og3eQ9QlIi1ZmlXAYhrAxBZBME6rCaIfgAliI9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=961&bt=961&cs=0&ds=6&ft=ANlhAGb69Dfxfnus~oJChufZlcYXEf32bLDVVmHiZmkaY3&mime_type=video_mp4&qs=0&rc=O2k5ODs7NzY5NjVmOTM6ZkBpam84dHc5cmlyZjMzNGkzM0AzYjBjMDRiNjAxNl81LjIwYSNmaW9mMmRjNWxhLS1kLS9zcw%3D%3D&btag=80000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1798712925&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=2026123118284585129D751DCA9A73734A",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/62f84a46a63a60fabbf24bf14b82dd53/6b36cb0b/video/tos/cn/tos-cn-ve-15/oI4QQCEDNLfA17BghrYxArKImfFKW9AMy9Bgxg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1297&bt=1297&cs=0&ds=4&ft=4CF14-IvYsiAqeXtrRTL1XiUF_wz.i8.InJpNqDfVsemyyKdbO1pV6OShVQWw&mime_type=video_mp4&qs=0&rc=OGgzNjk0aWY0ZWU5NTM5O0Bpam84dHc5cmlyZjMzNGkzM0AwMzExNDMxNWMxYWAuNS0tYSNmaW9mMmRjNWxhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1798742038&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023357996FDD4FA6080C38B5F1",
    "statistics": {
-    "digg_count": 14758,
-    "comment_count": 4181,
-    "collect_count": 5059,
-    "share_count": 621
+    "digg_count": 14879,
+    "comment_count": 4213,
+    "collect_count": 5091,
+    "share_count": 630
    },
    "first_rank_time": 1798430400,
-   "rank_hours": 79,
+   "rank_hours": 87,
    "create_time": 1798408623
   },
   {
@@ -151,15 +151,15 @@
    "cost": 4103555.0,
    "duration": 232.502,
    "playlet_name": "浮世相逢岁月安",
-   "play_url": "https://v3-dy-o.zjcdn.com/64d17fd5659f12916c37fe45f72665c0/6b3429f9/video/tos/cn/tos-cn-ve-15/owv8LIA3FzQk9nJBcIgEriQvUjyr5abPCwzAi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1302&bt=1302&cs=0&ds=4&ft=_.eD_3-NSupcVriXXbvb4e2EeVjmuys3-VKhMfzjZA8BBk7RVPUcgsZOvjTQ&mime_type=video_mp4&qs=0&rc=aWU5ZjZpNmhnOmdmaGkzNEBpM2VtcG05cjg6ZjMzNGkzM0BgM2JhYWA1NTIxMDI0XzI0YSMuZ25rMmRrLW1hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cc=1f&cquery=100w_100B_100x_100z_100o&dy_q=1798569697&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230024137332F159FAF376608B9E5&req_cdn_type=",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ba252b0c905c1ee9ed3cbad45487c6eb/6b36cb39/video/tos/cn/tos-cn-ve-15/owv8LIA3FzQk9nJBcIgEriQvUjyr5abPCwzAi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1302&bt=1302&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYMbDxaDtGmPpQHAq8_45a&mime_type=video_mp4&qs=0&rc=aWU5ZjZpNmhnOmdmaGkzNEBpM2VtcG05cjg6ZjMzNGkzM0BgM2JhYWA1NTIxMDI0XzI0YSMuZ25rMmRrLW1hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798742049&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010234093DE6C3BCF995519BE378",
    "statistics": {
-    "digg_count": 13338,
-    "comment_count": 78,
-    "collect_count": 6872,
-    "share_count": 790
+    "digg_count": 13713,
+    "comment_count": 85,
+    "collect_count": 6861,
+    "share_count": 827
    },
    "first_rank_time": 1798509600,
-   "rank_hours": 57,
+   "rank_hours": 65,
    "create_time": 1798469081
   },
   {
@@ -185,7 +185,7 @@
     "share_count": 2048
    },
    "first_rank_time": 1797040800,
-   "rank_hours": 465,
+   "rank_hours": 473,
    "create_time": 1797003352
   },
   {
@@ -211,37 +211,11 @@
     "share_count": 242
    },
    "first_rank_time": 1798452000,
-   "rank_hours": 73,
+   "rank_hours": 81,
    "create_time": 1798380414
   },
   {
    "rank": 9,
-   "item_id": "7723967090683596051",
-   "task_id": "7723435114160341034",
-   "task_name": "碧海端原生AI真人《灵蛇报恩慈母心》",
-   "video_title": "#因为一个片段看了整部剧",
-   "author_name": "咘叮娱乐",
-   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_fae4c1152f5f4876a4a590bc71d679bc.jpeg?from=3782654143",
-   "task_icon": "https://p3-star-fe-sign.byteimg.com/star-private/MKP/1876029974518784/xt613df025ce1a8d85429dfbc07281906f~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113612516&x-signature=a9GiAl8kBU0l6uKFquG08UvXQfA%3D",
-   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMIB1mC2O0fIABRPSMVAPA5AikNzxODIOgvieC~tplv-noop.image?dy_q=1798445397&l=20261228160957B152780EA95CEB83CE76&x-expires=1798449251&x-signature=SfsmzXccV%2FEiPUvqlGMgpCIbNc8%3D",
-   "comprehensive_index": 91.98547431474726,
-   "play": 1494270.0,
-   "cost": 653121.0,
-   "duration": 254.678,
-   "playlet_name": "灵蛇报恩慈母心",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/03cc941837c8a31b1cfd676b7aaa56e7/6b32dabb/video/tos/cn/tos-cn-ve-15/oYAEgYmIP0REAW1ROiIfArigxB28vGAOeQBVMN/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1037&bt=1037&cs=0&ds=4&ft=CZdgCYlIDyjNdRVQ9w8ehTXhd.WOvFAg3-ApQX&mime_type=video_mp4&qs=0&rc=N2RoZDk8ZTtkZ2RkNDNnOUBpamhqbXA5cnlqZjMzNGkzM0A2Yi0tL2ExNTQxYV9jYl42YSM1LWo0MmRraWxhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1798483853&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612290250532D84274F519B59836520",
-   "statistics": {
-    "digg_count": 34655,
-    "comment_count": 10201,
-    "collect_count": 1757,
-    "share_count": 298
-   },
-   "first_rank_time": 1798444800,
-   "rank_hours": 75,
-   "create_time": 1798377335
-  },
-  {
-   "rank": 10,
    "item_id": "7723996732052213019",
    "task_id": "7723822859869863962",
    "task_name": "【端原生】美式漫剧《独自带娃的假期》",
@@ -255,19 +229,19 @@
    "cost": 134361.0,
    "duration": 144.777,
    "playlet_name": "独自带娃的假期",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c68ba89e81a573fbe0c1b7b8894cd99e/6b35a8f1/video/tos/cn/tos-cn-ve-15/ocIaIageklwQS8B77JYWVgLveepGu4ABApvmxC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=762&bt=762&cs=0&ds=3&ft=ANlhAGb69DfxgYus~oJChufZlcCzef32bLpquSDiZmkaY3&mime_type=video_mp4&qs=0&rc=ZGRpNjhnaTxlOmhlNWU4Z0BpanZscHU5cnlsZjMzNGkzM0BjXzZiLjUzNTExMWM0LzBfYSM0aHBuMmRjX2xhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798667825&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612310557057D3108B3A1E8E10D3C25",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/2a6c9f1556c4b29e32b74746ead84f61/6b36caef/video/tos/cn/tos-cn-ve-15/ocIaIageklwQS8B77JYWVgLveepGu4ABApvmxC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=762&bt=762&cs=0&ds=3&ft=c2YTctGHQPRUz_fuu.6.AYWSYwbDxaDtGmPpQHAq8_45a&mime_type=video_mp4&qs=0&rc=ZGRpNjhnaTxlOmhlNWU4Z0BpanZscHU5cnlsZjMzNGkzM0BjXzZiLjUzNTExMWM0LzBfYSM0aHBuMmRjX2xhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1798742063&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2027010102342316F785E0CDF2876C7B26",
    "statistics": {
-    "digg_count": 20470,
+    "digg_count": 20466,
     "comment_count": 884,
-    "collect_count": 1666,
-    "share_count": 672
+    "collect_count": 1648,
+    "share_count": 676
    },
    "first_rank_time": 1798412400,
-   "rank_hours": 84,
+   "rank_hours": 92,
    "create_time": 1798383635
   },
   {
-   "rank": 11,
+   "rank": 10,
    "item_id": "7724177217412720057",
    "task_id": "7723143312735109146",
    "task_name": "【蜜糖】端原生AI真人《灵蛇报恩慈母心》",
@@ -289,11 +263,11 @@
     "share_count": 209
    },
    "first_rank_time": 1798448400,
-   "rank_hours": 74,
+   "rank_hours": 82,
    "create_time": 1798426238
   },
   {
-   "rank": 12,
+   "rank": 11,
    "item_id": "7723963266670204058",
    "task_id": "7723887397436063780",
    "task_name": "碧海端原生AI真人《借道八年，我封了后门》JG",
@@ -307,19 +281,19 @@
    "cost": 1276524.0,
    "duration": 238.538,
    "playlet_name": "借道八年，我封了后门",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/6212bf325064cb1643778405b938a6d7/6b342a15/video/tos/cn/tos-cn-ve-15/owDBmqgAEI9BXC22QyEeGfPJAkAix2i1gIPEtk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1719&bt=1719&cs=0&ds=4&ft=c2YTctGHQPRUzqfu2rU-Z5jSY7BIPaDtGwSM2HAq8_45a&mime_type=video_mp4&qs=0&rc=NWlmZ2hpNDVlaDVoODo6O0BpajdwO3A5cnlqZjMzNGkzM0AzNS0uLTY1X2MxXmAzYWJfYSM0bzQuMmQ0NmxhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1798569719&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612300241593E402097908A57C1FEF0",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/c0e39c1bd1ddf1adb1c78bf435aad9e4/6b36cb40/video/tos/cn/tos-cn-ve-15/owDBmqgAEI9BXC22QyEeGfPJAkAix2i1gIPEtk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1719&bt=1719&cs=0&ds=4&ft=tQiBtKJqRv.sNzC~pWHghwy35fnobLakU5WU_4oxtnbJNv7TGW&mime_type=video_mp4&qs=0&rc=NWlmZ2hpNDVlaDVoODo6O0BpajdwO3A5cnlqZjMzNGkzM0AzNS0uLTY1X2MxXmAzYWJfYSM0bzQuMmQ0NmxhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798742050&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010234106CA811F898E49A9B8BE4",
    "statistics": {
-    "digg_count": 2310,
-    "comment_count": 66,
-    "collect_count": 748,
-    "share_count": 186
+    "digg_count": 2820,
+    "comment_count": 80,
+    "collect_count": 869,
+    "share_count": 205
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798376532
   },
   {
-   "rank": 13,
+   "rank": 12,
    "item_id": "7723820776431881472",
    "task_id": "7722409345879801898",
    "task_name": "碧海端原生漫剧《十日归来梦已空》JG",
@@ -333,19 +307,19 @@
    "cost": 1706988.0,
    "duration": 330.967,
    "playlet_name": "十日归来梦已空",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ddc92e45acabc79d0b48cd8788bd193b/6b3479a9/video/tos/cn/tos-cn-ve-15/ok1S4IEEIAgrnmMfe4FNw8MW68Uw5AAvDBI9Qu/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1318&bt=1318&cs=0&ds=4&ft=c2YTctGHQPRUyxfuu.6.AYWSYwIgxaDtGXD6mBAq8_45a&mime_type=video_mp4&qs=0&rc=aGU0O2gzaDY3Mzs1aGg8NkBpM3I0eXE5cjw7ZjMzNGkzM0AxMy9eMjQtNi0xMGBeNDAvYSNxYWpfMmRzXmxhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1798589999&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230081959D0AC0DB9108882CB3602",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b6c5ddff09078ae749d403f11a5a4355/6b36cb9f/video/tos/cn/tos-cn-ve-15/ok1S4IEEIAgrnmMfe4FNw8MW68Uw5AAvDBI9Qu/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1318&bt=1318&cs=0&ds=4&ft=l1S7lXtWV0xwxpRfjCEd~XO5pt0w40iXOHvnalMyeF~4&mime_type=video_mp4&qs=0&rc=aGU0O2gzaDY3Mzs1aGg8NkBpM3I0eXE5cjw7ZjMzNGkzM0AxMy9eMjQtNi0xMGBeNDAvYSNxYWpfMmRzXmxhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1798742053&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2027010102341388C48D9D85BCA5BB99D3",
    "statistics": {
-    "digg_count": 8057,
-    "comment_count": 95,
-    "collect_count": 1121,
-    "share_count": 233
+    "digg_count": 12733,
+    "comment_count": 160,
+    "collect_count": 1662,
+    "share_count": 329
    },
    "first_rank_time": 1798538400,
-   "rank_hours": 49,
+   "rank_hours": 57,
    "create_time": 1798344848
   },
   {
-   "rank": 14,
+   "rank": 13,
    "item_id": "7722663328737449827",
    "task_id": "7720896937486483465",
    "task_name": "碧海端原生AI真人《守住妈妈的养老钱》JG",
@@ -367,11 +341,11 @@
     "share_count": 803
    },
    "first_rank_time": 1798185600,
-   "rank_hours": 147,
+   "rank_hours": 155,
    "create_time": 1798073821
   },
   {
-   "rank": 15,
+   "rank": 14,
    "item_id": "7723213039884946722",
    "task_id": "7718994301954654251",
    "task_name": "【点众快看】端原生漫剧《督军，夫人这一次不回头》女频JG",
@@ -385,19 +359,19 @@
    "cost": 865625.0,
    "duration": 209.64,
    "playlet_name": "督军，夫人这一次不回头",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/9c8b7ed26fe0206ea340c17e9d02cf6d/6b3554c9/video/tos/cn/tos-cn-ve-15/oEZyuIZ7aEya5tQcp1uAwYBTPzEaivAIBQxiE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1634&bt=1634&cs=0&ds=4&ft=bwtybEeZuV~.2YO5fA3lL0kI.qKZK~JED2acMug3SmPgHAQ9H6KM&mime_type=video_mp4&qs=0&rc=NzgzZGY2OjM1Omk7Omk6ZEBpM2x0OWs5cm04ZjMzNGkzM0AuYF8wLV5jNl8xNV8wLzJiYSMvb2kvMmRraWthLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1798646216&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230235656F510D7DE83712A3B6FEA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b4e286a219c18489e5e5f26af20cc134/6b36cb2f/video/tos/cn/tos-cn-ve-15/oEZyuIZ7aEya5tQcp1uAwYBTPzEaivAIBQxiE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1634&bt=1634&cs=0&ds=4&ft=CZdgCYlIDyjNJsVQ9wjChoXhd.hh87P03-ApQX&mime_type=video_mp4&qs=0&rc=NzgzZGY2OjM1Omk7Omk6ZEBpM2x0OWs5cm04ZjMzNGkzM0AuYF8wLV5jNl8xNV8wLzJiYSMvb2kvMmRraWthLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798742062&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023422AC83754DFC7FBC9143D7",
    "statistics": {
-    "digg_count": 31428,
-    "comment_count": 11443,
-    "collect_count": 4574,
-    "share_count": 529
+    "digg_count": 32140,
+    "comment_count": 11621,
+    "collect_count": 4667,
+    "share_count": 542
    },
    "first_rank_time": 1798243200,
-   "rank_hours": 131,
+   "rank_hours": 139,
    "create_time": 1798201731
   },
   {
-   "rank": 16,
+   "rank": 15,
    "item_id": "7724265010939639419",
    "task_id": "7724188721738350655",
    "task_name": "碧海端原生AI真人《温泉雾散，山庄灯火重明》JG",
@@ -419,11 +393,11 @@
     "share_count": 259
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1798449639
   },
   {
-   "rank": 17,
+   "rank": 16,
    "item_id": "7724327296030559526",
    "task_id": "7724200042277732395",
    "task_name": "【端原生漫剧】容量《馄饨不放虾皮，他记了十五年》通用-机构",
@@ -437,19 +411,19 @@
    "cost": 1369889.0,
    "duration": 210.536,
    "playlet_name": "馄饨不放虾皮，他记了十五年",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ecfdb7b7d69fc74f1fadf03f3e6b1c2e/6b347910/video/tos/cn/tos-cn-ve-15/oYeAybtABQCIIpAeOmGfGWE4ZIjJhp7qKLkB4z/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1367&bt=1367&cs=0&ds=4&ft=CZdgCYlIDyjNNEVQ9wxLtoXhd.29QII03-ApQX&mime_type=video_mp4&qs=0&rc=Z2hoOGc3Zzc5NWlnOzk2O0BpM3k0cG05cmc4ZjMzNGkzM0AzNWFiYl4xX14xM2IyMDYuYSNmNmBrMmRrL21hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1798589966&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230081926A4D4F8438233CF6E169D",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/f76ae648849fc72ae9cdc4cd0183da76/6b36cb25/video/tos/cn/tos-cn-ve-15/oYeAybtABQCIIpAeOmGfGWE4ZIjJhp7qKLkB4z/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1367&bt=1367&cs=0&ds=4&ft=CZdgCYlIDyjNHwVQ9wmChoXhd.eY2C103-ApQX&mime_type=video_mp4&qs=0&rc=Z2hoOGc3Zzc5NWlnOzk2O0BpM3k0cG05cmc4ZjMzNGkzM0AzNWFiYl4xX14xM2IyMDYuYSNmNmBrMmRrL21hLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798742051&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010234111DAF2DB147D35FAA37D5",
    "statistics": {
-    "digg_count": 4020,
-    "comment_count": 18,
-    "collect_count": 1025,
-    "share_count": 240
+    "digg_count": 4764,
+    "comment_count": 19,
+    "collect_count": 1140,
+    "share_count": 265
    },
    "first_rank_time": 1798538400,
-   "rank_hours": 49,
+   "rank_hours": 57,
    "create_time": 1798461173
   },
   {
-   "rank": 18,
+   "rank": 17,
    "item_id": "7724015083194728379",
    "task_id": "7723112140609191987",
    "task_name": "绮梦漫剧《丈夫吃了半年剩饭后》端原生",
@@ -471,11 +445,11 @@
     "share_count": 184
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798392376
   },
   {
-   "rank": 19,
+   "rank": 18,
    "item_id": "7723211046677007714",
    "task_id": "7723117945937281051",
    "task_name": "碧海端原生AI真人《离职后的风波》JG",
@@ -497,11 +471,11 @@
     "share_count": 439
    },
    "first_rank_time": 1798221600,
-   "rank_hours": 137,
+   "rank_hours": 145,
    "create_time": 1798201733
   },
   {
-   "rank": 20,
+   "rank": 19,
    "item_id": "7724244251038600482",
    "task_id": "7723993069574029348",
    "task_name": "快创端原生AI真人《出嫁时的白鹅》",
@@ -523,11 +497,11 @@
     "share_count": 156
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798441829
   },
   {
-   "rank": 21,
+   "rank": 20,
    "item_id": "7723930373494718586",
    "task_id": "7723881727403819046",
    "task_name": "碧海端原生AI真人《冷菜与热汤》JG",
@@ -549,11 +523,11 @@
     "share_count": 160
    },
    "first_rank_time": 1798405200,
-   "rank_hours": 86,
+   "rank_hours": 94,
    "create_time": 1798372295
   },
   {
-   "rank": 22,
+   "rank": 21,
    "item_id": "7720236225088639040",
    "task_id": "7716826158583021594",
    "task_name": "碧海端原生AI真人《白骨太子妃》",
@@ -567,19 +541,19 @@
    "cost": 214717.0,
    "duration": 284.397,
    "playlet_name": "白骨太子妃",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/e581567185249c54d0daa7cf31e6178b/6b355510/video/tos/cn/tos-cn-ve-15/oYamPQCDrBsxbyeFEyY8qAInAAEkfI7gB9E4cP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1451&bt=1451&cs=0&ds=4&ft=c2YTctGHQPRUz_fuu.6.AYWSYkHXxaDtGHZmlBAq8_45a&mime_type=video_mp4&qs=0&rc=MzMzaWg2aWc5Njw4NztmOkBpM3U8cnI5cjZ2ZjMzNGkzM0BjMGEwNS42XmExYTQuLjA1YSNhcDFtMmRzZ2VhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798646212&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026123023565290D9F5236F4930D388D0",
+   "play_url": "https://v3-dy-o.zjcdn.com/0b66f666078d6f452a6306901dbef3de/6b36cb78/video/tos/cn/tos-cn-ve-15/oYamPQCDrBsxbyeFEyY8qAInAAEkfI7gB9E4cP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1451&bt=1451&cs=0&ds=4&ft=ANlhAGb69DfxmDus~oJChufZlcSr2f32bL3odWzDZmkaY3&mime_type=video_mp4&qs=0&rc=MzMzaWg2aWc5Njw4NztmOkBpM3U8cnI5cjZ2ZjMzNGkzM0BjMGEwNS42XmExYTQuLjA1YSNhcDFtMmRzZ2VhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100z_100o_100w_100B_100x&dy_q=1798742060&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202701010234208877C83A830B746398EB&req_cdn_type=",
    "statistics": {
-    "digg_count": 27411,
+    "digg_count": 27431,
     "comment_count": 244,
-    "collect_count": 10502,
-    "share_count": 1458
+    "collect_count": 10476,
+    "share_count": 1463
    },
    "first_rank_time": 1797840000,
-   "rank_hours": 243,
+   "rank_hours": 251,
    "create_time": 1797508735
   },
   {
-   "rank": 23,
+   "rank": 22,
    "item_id": "7723966102576909583",
    "task_id": "7722042491884781594",
    "task_name": "【点众快看】端原生漫剧《生灵有信护良缘》男频JG",
@@ -601,11 +575,11 @@
     "share_count": 221
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1798377162
   },
   {
-   "rank": 24,
+   "rank": 23,
    "item_id": "7724356918248033545",
    "task_id": "7701614892257329206",
    "task_name": "碧海端原生AI真人《差三十五厘米拒征，我连夜浇混凝土封地》JG",
@@ -619,19 +593,19 @@
    "cost": 1037224.0,
    "duration": 459.106,
    "playlet_name": "差三十五厘米拒征，我连夜浇混凝土封地",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/b28b816447ccd8f96cf47cd04853e3f3/6b342ac7/video/tos/cn/tos-cn-ve-15/o4yAAmaDGEATbFnEtnJYzfR5ggi3QBBo1IieSi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1236&bt=1236&cs=0&ds=4&ft=c2YTctGHQPRU0~fu2rU-Z5jSYmBIPaDtGmb7QbAq8_45a&mime_type=video_mp4&qs=0&rc=OGVpN2QzZWY0aDNpOzM8M0BpM3VkNHE5cmc5ZjMzNGkzM0AxYzYyLmNfXl8xMjE2L2IwYSNkbjE1MmRjbG1hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1798569676&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230024116B7235FBACCD8744B89EA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/4278aba35defa45bd16ae00612d1b339/6b36cc1a/video/tos/cn/tos-cn-ve-15/o4yAAmaDGEATbFnEtnJYzfR5ggi3QBBo1IieSi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1236&bt=1236&cs=0&ds=4&ft=l1S7lXtWV0xwSCRfjCET~WO5dt0w40iXYyEseUMyeF~4&mime_type=video_mp4&qs=0&rc=OGVpN2QzZWY0aDNpOzM8M0BpM3VkNHE5cmc5ZjMzNGkzM0AxYzYyLmNfXl8xMjE2L2IwYSNkbjE1MmRjbG1hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1798742047&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023407E5391A8685D38A90BC12",
    "statistics": {
-    "digg_count": 4494,
+    "digg_count": 4683,
     "comment_count": 7,
-    "collect_count": 501,
-    "share_count": 137
+    "collect_count": 522,
+    "share_count": 158
    },
    "first_rank_time": 1798567200,
-   "rank_hours": 41,
+   "rank_hours": 49,
    "create_time": 1798467555
   },
   {
-   "rank": 25,
+   "rank": 24,
    "item_id": "7724245714474652273",
    "task_id": "7712307203524509732",
    "task_name": "碧海端原生AI真人《少帅，夫人跑路后惊艳上海滩》JG",
@@ -653,11 +627,11 @@
     "share_count": 448
    },
    "first_rank_time": 1798538400,
-   "rank_hours": 49,
+   "rank_hours": 57,
    "create_time": 1798442222
   },
   {
-   "rank": 26,
+   "rank": 25,
    "item_id": "7721029862949954431",
    "task_id": "7718323807152668691",
    "task_name": "【蜜糖】端原生AI真人《四家武馆拆匾，沈家姑娘接下第四场》",
@@ -679,11 +653,11 @@
     "share_count": 152
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1797693425
   },
   {
-   "rank": 27,
+   "rank": 26,
    "item_id": "7724372762956991778",
    "task_id": "7676307723332042779",
    "task_name": "【端原生】首发AI真人剧《君夺凤心，梦落竹林》",
@@ -705,11 +679,11 @@
     "share_count": 256
    },
    "first_rank_time": 1798509600,
-   "rank_hours": 57,
+   "rank_hours": 65,
    "create_time": 1798471791
   },
   {
-   "rank": 28,
+   "rank": 27,
    "item_id": "7723588225776578299",
    "task_id": "7720896937486483465",
    "task_name": "碧海端原生AI真人《守住妈妈的养老钱》JG",
@@ -731,11 +705,11 @@
     "share_count": 220
    },
    "first_rank_time": 1798614000,
-   "rank_hours": 28,
+   "rank_hours": 36,
    "create_time": 1798289404
   },
   {
-   "rank": 29,
+   "rank": 28,
    "item_id": "7723297830823070976",
    "task_id": "7721639645666410547",
    "task_name": "【蜜糖】端原生AI真人《穷了半辈子，富在分家后》",
@@ -757,11 +731,11 @@
     "share_count": 680
    },
    "first_rank_time": 1798246800,
-   "rank_hours": 130,
+   "rank_hours": 138,
    "create_time": 1798221483
   },
   {
-   "rank": 30,
+   "rank": 29,
    "item_id": "7723539460297624868",
    "task_id": "7718323807152668691",
    "task_name": "【蜜糖】端原生AI真人《四家武馆拆匾，沈家姑娘接下第四场》",
@@ -783,11 +757,11 @@
     "share_count": 287
    },
    "first_rank_time": 1798311600,
-   "rank_hours": 112,
+   "rank_hours": 120,
    "create_time": 1798277733
   },
   {
-   "rank": 31,
+   "rank": 30,
    "item_id": "7724356776627277056",
    "task_id": "7723437158259392563",
    "task_name": "碧海端原生AI真人《这八百箱桃，我不收了》JG",
@@ -801,19 +775,19 @@
    "cost": 866628.0,
    "duration": 283.213,
    "playlet_name": "这八百箱桃，我不收了",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/72bbc7bfe2294ed397c4bccb8b5d117b/6b33b99d/video/tos/cn/tos-cn-ve-15/o8EmrAEuxQDfgoAXIQAAB2RzSDF49McE5k8Vft/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1061&bt=1061&cs=0&ds=6&ft=ANlhAGb69DfxgYus~oJChufZlcXX7132bLz.HB7iZmkaY3&mime_type=video_mp4&qs=0&rc=OTk8ZmRoOztoNDlkZTY2OEBpM3ZrZHE5cm85ZjMzNGkzM0AzMS1hMjQvXjUxMF4vYS1eYSM2cjMyMmRzbG1hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1798540882&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261229184122625E86907223234817BD",
+   "play_url": "https://v3-dy-o.zjcdn.com/a3aacb27ace9e97009c47518adf3d9f2/6b36cb69/video/tos/cn/tos-cn-ve-15/oMoIAQmSEFAV3MQgE98DDXofmcDvxurztARfBQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1367&bt=1367&cs=0&ds=4&ft=CZdgCYlIDyjNQvVQ9wXChoXhd.q0rID73-ApQX&mime_type=video_mp4&qs=0&rc=aTc8aTxmNzk2MzY4aTU0ZEBpM3ZrZHE5cm85ZjMzNGkzM0BjYjAtNWMyXzIxX2M1NmFgYSM2cjMyMmRzbG1hLS1kLTBzcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100w_100B_100H_100K_100o&dy_q=1798742046&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023406E180FFAAC0B8A78FCF66&req_cdn_type=",
    "statistics": {
-    "digg_count": 2421,
-    "comment_count": 13,
-    "collect_count": 311,
-    "share_count": 144
+    "digg_count": 4111,
+    "comment_count": 22,
+    "collect_count": 523,
+    "share_count": 186
    },
    "first_rank_time": 1798538400,
-   "rank_hours": 49,
+   "rank_hours": 57,
    "create_time": 1798468269
   },
   {
-   "rank": 32,
+   "rank": 31,
    "item_id": "7723888364922981673",
    "task_id": "7723471810452963338",
    "task_name": "【点众快看】端原生漫剧《仿生男友程序偏移》女频JG",
@@ -835,11 +809,11 @@
     "share_count": 305
    },
    "first_rank_time": 1795521600,
-   "rank_hours": 790,
+   "rank_hours": 798,
    "create_time": 1798359087
   },
   {
-   "rank": 33,
+   "rank": 32,
    "item_id": "7724308730531040538",
    "task_id": "7724007055585591332",
    "task_name": "快创端原生AI真人《凤面照深宫》",
@@ -861,11 +835,11 @@
     "share_count": 173
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798456883
   },
   {
-   "rank": 34,
+   "rank": 33,
    "item_id": "7720573636797374564",
    "task_id": "7717206413831208987",
    "task_name": "顶好端原生AI真人《冷静期的婚礼》短剧推广",
@@ -887,11 +861,11 @@
     "share_count": 316
    },
    "first_rank_time": 1797649200,
-   "rank_hours": 296,
+   "rank_hours": 304,
    "create_time": 1797587729
   },
   {
-   "rank": 35,
+   "rank": 34,
    "item_id": "7722460123247021338",
    "task_id": "7722314878291820595",
    "task_name": "顶好端原生AI真人《一碗燕窝祖母焕发新生》短剧推广",
@@ -913,11 +887,11 @@
     "share_count": 546
    },
    "first_rank_time": 1798146000,
-   "rank_hours": 158,
+   "rank_hours": 166,
    "create_time": 1798026569
   },
   {
-   "rank": 36,
+   "rank": 35,
    "item_id": "7724168231849892731",
    "task_id": "7723897654615605284",
    "task_name": "【蜜糖】端原生AI真人《蛇君娶亲》",
@@ -939,11 +913,11 @@
     "share_count": 76
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1798424228
   },
   {
-   "rank": 37,
+   "rank": 36,
    "item_id": "7719876067086847282",
    "task_id": "7718350073352503323",
    "task_name": "顶好端原生AI真人《道士变猪》短剧推广",
@@ -957,19 +931,19 @@
    "cost": 368207.0,
    "duration": 122.439,
    "playlet_name": "道士变猪",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/29fed2d9243d122c196f63f9a22f81f9/6b35546d/video/tos/cn/tos-cn-ve-15/oYEiINefoR1QIMA96VIrcgFDWVjDnhgAAC3uFB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1148&bt=1148&cs=0&ds=4&ft=ANlhAGb69Dfx-4us~oJChufZlcQBGf32bLCQgVwiZmkaY3&mime_type=video_mp4&qs=0&rc=ZDhlZmU1NTppZGdlOjkzM0BpanRqN3U5cng7ZjMzNGkzM0AxYGFiXy0yXl4xM2FiMTZhYSNpL3BrMmRrLmVhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1798646211&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261230235651CE40583DD4FF8ED1C3EA",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/ccd63f617ac884571afd4a8553be088b/6b36cad4/video/tos/cn/tos-cn-ve-15/oYEiINefoR1QIMA96VIrcgFDWVjDnhgAAC3uFB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1148&bt=1148&cs=0&ds=4&ft=c2YTctGHQPRUv_fu2rU-Z5jSY0bDxaDtGCQQDHAq8_45a&mime_type=video_mp4&qs=0&rc=ZDhlZmU1NTppZGdlOjkzM0BpanRqN3U5cng7ZjMzNGkzM0AxYGFiXy0yXl4xM2FiMTZhYSNpL3BrMmRrLmVhLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100H_100K&dy_q=1798742058&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023418FA30349C653B5EA37B07",
    "statistics": {
-    "digg_count": 93560,
-    "comment_count": 10346,
-    "collect_count": 5495,
-    "share_count": 1720
+    "digg_count": 95458,
+    "comment_count": 10699,
+    "collect_count": 5610,
+    "share_count": 1762
    },
    "first_rank_time": 1797483600,
-   "rank_hours": 342,
+   "rank_hours": 350,
    "create_time": 1797424873
   },
   {
-   "rank": 38,
+   "rank": 37,
    "item_id": "7723846676900744475",
    "task_id": "7723828883083575334",
    "task_name": "【端原生】聚光漫剧《宠物入寝，我连夜搬离》",
@@ -991,11 +965,11 @@
     "share_count": 77
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798348695
   },
   {
-   "rank": 39,
+   "rank": 38,
    "item_id": "7724375655014078948",
    "task_id": "7724188721738350655",
    "task_name": "碧海端原生AI真人《温泉雾散，山庄灯火重明》JG",
@@ -1017,11 +991,11 @@
     "share_count": 239
    },
    "first_rank_time": 1798509600,
-   "rank_hours": 57,
+   "rank_hours": 65,
    "create_time": 1798472919
   },
   {
-   "rank": 40,
+   "rank": 39,
    "item_id": "7724208770510884123",
    "task_id": "7721963447571152923",
    "task_name": "碧海端原生AI真人《厨娘的治愈小食堂》JG",
@@ -1043,11 +1017,11 @@
     "share_count": 286
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798433676
   },
   {
-   "rank": 41,
+   "rank": 40,
    "item_id": "7722789358236187515",
    "task_id": "7721973954610511923",
    "task_name": "快创端原生AI真人《一碗燕窝祖母焕发新生》",
@@ -1069,11 +1043,11 @@
     "share_count": 491
    },
    "first_rank_time": 1798135200,
-   "rank_hours": 161,
+   "rank_hours": 169,
    "create_time": 1798103431
   },
   {
-   "rank": 42,
+   "rank": 41,
    "item_id": "7724362977557630242",
    "task_id": "7717179628729335818",
    "task_name": "【端原生】诸云爆款《订婚宴，我妈说未婚妻一家有诈》",
@@ -1095,11 +1069,11 @@
     "share_count": 113
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1798469531
   },
   {
-   "rank": 43,
+   "rank": 42,
    "item_id": "7723975670279306633",
    "task_id": "7723435760841654313",
    "task_name": "碧海端原生AI真人《同一栋楼，不一样的身份》JG",
@@ -1113,19 +1087,19 @@
    "cost": 665068.0,
    "duration": 235.869,
    "playlet_name": "同一栋楼，不一样的身份",
-   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/01fbdaa4525b36885a27ef1142494fd6/6b34e207/video/tos/cn/tos-cn-ve-15/ogW7GhxEVC2IhAF7vBeElBIQqYBQALfE9eoDEY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1490&bt=1490&cs=0&ds=4&ft=ANlhAGb69DfxmRus~oJChufZlcS_kf32bLa3NZLDZmkaY3&mime_type=video_mp4&qs=0&rc=ZTY2Z2U1Mzw0NzhmOjhpZkBpM3A0N3E5cjhqZjMzNGkzM0AxMWItNC5fNWExMmNiYC4uYSNgcWllMmRjc2xhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798616812&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612301546527429374FDA35B9F29072",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/1ef319ff96e82799921ffaae7ff87377/6b36cb41/video/tos/cn/tos-cn-ve-15/ogW7GhxEVC2IhAF7vBeElBIQqYBQALfE9eoDEY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1490&bt=1490&cs=0&ds=4&ft=c2YTctGHQPRUM~fuu.6.AYWSY1bDxaDtGxd-OWAq8_45a&mime_type=video_mp4&qs=0&rc=ZTY2Z2U1Mzw0NzhmOjhpZkBpM3A0N3E5cjhqZjMzNGkzM0AxMWItNC5fNWExMmNiYC4uYSNgcWllMmRjc2xhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1798742054&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20270101023414684C34F0269EDE14B8B2",
    "statistics": {
-    "digg_count": 6324,
-    "comment_count": 30,
-    "collect_count": 483,
-    "share_count": 156
+    "digg_count": 12654,
+    "comment_count": 59,
+    "collect_count": 1021,
+    "share_count": 258
    },
    "first_rank_time": 1798614000,
-   "rank_hours": 28,
+   "rank_hours": 36,
    "create_time": 1798379487
   },
   {
-   "rank": 44,
+   "rank": 43,
    "item_id": "7721701446432853274",
    "task_id": "7708607705532760105",
    "task_name": "碧海端原生AI真人《掷却金珠，我自凭账立人间》",
@@ -1147,11 +1121,11 @@
     "share_count": 267
    },
    "first_rank_time": 1798452000,
-   "rank_hours": 73,
+   "rank_hours": 81,
    "create_time": 1797850027
   },
   {
-   "rank": 45,
+   "rank": 44,
    "item_id": "7724282804665584931",
    "task_id": "7723806491320893466",
    "task_name": "碧海端原生AI真人《荒年起家，我的地盘粮满仓》JG",
@@ -1173,11 +1147,11 @@
     "share_count": 188
    },
    "first_rank_time": 1798480800,
-   "rank_hours": 65,
+   "rank_hours": 73,
    "create_time": 1798450952
   },
   {
-   "rank": 46,
+   "rank": 45,
    "item_id": "7723247816163790131",
    "task_id": "7722739757259816970",
    "task_name": "【端原生】泰北AIGC首发仿真人漫剧《入画不归人》",
@@ -1199,11 +1173,11 @@
     "share_count": 243
    },
    "first_rank_time": 1798354800,
-   "rank_hours": 100,
+   "rank_hours": 108,
    "create_time": 1798209830
   },
   {
-   "rank": 47,
+   "rank": 46,
    "item_id": "7722241477376326218",
    "task_id": "7706379929793183771",
    "task_name": "【蜜糖】端原生AI真人《病弱督军的替嫁医妻》",
@@ -1225,11 +1199,11 @@
     "share_count": 726
    },
    "first_rank_time": 1798012800,
-   "rank_hours": 195,
+   "rank_hours": 203,
    "create_time": 1797975562
   },
   {
-   "rank": 48,
+   "rank": 47,
    "item_id": "7723984460660931810",
    "task_id": "7723435567261728831",
    "task_name": "碧海端原生AI真人《高三七班改造计划》JG",
@@ -1251,11 +1225,11 @@
     "share_count": 127
    },
    "first_rank_time": 1798711200,
-   "rank_hours": 1,
+   "rank_hours": 9,
    "create_time": 1798382172
   },
   {
-   "rank": 49,
+   "rank": 48,
    "item_id": "7723611596681878651",
    "task_id": "7723136016588537882",
    "task_name": "顶好端原生AI真人《丈夫吃了半年剩饭后》短剧推广",
@@ -1277,11 +1251,11 @@
     "share_count": 195
    },
    "first_rank_time": 1798614000,
-   "rank_hours": 28,
+   "rank_hours": 36,
    "create_time": 1798294632
   },
   {
-   "rank": 50,
+   "rank": 49,
    "item_id": "7720494508714020096",
    "task_id": "7708330279723024426",
    "task_name": "【蜜糖】端原生AI真人《鉴宝神瞳中年风云》",
@@ -1303,8 +1277,34 @@
     "share_count": 1893
    },
    "first_rank_time": 1797886800,
-   "rank_hours": 230,
+   "rank_hours": 238,
    "create_time": 1797568820
+  },
+  {
+   "rank": 50,
+   "item_id": "7723213451880077541",
+   "task_id": "7722750269016391730",
+   "task_name": "【蜜糖】端原生AI真人《民国女武神：拉车的姑娘》",
+   "video_title": "#新剧来袭 #热门短剧推荐 #星图短剧千万流量扶持",
+   "author_name": "团团看短剧",
+   "author_avatar": "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_oMAEAAHuEFAliFAwI9dDnot4CDKAskrU8EffCy.jpeg?from=3782654143",
+   "task_icon": "https://p26-star-fe-sign.byteimg.com/star-private/MKP/1882100455376004/xtsubm_icon_1882100455376004_1798092466584.jpg~tplv-9hvokabxw2-image.jpeg?rk3s=5ec46d44&x-expires=2113452953&x-signature=rm5GNFkvRkO0IzlRyHl%2F8RUOCKk%3D",
+   "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oc5rLCDeIECEh8tLfAAwIsjFVluk8at1bVK9eX~tplv-noop.image?dy_q=1798243643&l=202612260807239254A1FB6138B511FD86&x-expires=1798247405&x-signature=ZO8tMERJ%2FDy7PhjUQpa9GCK3ZK0%3D",
+   "comprehensive_index": 90.27745689468743,
+   "play": 235876.0,
+   "cost": 168605.0,
+   "duration": 162.934,
+   "playlet_name": "民国女武神：拉车的姑娘",
+   "play_url": "https://v5-dy-ov-experiment.zjcdn.com/0292b2ef8e07ce2ad8d05661a65b9c57/6b35a911/video/tos/cn/tos-cn-ve-15c000-ce/oEDuIeckIC9LVQEatf9cAQtE11b0lwa5gKAeFr/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1514&bt=1514&cs=0&ds=4&ft=tQiBtKJqRv.sJGC~pWHghwy35fnobL6M-5WU_4G5JlDJNv7TGW&mime_type=video_mp4&qs=0&rc=Mzc2Nmk6aDM3NjQzZWk1ZkBpM2dlcXA5cnM4ZjMzbGkzNEAzXjIyYDY2NWAxLS01MWBfYSNhcTJmMmQ0bmthLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1798667839&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261231055719828E1041FE43D29EFF77",
+   "statistics": {
+    "digg_count": 75824,
+    "comment_count": 12401,
+    "collect_count": 18317,
+    "share_count": 884
+   },
+   "first_rank_time": 1798243200,
+   "rank_hours": 139,
+   "create_time": 1798201862
   }
  ]
 }
